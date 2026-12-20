@@ -23,7 +23,7 @@ const HIGHLIGHTS = 3;
 // A role that isn't listed here shows all of its tools straight away.
 const MAIN_TOOLS: Record<string, string[]> = {
   'kryterion-lead': [
-    'Java 11/17/21 (Spring Boot)', 'TypeScript', 'Next.js', 'Vue.js', 'MariaDB / MySQL', 'REST API', 'Docker', 'Jenkins CI/CD',
+    'Java 11/17/21 (Spring Boot)', 'TypeScript', 'Vue.js', 'React', 'MariaDB / MySQL', 'REST API', 'Docker', 'Jenkins CI/CD',
     'AWS (S3, EC2, CloudWatch, Rekognition)',
   ],
   'kryterion-engineer': [
@@ -31,7 +31,7 @@ const MAIN_TOOLS: Record<string, string[]> = {
     'REST API',
   ],
   'caceres-fullstack': [
-    'Java 11/17/21 (Spring Boot)', 'PHP', 'REST API', 'MySQL', 'CouchDB', 'PouchDB', 'Electron JS', 'React Native', 'Docker',
+    'Java 11/17/21 (Spring Boot)', 'PHP', 'MySQL', 'CouchDB', 'PouchDB', 'React', 'React Native', 'Electron JS', 'Docker',
   ],
 };
 

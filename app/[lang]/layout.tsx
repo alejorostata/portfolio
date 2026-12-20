@@ -13,12 +13,13 @@ const baseMetadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   alternates: { canonical: "/" },
   description:
-    "Official portfolio of Alejo Rostata — Seasoned Full Stack Software Engineer & Team Lead with ten years of experience in Java, Next.js, Vue.js, Flutter, Supabase & React Native.",
+    "Official portfolio of Alejo Rostata — Full Stack Software Engineer & Team Lead with ten years in cross-functional teams. Builds web, mobile and desktop apps: frontend, backend, APIs, databases and CI/CD.",
   keywords: [
     "Alejo Rostata",
     "Full Stack Engineer",
     "Software Engineering Team Lead",
     "Java Spring Boot",
+    "React Developer",
     "Next.js Developer",
     "Vue.js Developer",
     "Flutter",
@@ -35,7 +36,7 @@ const baseMetadata: Metadata = {
   openGraph: {
     title: "Alejo Rostata | Senior Full Stack Software Engineer & Team Lead",
     description:
-      "Seasoned Software Engineer with ten years of experience leading, architecting, and building scalable full-stack web, desktop & mobile applications.",
+      "Full Stack Software Engineer & Team Lead with ten years in cross-functional teams. Builds web, mobile and desktop apps: frontend, backend, APIs, databases and CI/CD.",
     url: SITE_URL,
     siteName: "Alejo Rostata Portfolio",
     locale: "en_US",
@@ -45,7 +46,7 @@ const baseMetadata: Metadata = {
     card: "summary_large_image",
     title: "Alejo Rostata | Senior Full Stack Software Engineer & Team Lead",
     description:
-      "Full Stack Software Engineer & Team Lead specializing in Java, Next.js, Vue.js, Flutter, Supabase, and React Native.",
+      "Full Stack Software Engineer & Team Lead specializing in Java, React, Next.js, Vue.js, Flutter, Supabase, and React Native.",
   },
   robots: {
     index: true,

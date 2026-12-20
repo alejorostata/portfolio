@@ -37,7 +37,7 @@ Bespoke, high-performance developer portfolio built with **Next.js 16 (App Route
 - **Languages & Frameworks**: Java (Spring Boot), C# / .NET, PHP / Laravel, Node.js / Express, Python, Next.js, Vue.js, React, React Native, Flutter, Electron.js.
 - **Databases & Caching**: Supabase (PostgreSQL), MariaDB, MySQL, CouchDB, PouchDB, Redis, Liquibase.
 - **APIs & Cloud Integrations**: REST APIs, GraphQL, Twilio API, Google Maps API, Stripe Payments, Resend Email API, AWS Services, Docker, Nginx, Janus WebRTC, RabbitMQ.
-- **DevOps & Delivery Tools**: Git, Jira, Jenkins CI/CD, JFrog, Gradle.
+- **CI/CD & Delivery Tools**: Git, Jira, Jenkins CI/CD, JFrog, Gradle.
 - **Leadership & Methodology**: Engineering Team Leadership, Team KPIs Management, Performance Appraisal Frameworks (PAF), 1-on-1 Mentorship, Agile Scrum.
 
 ---

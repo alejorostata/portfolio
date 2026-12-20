@@ -10,58 +10,58 @@ export function getSkillCategories(locale: Locale): SkillCategory[] {
   const categoryNames: Record<Locale, Record<string, string>> = {
     en: {},
     ja: {
-      backend: 'バックエンド & フレームワーク',
-      frontend: 'フロントエンド & モバイル',
-      devops: 'データベース、クラウド & DevOps',
+      backend: 'バックエンド & API',
+      frontend: 'フロントエンド、モバイル & デスクトップ',
+      devops: 'データベース、クラウド & CI/CD',
       integrations: '外部連携 & AIツール',
       leadership: 'リーダーシップ & ガバナンス',
     },
     es: {
-      backend: 'Backend y Frameworks',
-      frontend: 'Frontend y Móvil',
-      devops: 'Bases de Datos, Nube y DevOps',
+      backend: 'Backend y APIs',
+      frontend: 'Frontend, Móvil y Escritorio',
+      devops: 'Bases de Datos, Nube y CI/CD',
       integrations: 'Integraciones y Herramientas IA',
       leadership: 'Liderazgo y Gobernanza',
     },
     de: {
-      backend: 'Backend & Frameworks',
-      frontend: 'Frontend & Mobile',
-      devops: 'Datenbanken, Cloud & DevOps',
+      backend: 'Backend & APIs',
+      frontend: 'Frontend, Mobile & Desktop',
+      devops: 'Datenbanken, Cloud & CI/CD',
       integrations: 'Integrationen & KI-Tools',
       leadership: 'Leadership & Governance',
     },
     fr: {
-      backend: 'Backend & Frameworks',
-      frontend: 'Frontend & Mobile',
-      devops: 'Bases de Données, Cloud & DevOps',
+      backend: 'Backend & APIs',
+      frontend: 'Frontend, Mobile & Desktop',
+      devops: 'Bases de Données, Cloud & CI/CD',
       integrations: 'Intégrations & Outils IA',
       leadership: 'Leadership & Gouvernance',
     },
     nl: {
-      backend: 'Backend & Frameworks',
-      frontend: 'Frontend & Mobiel',
-      devops: 'Databases, Cloud & DevOps',
+      backend: 'Backend & APIs',
+      frontend: 'Frontend, Mobiel & Desktop',
+      devops: 'Databases, Cloud & CI/CD',
       integrations: 'Integraties & AI Tools',
       leadership: 'Leiderschap & Governance',
     },
     ko: {
-      backend: '백엔드 & 프레임워크',
-      frontend: '프론트엔드 & 모바일',
-      devops: '데이터베이스, 클라우드 & DevOps',
+      backend: '백엔드 & API',
+      frontend: '프론트엔드, 모바일 & 데스크톱',
+      devops: '데이터베이스, 클라우드 & CI/CD',
       integrations: '연동 & AI 개발 도구',
       leadership: '리더십 & 거버넌스',
     },
     zh: {
-      backend: '后端架构与核心框架',
-      frontend: '前端开发与移动端',
-      devops: '数据库、云原生与 DevOps',
+      backend: '后端与 API',
+      frontend: '前端、移动端与桌面端',
+      devops: '数据库、云原生与 CI/CD',
       integrations: '第三方集成与 AI 生产力工具',
       leadership: '技术领导力与敏捷治理',
     },
     fil: {
-      backend: 'Backend at Mga Framework',
-      frontend: 'Frontend at Mobile',
-      devops: 'Databases, Cloud at DevOps',
+      backend: 'Backend at Mga API',
+      frontend: 'Frontend, Mobile at Desktop',
+      devops: 'Databases, Cloud at CI/CD',
       integrations: 'Mga Integrasyon at AI Tools',
       leadership: 'Pamumuno at Pamamahala',
     },
@@ -87,10 +87,10 @@ export function getExperiences(locale: Locale): Experience[] {
           period: 'Oct 2024 — Sept 2026',
           summary: 'Lideré cuatro equipos de ingeniería en Webassessor, la plataforma de exámenes en línea de Kryterion, sin dejar de programar.',
           responsibilities: [
-            'Diseñé y lideré el desarrollo de aplicaciones SaaS multi-inquilino para Webassessor con Java (Spring Boot), TypeScript, Next.js, Vue.js y bases de datos SQL.',
-            'Guié a cuatro equipos en la planificación, las decisiones técnicas y cada sprint en Jira.',
-            'Aceleré el desarrollo y mejoré la revisión de código con herramientas de IA (GitHub Copilot, Claude Code AI, Gemini).',
+            'Diseñé y lideré el desarrollo de aplicaciones SaaS multi-inquilino para Webassessor con Java (Spring Boot), TypeScript, Vue.js, React, React Native y bases de datos SQL.',
+            'Guié a cuatro equipos en la planificación, las decisiones técnicas y cada sprint en Jira, en colaboración con product owners, analistas de negocio, diseñadores de UI, QA, DevOps y partes interesadas.',
             'Seguí programando en cada sprint, sobre todo APIs RESTful, lógica de negocio segura y estabilidad del sistema.',
+            'Aceleré el desarrollo y mejoré la revisión de código con herramientas de IA (GitHub Copilot, Claude Code AI, Gemini).',
             'Supervisé las mejoras de velocidad y las auditorías de accesibilidad (WCAG) con Chrome DevTools y Lighthouse.',
             'Coordiné los congelamientos de código y los lanzamientos con Release Managers y DevOps, desde QA y UAT hasta producción.',
             'Fui mentor de ingenieros en reuniones individuales periódicas, evalué su desempeño y les ayudé a planificar su carrera.',
@@ -108,8 +108,8 @@ export function getExperiences(locale: Locale): Experience[] {
           responsibilities: [
             'Desarrollé servicios backend y microservicios escalables con Java (Spring Boot) y Node.js.',
             'Usé AWS S3 para procesar archivos, AWS Rekognition para verificar identidades, y CloudWatch y DataDog para monitorear el sistema.',
-            'Conecté pagos, correo y mensajes de texto mediante Stripe, Resend.com y Twilio, incluidos códigos de un solo uso.',
-            'Protegí APIs RESTful con JWT, las probé en Postman y usé RabbitMQ para las colas y Liquibase para los cambios de base de datos.',
+            'Conecté pagos y mensajes de texto mediante Stripe y Twilio, incluidos códigos de un solo uso.',
+            'Protegí APIs RESTful con JWT, las probé en Postman y usé RabbitMQ para las colas, Redis para la caché y Liquibase para los cambios de base de datos.',
             'Usé Docker, Jenkins CI/CD y Jira para mantener lanzamientos rápidos y confiables.',
           ],
         };
@@ -123,9 +123,9 @@ export function getExperiences(locale: Locale): Experience[] {
           period: 'Sept 2021 — Nov 2023',
           summary: 'Desarrollé aplicaciones web, de escritorio y móviles para la arquidiócesis, junto con sus APIs y bases de datos.',
           responsibilities: [
-            'Diseñé y lancé aplicaciones web multi-inquilino con una base de datos separada por inquilino, usando Java, PHP y frameworks web modernos.',
-            'Creé REST APIs seguras para tareas administrativas, informes financieros y automatización de documentos.',
-            'Configuré los servidores y desarrollé aplicaciones de escritorio y móviles a medida para las operaciones de la organización.',
+            'Diseñé y lancé aplicaciones web multi-inquilino con una base de datos separada por inquilino, usando Java, PHP y React.',
+            'Desarrollé sistemas financieros y de informes, con REST APIs seguras para tareas administrativas y automatización de documentos.',
+            'Desarrollé aplicaciones de escritorio a medida con Electron y aplicaciones móviles, y configuré los servidores.',
             'Optimicé consultas y audité datos en bases relacionales y NoSQL (MySQL, CouchDB/PouchDB) para mantener los sistemas disponibles y en regla.',
           ],
         };
@@ -139,7 +139,7 @@ export function getExperiences(locale: Locale): Experience[] {
           period: 'Dic 2016 — Ago 2021',
           summary: 'Desarrollé software a medida que modernizó la forma de trabajar de los departamentos.',
           responsibilities: [
-            'Desarrollé software a medida para la programación de actividades, la gestión de registros y el seguimiento de contribuciones.',
+            'Desarrollé software a medida para la programación de actividades, la gestión de registros, el seguimiento de contribuciones y los informes financieros.',
             'Diseñé bases de datos relacionales y NoSQL (MySQL, CouchDB), escribí la lógica backend y creé interfaces de usuario accesibles.',
           ],
         };
@@ -156,10 +156,10 @@ export function getExperiences(locale: Locale): Experience[] {
           period: 'Okt 2024 — Set 2026',
           summary: 'Pinamunuan ang apat na engineering team sa Webassessor, ang online exam platform ng Kryterion, habang patuloy na nagko-code.',
           responsibilities: [
-            'Nagdisenyo at namuno sa pagbuo ng mga multi-tenant SaaS application para sa Webassessor gamit ang Java (Spring Boot), TypeScript, Next.js, Vue.js, at mga SQL database.',
-            'Ginabayan ang apat na team sa pagpaplano, mga teknikal na desisyon, at bawat sprint sa Jira.',
-            'Pinabilis ang development at pinahusay ang code review gamit ang mga AI tool (GitHub Copilot, Claude Code AI, Gemini).',
+            'Nagdisenyo at namuno sa pagbuo ng mga multi-tenant SaaS application para sa Webassessor gamit ang Java (Spring Boot), TypeScript, Vue.js, React, React Native, at mga SQL database.',
+            'Ginabayan ang apat na team sa pagpaplano, mga teknikal na desisyon, at bawat sprint sa Jira, kasama ang mga product owner, business analyst, UI designer, QA, DevOps, at stakeholder.',
             'Patuloy na nag-code sa bawat sprint, lalo na sa mga RESTful API, ligtas na business logic, at katatagan ng sistema.',
+            'Pinabilis ang development at pinahusay ang code review gamit ang mga AI tool (GitHub Copilot, Claude Code AI, Gemini).',
             'Pinangasiwaan ang pagpapabilis ng site at mga accessibility (WCAG) audit gamit ang Chrome DevTools at Lighthouse.',
             'Inayos ang mga code freeze at release kasama ang mga release manager at DevOps, mula QA at UAT hanggang production.',
             'Nag-mentor ng mga inhinyero sa regular na 1-on-1, sinuri ang kanilang performance, at tinulungan silang planuhin ang kanilang karera.',
@@ -177,8 +177,8 @@ export function getExperiences(locale: Locale): Experience[] {
           responsibilities: [
             'Bumuo ng mga scalable na backend service at microservice gamit ang Java (Spring Boot) at Node.js.',
             'Ginamit ang AWS S3 sa pagproseso ng mga file, AWS Rekognition sa pagkumpirma ng pagkakakilanlan, at CloudWatch at DataDog sa pagbabantay ng sistema.',
-            'Ikinonekta ang bayad, email, at text message gamit ang Stripe, Resend.com, at Twilio, kasama ang mga one-time passcode.',
-            'Siniguro ang mga RESTful API gamit ang JWT, sinubok sa Postman, at ginamit ang RabbitMQ para sa mga queue at Liquibase para sa mga pagbabago sa database.',
+            'Ikinonekta ang bayad at text message gamit ang Stripe at Twilio, kasama ang mga one-time passcode.',
+            'Siniguro ang mga RESTful API gamit ang JWT, sinubok sa Postman, at ginamit ang RabbitMQ para sa mga queue, Redis para sa caching, at Liquibase para sa mga pagbabago sa database.',
             'Ginamit ang Docker, Jenkins CI/CD, at Jira para manatiling mabilis at maaasahan ang mga release.',
           ],
         };
@@ -192,9 +192,9 @@ export function getExperiences(locale: Locale): Experience[] {
           period: 'Set 2021 — Nob 2023',
           summary: 'Bumuo ng mga web, desktop, at mobile application para sa arkidiyosesis, pati ang kanilang mga API at database.',
           responsibilities: [
-            'Nagdisenyo at naglunsad ng mga multi-tenant web application na may hiwalay na database ang bawat tenant, gamit ang Java, PHP, at mga modernong web framework.',
-            'Gumawa ng mga ligtas na REST API para sa gawaing administratibo, ulat pinansyal, at document automation.',
-            'Nag-set up ng mga server at bumuo ng mga pasadyang desktop at mobile app para sa operasyon ng organisasyon.',
+            'Nagdisenyo at naglunsad ng mga multi-tenant web application na may hiwalay na database ang bawat tenant, gamit ang Java, PHP, at React.',
+            'Bumuo ng mga sistemang pinansyal at pang-ulat, na may mga ligtas na REST API para sa gawaing administratibo at document automation.',
+            'Bumuo ng mga pasadyang desktop app gamit ang Electron at mga mobile app, at nag-set up ng mga server.',
             'Pinahusay ang mga query at sinuri ang data sa mga relational at NoSQL database (MySQL, CouchDB/PouchDB) para manatiling available at sumusunod sa patakaran ang mga sistema.',
           ],
         };
@@ -208,7 +208,7 @@ export function getExperiences(locale: Locale): Experience[] {
           period: 'Dis 2016 — Ago 2021',
           summary: 'Bumuo ng pasadyang software na nagmoderno sa paraan ng pagtatrabaho ng mga departamento.',
           responsibilities: [
-            'Bumuo ng pasadyang software para sa pag-iskedyul, pag-iingat ng rekord, at pagsubaybay sa kontribusyon.',
+            'Bumuo ng pasadyang software para sa pag-iskedyul, pag-iingat ng rekord, pagsubaybay sa kontribusyon, at ulat pinansyal.',
             'Nagdisenyo ng mga relational at NoSQL database (MySQL, CouchDB), sumulat ng backend logic, at bumuo ng mga accessible na user interface.',
           ],
         };
@@ -225,10 +225,10 @@ export function getExperiences(locale: Locale): Experience[] {
           period: 'Okt 2024 — Sept 2026',
           summary: 'Vier Engineering-Teams an Webassessor geleitet, der Online-Prüfungsplattform von Kryterion, und dabei selbst weiter programmiert.',
           responsibilities: [
-            'Mandantenfähige SaaS-Anwendungen für Webassessor entworfen und ihre Entwicklung geleitet, mit Java (Spring Boot), TypeScript, Next.js, Vue.js und SQL-Datenbanken.',
-            'Vier Teams bei Planung, technischen Entscheidungen und jedem Sprint in Jira begleitet.',
-            'Die Entwicklung beschleunigt und Code-Reviews verbessert, mit KI-Tools (GitHub Copilot, Claude Code AI, Gemini).',
+            'Mandantenfähige SaaS-Anwendungen für Webassessor entworfen und ihre Entwicklung geleitet, mit Java (Spring Boot), TypeScript, Vue.js, React, React Native und SQL-Datenbanken.',
+            'Vier Teams bei Planung, technischen Entscheidungen und jedem Sprint in Jira geführt, in Zusammenarbeit mit Product Ownern, Business-Analysten, UI-Designern, QA, DevOps und Stakeholdern.',
             'In jedem Sprint selbst programmiert, vor allem RESTful APIs, sichere Geschäftslogik und Systemstabilität.',
+            'Die Entwicklung beschleunigt und Code-Reviews verbessert, mit KI-Tools (GitHub Copilot, Claude Code AI, Gemini).',
             'Die Verbesserung der Ladezeiten und Audits zur Barrierefreiheit (WCAG) mit Chrome DevTools und Lighthouse betreut.',
             'Code Freezes und Releases mit Release Managern und DevOps abgestimmt, von QA und UAT bis zur Produktion.',
             'Ingenieure in regelmäßigen Einzelgesprächen betreut, ihre Leistung beurteilt und sie bei der Karriereplanung unterstützt.',
@@ -246,8 +246,8 @@ export function getExperiences(locale: Locale): Experience[] {
           responsibilities: [
             'Skalierbare Backend-Dienste und Microservices mit Java (Spring Boot) und Node.js entwickelt.',
             'AWS S3 zur Dateiverarbeitung, AWS Rekognition zur Identitätsprüfung sowie CloudWatch und DataDog zur Überwachung eingesetzt.',
-            'Zahlungen, E-Mails und SMS über Stripe, Resend.com und Twilio angebunden, einschließlich Einmalcodes.',
-            'RESTful APIs mit JWT abgesichert, in Postman getestet und RabbitMQ für Warteschlangen sowie Liquibase für Datenbankänderungen genutzt.',
+            'Zahlungen und SMS über Stripe und Twilio angebunden, einschließlich Einmalcodes.',
+            'RESTful APIs mit JWT abgesichert, in Postman getestet und RabbitMQ für Warteschlangen, Redis für Caching sowie Liquibase für Datenbankänderungen genutzt.',
             'Mit Docker, Jenkins CI/CD und Jira für schnelle und zuverlässige Releases gesorgt.',
           ],
         };
@@ -261,9 +261,9 @@ export function getExperiences(locale: Locale): Experience[] {
           period: 'Sept 2021 — Nov 2023',
           summary: 'Web-, Desktop- und mobile Anwendungen für die Erzdiözese entwickelt, samt APIs und Datenbanken.',
           responsibilities: [
-            'Mandantenfähige Webanwendungen mit eigener Datenbank je Mandant entworfen und eingeführt, mit Java, PHP und modernen Web-Frameworks.',
-            'Sichere REST APIs für Verwaltungsaufgaben, Finanzberichte und Dokumentenautomatisierung erstellt.',
-            'Server eingerichtet und eigene Desktop- und mobile Apps für die Abläufe der Organisation entwickelt.',
+            'Mandantenfähige Webanwendungen mit eigener Datenbank je Mandant entworfen und eingeführt, mit Java, PHP und React.',
+            'Finanz- und Berichtssysteme entwickelt, mit sicheren REST APIs für Verwaltungsaufgaben und Dokumentenautomatisierung.',
+            'Eigene Desktop-Apps mit Electron sowie mobile Apps entwickelt und die Server eingerichtet.',
             'Abfragen optimiert und Daten in relationalen und NoSQL-Datenbanken (MySQL, CouchDB/PouchDB) geprüft, damit Systeme verfügbar und regelkonform bleiben.',
           ],
         };
@@ -277,7 +277,7 @@ export function getExperiences(locale: Locale): Experience[] {
           period: 'Dez 2016 — Aug 2021',
           summary: 'Individuelle Software entwickelt, die die Arbeitsweise der Abteilungen modernisiert hat.',
           responsibilities: [
-            'Individuelle Software für Terminplanung, Aktenverwaltung und die Erfassung von Beiträgen entwickelt.',
+            'Individuelle Software für Terminplanung, Aktenverwaltung, die Erfassung von Beiträgen und Finanzberichte entwickelt.',
             'Relationale und NoSQL-Datenbanken (MySQL, CouchDB) entworfen, die Backend-Logik geschrieben und barrierefreie Oberflächen gebaut.',
           ],
         };
@@ -294,10 +294,10 @@ export function getExperiences(locale: Locale): Experience[] {
           period: 'Oct 2024 — Sept 2026',
           summary: 'Direction de quatre équipes d\'ingénierie sur Webassessor, la plateforme d\'examens en ligne de Kryterion, tout en continuant à coder.',
           responsibilities: [
-            'Conception et direction du développement d\'applications SaaS multi-locataires pour Webassessor avec Java (Spring Boot), TypeScript, Next.js, Vue.js et des bases de données SQL.',
-            'Accompagnement de quatre équipes dans la planification, les décisions techniques et chaque sprint sous Jira.',
-            'Développement accéléré et revues de code plus exigeantes grâce aux outils d\'IA (GitHub Copilot, Claude Code AI, Gemini).',
+            'Conception et direction du développement d\'applications SaaS multi-locataires pour Webassessor avec Java (Spring Boot), TypeScript, Vue.js, React, React Native et des bases de données SQL.',
+            'Accompagnement de quatre équipes dans la planification, les décisions techniques et chaque sprint dans Jira, en collaboration avec les product owners, les analystes métier, les UI designers, la QA, l\'équipe DevOps et les parties prenantes.',
             'Code écrit à chaque sprint, surtout des RESTful APIs, une logique métier sécurisée et la stabilité du système.',
+            'Développement accéléré et revues de code plus exigeantes grâce aux outils d\'IA (GitHub Copilot, Claude Code AI, Gemini).',
             'Supervision des gains de vitesse et des audits d\'accessibilité (WCAG) avec Chrome DevTools et Lighthouse.',
             'Coordination des gels de code et des mises en production avec les release managers et l\'équipe DevOps, de la QA et l\'UAT à la production.',
             'Mentorat des ingénieurs lors de points individuels réguliers, évaluation de leurs performances et aide à leur plan de carrière.',
@@ -315,8 +315,8 @@ export function getExperiences(locale: Locale): Experience[] {
           responsibilities: [
             'Développement de services backend et de microservices évolutifs avec Java (Spring Boot) et Node.js.',
             'Utilisation d\'AWS S3 pour traiter les fichiers, d\'AWS Rekognition pour vérifier les identités, et de CloudWatch et DataDog pour surveiller le système.',
-            'Intégration des paiements, e-mails et SMS avec Stripe, Resend.com et Twilio, y compris les codes à usage unique.',
-            'Sécurisation des RESTful APIs avec JWT, tests dans Postman, files d\'attente RabbitMQ et évolutions de la base de données avec Liquibase.',
+            'Intégration des paiements et SMS avec Stripe et Twilio, y compris les codes à usage unique.',
+            'Sécurisation des RESTful APIs avec JWT, tests dans Postman, files d\'attente RabbitMQ, cache Redis et évolutions de la base de données avec Liquibase.',
             'Utilisation de Docker, Jenkins CI/CD et Jira pour des livraisons rapides et fiables.',
           ],
         };
@@ -330,9 +330,9 @@ export function getExperiences(locale: Locale): Experience[] {
           period: 'Sept 2021 — Nov 2023',
           summary: 'Développement d\'applications web, desktop et mobiles pour l\'archidiocèse, avec leurs API et bases de données.',
           responsibilities: [
-            'Conception et lancement d\'applications web multi-locataires avec une base de données distincte par locataire, en Java, PHP et frameworks web modernes.',
-            'Création de REST APIs sécurisées pour les tâches administratives, les rapports financiers et l\'automatisation de documents.',
-            'Mise en place des serveurs et création d\'applications desktop et mobiles sur mesure pour les opérations de l\'organisation.',
+            'Conception et lancement d\'applications web multi-locataires avec une base de données distincte par locataire, en Java, PHP et React.',
+            'Création de systèmes financiers et de reporting, avec des REST APIs sécurisées pour les tâches administratives et l\'automatisation de documents.',
+            'Création d\'applications desktop sur mesure avec Electron et d\'applications mobiles, et mise en place des serveurs.',
             'Optimisation des requêtes et audit des données dans des bases relationnelles et NoSQL (MySQL, CouchDB/PouchDB) pour garder des systèmes disponibles et conformes.',
           ],
         };
@@ -346,7 +346,7 @@ export function getExperiences(locale: Locale): Experience[] {
           period: 'Déc 2016 — Août 2021',
           summary: 'Création de logiciels sur mesure qui ont modernisé le travail des services.',
           responsibilities: [
-            'Création de logiciels sur mesure pour la planification, la tenue des dossiers et le suivi des contributions.',
+            'Création de logiciels sur mesure pour la planification, la tenue des dossiers, le suivi des contributions et les rapports financiers.',
             'Conception de bases relationnelles et NoSQL (MySQL, CouchDB), écriture de la logique backend et création d\'interfaces accessibles.',
           ],
         };
@@ -363,10 +363,10 @@ export function getExperiences(locale: Locale): Experience[] {
           period: 'Okt 2024 — Sept 2026',
           summary: 'Vier engineeringteams geleid aan Webassessor, het online examenplatform van Kryterion, en zelf blijven programmeren.',
           responsibilities: [
-            'Multi-tenant SaaS-applicaties voor Webassessor ontworpen en de ontwikkeling geleid, met Java (Spring Boot), TypeScript, Next.js, Vue.js en SQL-databases.',
-            'Vier teams begeleid bij planning, technische beslissingen en elke sprint in Jira.',
-            'De ontwikkeling versneld en codereviews verbeterd met AI-tools (GitHub Copilot, Claude Code AI, Gemini).',
+            'Multi-tenant SaaS-applicaties voor Webassessor ontworpen en de ontwikkeling geleid, met Java (Spring Boot), TypeScript, Vue.js, React, React Native en SQL-databases.',
+            'Vier teams begeleid bij planning, technische beslissingen en elke sprint in Jira, in samenwerking met product owners, businessanalisten, UI-designers, QA, DevOps en stakeholders.',
             'Elke sprint zelf geprogrammeerd, vooral aan RESTful API\'s, veilige bedrijfslogica en systeemstabiliteit.',
+            'De ontwikkeling versneld en codereviews verbeterd met AI-tools (GitHub Copilot, Claude Code AI, Gemini).',
             'Toezicht gehouden op snelheidsverbeteringen en toegankelijkheidsaudits (WCAG) met Chrome DevTools en Lighthouse.',
             'Code freezes en releases afgestemd met releasemanagers en DevOps, van QA en UAT tot productie.',
             'Engineers begeleid in regelmatige 1-op-1-gesprekken, hun prestaties beoordeeld en geholpen met hun loopbaanplanning.',
@@ -384,8 +384,8 @@ export function getExperiences(locale: Locale): Experience[] {
           responsibilities: [
             'Schaalbare backendservices en microservices gebouwd met Java (Spring Boot) en Node.js.',
             'AWS S3 gebruikt om bestanden te verwerken, AWS Rekognition om identiteiten te controleren, en CloudWatch en DataDog om het systeem te bewaken.',
-            'Betalingen, e-mail en sms gekoppeld via Stripe, Resend.com en Twilio, inclusief eenmalige codes.',
-            'RESTful API\'s beveiligd met JWT, getest in Postman, en RabbitMQ gebruikt voor wachtrijen en Liquibase voor databasewijzigingen.',
+            'Betalingen en sms gekoppeld via Stripe en Twilio, inclusief eenmalige codes.',
+            'RESTful API\'s beveiligd met JWT, getest in Postman, en RabbitMQ gebruikt voor wachtrijen, Redis voor caching en Liquibase voor databasewijzigingen.',
             'Docker, Jenkins CI/CD en Jira gebruikt om releases snel en betrouwbaar te houden.',
           ],
         };
@@ -399,9 +399,9 @@ export function getExperiences(locale: Locale): Experience[] {
           period: 'Sept 2021 — Nov 2023',
           summary: 'Web-, desktop- en mobiele applicaties gebouwd voor het aartsbisdom, met de bijbehorende API\'s en databases.',
           responsibilities: [
-            'Multi-tenant webapplicaties ontworpen en gelanceerd met een aparte database per tenant, met Java, PHP en moderne webframeworks.',
-            'Veilige REST API\'s gemaakt voor administratief werk, financiële rapporten en documentautomatisering.',
-            'De servers ingericht en desktop- en mobiele apps op maat gebouwd voor de werkzaamheden van de organisatie.',
+            'Multi-tenant webapplicaties ontworpen en gelanceerd met een aparte database per tenant, met Java, PHP en React.',
+            'Financiële en rapportagesystemen gebouwd, met veilige REST API\'s voor administratief werk en documentautomatisering.',
+            'Desktopapps op maat gebouwd met Electron, naast mobiele apps, en de servers ingericht.',
             'Query\'s geoptimaliseerd en gegevens gecontroleerd in relationele en NoSQL-databases (MySQL, CouchDB/PouchDB), zodat systemen beschikbaar en conform de regels blijven.',
           ],
         };
@@ -415,7 +415,7 @@ export function getExperiences(locale: Locale): Experience[] {
           period: 'Dec 2016 — Aug 2021',
           summary: 'Maatwerksoftware gebouwd die de werkwijze van de afdelingen moderniseerde.',
           responsibilities: [
-            'Maatwerksoftware gebouwd voor planning, dossierbeheer en het bijhouden van bijdragen.',
+            'Maatwerksoftware gebouwd voor planning, dossierbeheer, het bijhouden van bijdragen en financiële rapportage.',
             'Relationele en NoSQL-databases (MySQL, CouchDB) ontworpen, de backendlogica geschreven en toegankelijke interfaces gebouwd.',
           ],
         };
@@ -432,10 +432,10 @@ export function getExperiences(locale: Locale): Experience[] {
           period: '2024年10月 — 2026年9月',
           summary: 'Kryterionのオンライン試験プラットフォーム「Webassessor」で4つの開発チームを率い、自らもコードを書き続けました。',
           responsibilities: [
-            'Java (Spring Boot)、TypeScript、Next.js、Vue.js、SQLデータベースを用いて、Webassessor向けのマルチテナントSaaSアプリケーションを設計し、開発を主導。',
-            '4つのチームの計画、技術的な意思決定、Jiraでの各スプリントを指導。',
-            'AIツール（GitHub Copilot、Claude Code AI、Gemini）を活用し、開発を加速してコードレビューの水準を向上。',
+            'Java (Spring Boot)、TypeScript、Vue.js、React、React Native、SQLデータベースを用いて、Webassessor向けのマルチテナントSaaSアプリケーションを設計し、開発を主導。',
+            '4つのチームの計画、技術的な意思決定、Jiraでの各スプリントを指導し、プロダクトオーナー、ビジネスアナリスト、UIデザイナー、QA、DevOps、ステークホルダーと連携。',
             '毎スプリント自らもコードを書き、主にRESTful API、安全な業務ロジック、システムの安定性を担当。',
+            'AIツール（GitHub Copilot、Claude Code AI、Gemini）を活用し、開発を加速してコードレビューの水準を向上。',
             'Chrome DevToolsとLighthouseを使った表示速度の改善とアクセシビリティ（WCAG）監査を統括。',
             'リリースマネージャーやDevOpsと連携し、QA・UATから本番環境までのコードフリーズとリリースを調整。',
             '定期的な1on1でエンジニアを指導し、業績を評価してキャリア計画を支援。',
@@ -453,8 +453,8 @@ export function getExperiences(locale: Locale): Experience[] {
           responsibilities: [
             'Java (Spring Boot) とNode.jsで、拡張性の高いバックエンドサービスとマイクロサービスを開発。',
             'ファイル処理にAWS S3、本人確認にAWS Rekognition、システム監視にCloudWatchとDataDogを活用。',
-            'Stripe、Resend.com、Twilioを使い、決済、メール、SMS、ワンタイムパスコードを連携。',
-            'RESTful APIをJWTで保護してPostmanでテストし、キューにRabbitMQ、データベース変更にLiquibaseを使用。',
+            'StripeとTwilioを使い、決済、SMS、ワンタイムパスコードを連携。',
+            'RESTful APIをJWTで保護してPostmanでテストし、キューにRabbitMQ、キャッシュにRedis、データベース変更にLiquibaseを使用。',
             'Docker、Jenkins CI/CD、Jiraを活用し、迅速で信頼性の高いリリースを維持。',
           ],
         };
@@ -468,9 +468,9 @@ export function getExperiences(locale: Locale): Experience[] {
           period: '2021年9月 — 2023年11月',
           summary: '大司教区向けのWeb・デスクトップ・モバイルアプリケーションと、そのAPI・データベースを開発しました。',
           responsibilities: [
-            'Java、PHP、最新のWebフレームワークを用いて、テナントごとに独立したデータベースを持つマルチテナントWebアプリケーションを設計・公開。',
-            '管理業務、財務報告、文書の自動化に使う安全なREST APIを作成。',
-            'サーバーを構築し、組織の業務に合わせたデスクトップアプリとモバイルアプリを開発。',
+            'Java、PHP、Reactを用いて、テナントごとに独立したデータベースを持つマルチテナントWebアプリケーションを設計・公開。',
+            '財務システムと報告システムを開発し、管理業務や文書の自動化に使う安全なREST APIを作成。',
+            'Electronによるデスクトップアプリとモバイルアプリを開発し、サーバーも構築。',
             'リレーショナルおよびNoSQLデータベース（MySQL、CouchDB/PouchDB）のクエリを最適化してデータを監査し、可用性とコンプライアンスを維持。',
           ],
         };
@@ -484,7 +484,7 @@ export function getExperiences(locale: Locale): Experience[] {
           period: '2016年12月 — 2021年8月',
           summary: '各部門の働き方を近代化する専用ソフトウェアを開発しました。',
           responsibilities: [
-            'スケジュール管理、記録管理、献金の追跡のための専用ソフトウェアを開発。',
+            'スケジュール管理、記録管理、拠出金の追跡、財務報告のための専用ソフトウェアを開発。',
             'リレーショナルおよびNoSQLデータベース（MySQL、CouchDB）を設計し、バックエンドのロジックとアクセシブルなUIを開発。',
           ],
         };
@@ -501,10 +501,10 @@ export function getExperiences(locale: Locale): Experience[] {
           period: '2024년 10월 — 2026년 9월',
           summary: 'Kryterion의 온라인 시험 플랫폼 Webassessor에서 네 개의 엔지니어링 팀을 이끌며 직접 코드도 작성했습니다.',
           responsibilities: [
-            'Java (Spring Boot), TypeScript, Next.js, Vue.js, SQL 데이터베이스로 Webassessor용 멀티테넌트 SaaS 애플리케이션을 설계하고 개발을 주도했습니다.',
-            '네 개 팀의 계획 수립과 기술적 의사결정, Jira에서의 모든 스프린트를 이끌었습니다.',
-            'AI 도구(GitHub Copilot, Claude Code AI, Gemini)로 개발 속도와 코드 리뷰 수준을 높였습니다.',
+            'Java (Spring Boot), TypeScript, Vue.js, React, React Native, SQL 데이터베이스로 Webassessor용 멀티테넌트 SaaS 애플리케이션을 설계하고 개발을 주도했습니다.',
+            '네 개 팀의 계획 수립과 기술적 의사결정, Jira에서의 모든 스프린트를 이끌며 프로덕트 오너, 비즈니스 애널리스트, UI 디자이너, QA, DevOps, 이해관계자와 협업했습니다.',
             '매 스프린트마다 직접 코드를 작성하며 주로 RESTful API, 안전한 비즈니스 로직, 시스템 안정성을 맡았습니다.',
+            'AI 도구(GitHub Copilot, Claude Code AI, Gemini)로 개발 속도와 코드 리뷰 수준을 높였습니다.',
             'Chrome DevTools와 Lighthouse를 활용한 속도 개선과 접근성(WCAG) 감사를 총괄했습니다.',
             '릴리스 매니저, DevOps 팀과 협력해 QA와 UAT부터 프로덕션까지 코드 프리즈와 릴리스를 조율했습니다.',
             '정기적인 1대1 면담으로 엔지니어를 멘토링하고, 성과를 평가하며 커리어 계획을 도왔습니다.',
@@ -522,8 +522,8 @@ export function getExperiences(locale: Locale): Experience[] {
           responsibilities: [
             'Java (Spring Boot)와 Node.js로 확장 가능한 백엔드 서비스와 마이크로서비스를 개발했습니다.',
             '파일 처리에 AWS S3, 본인 확인에 AWS Rekognition, 시스템 모니터링에 CloudWatch와 DataDog를 활용했습니다.',
-            'Stripe, Resend.com, Twilio로 결제, 이메일, 문자 메시지와 일회용 인증 코드를 연동했습니다.',
-            'JWT로 RESTful API를 보호하고 Postman으로 테스트했으며, 큐에는 RabbitMQ, 데이터베이스 변경에는 Liquibase를 사용했습니다.',
+            'Stripe와 Twilio로 결제, 문자 메시지와 일회용 인증 코드를 연동했습니다.',
+            'JWT로 RESTful API를 보호하고 Postman으로 테스트했으며, 큐에는 RabbitMQ, 캐싱에는 Redis, 데이터베이스 변경에는 Liquibase를 사용했습니다.',
             'Docker, Jenkins CI/CD, Jira로 빠르고 안정적인 릴리스를 유지했습니다.',
           ],
         };
@@ -537,9 +537,9 @@ export function getExperiences(locale: Locale): Experience[] {
           period: '2021년 9월 — 2023년 11월',
           summary: '대교구를 위한 웹, 데스크톱, 모바일 애플리케이션과 그 API 및 데이터베이스를 개발했습니다.',
           responsibilities: [
-            'Java, PHP, 최신 웹 프레임워크로 테넌트마다 별도의 데이터베이스를 갖춘 멀티테넌트 웹 애플리케이션을 설계하고 출시했습니다.',
-            '행정 업무, 재무 보고, 문서 자동화를 위한 안전한 REST API를 만들었습니다.',
-            '서버를 구축하고 조직 운영에 맞춘 데스크톱 및 모바일 앱을 개발했습니다.',
+            'Java, PHP, React로 테넌트마다 별도의 데이터베이스를 갖춘 멀티테넌트 웹 애플리케이션을 설계하고 출시했습니다.',
+            '재무 및 보고 시스템을 개발하고, 행정 업무와 문서 자동화를 위한 안전한 REST API를 만들었습니다.',
+            'Electron으로 만든 맞춤형 데스크톱 앱과 모바일 앱을 개발하고 서버를 구축했습니다.',
             '관계형 및 NoSQL 데이터베이스(MySQL, CouchDB/PouchDB)의 쿼리를 최적화하고 데이터를 점검해 시스템의 가용성과 규정 준수를 유지했습니다.',
           ],
         };
@@ -553,7 +553,7 @@ export function getExperiences(locale: Locale): Experience[] {
           period: '2016년 12월 — 2021年 8월',
           summary: '부서의 업무 방식을 현대화한 맞춤형 소프트웨어를 개발했습니다.',
           responsibilities: [
-            '일정 관리, 기록 관리, 헌금 추적을 위한 맞춤형 소프트웨어를 개발했습니다.',
+            '일정 관리, 기록 관리, 기부금 추적, 재무 보고를 위한 맞춤형 소프트웨어를 개발했습니다.',
             '관계형 및 NoSQL 데이터베이스(MySQL, CouchDB)를 설계하고, 백엔드 로직과 접근성 높은 사용자 인터페이스를 개발했습니다.',
           ],
         };
@@ -570,10 +570,10 @@ export function getExperiences(locale: Locale): Experience[] {
           period: '2024年10月 — 2026年9月',
           summary: '在 Kryterion 的在线考试平台 Webassessor 带领四个工程团队，同时坚持亲自编写代码。',
           responsibilities: [
-            '使用 Java (Spring Boot)、TypeScript、Next.js、Vue.js 和 SQL 数据库，为 Webassessor 设计多租户 SaaS 应用并主导开发。',
-            '指导四个团队完成规划、技术决策以及 Jira 中的每个冲刺。',
-            '借助 AI 工具（GitHub Copilot、Claude Code AI、Gemini）加快开发速度，提升代码评审水准。',
+            '使用 Java (Spring Boot)、TypeScript、Vue.js、React、React Native 和 SQL 数据库，为 Webassessor 设计多租户 SaaS 应用并主导开发。',
+            '指导四个团队完成规划、技术决策以及 Jira 中的每个冲刺，并与产品负责人、业务分析师、UI 设计师、QA、DevOps 及利益相关者协作。',
             '每个冲刺都亲自编写代码，主要负责 RESTful API、安全的业务逻辑和系统稳定性。',
+            '借助 AI 工具（GitHub Copilot、Claude Code AI、Gemini）加快开发速度，提升代码评审水准。',
             '使用 Chrome DevTools 和 Lighthouse，统筹网站提速与无障碍（WCAG）审查。',
             '与发布经理和 DevOps 团队协调代码冻结与发布，覆盖从 QA、UAT 到生产环境的全过程。',
             '定期与工程师一对一沟通，评估绩效，并帮助他们规划职业发展。',
@@ -591,8 +591,8 @@ export function getExperiences(locale: Locale): Experience[] {
           responsibilities: [
             '使用 Java (Spring Boot) 和 Node.js 开发可扩展的后端服务与微服务。',
             '使用 AWS S3 处理文件，用 AWS Rekognition 核验身份，并用 CloudWatch 和 DataDog 监控系统。',
-            '通过 Stripe、Resend.com 和 Twilio 接入支付、邮件、短信以及一次性验证码。',
-            '用 JWT 保护 RESTful API，在 Postman 中测试，并用 RabbitMQ 处理队列、用 Liquibase 管理数据库变更。',
+            '通过 Stripe 和 Twilio 接入支付、短信以及一次性验证码。',
+            '用 JWT 保护 RESTful API，在 Postman 中测试，并用 RabbitMQ 处理队列、用 Redis 做缓存、用 Liquibase 管理数据库变更。',
             '使用 Docker、Jenkins CI/CD 和 Jira，保持发布快速可靠。',
           ],
         };
@@ -606,9 +606,9 @@ export function getExperiences(locale: Locale): Experience[] {
           period: '2021年9月 — 2023年11月',
           summary: '为总教区开发 Web、桌面和移动应用，以及相应的 API 和数据库。',
           responsibilities: [
-            '使用 Java、PHP 和现代 Web 框架，设计并上线每个租户拥有独立数据库的多租户 Web 应用。',
-            '为行政工作、财务报告和文档自动化创建安全的 REST API。',
-            '搭建服务器，并为机构运营开发定制的桌面和移动应用。',
+            '使用 Java、PHP 和 React，设计并上线每个租户拥有独立数据库的多租户 Web 应用。',
+            '开发财务与报表系统，并为行政工作和文档自动化创建安全的 REST API。',
+            '使用 Electron 开发定制桌面应用，并开发移动应用和搭建服务器。',
             '优化关系型与 NoSQL 数据库（MySQL、CouchDB/PouchDB）的查询并审核数据，确保系统可用且合规。',
           ],
         };
@@ -622,7 +622,7 @@ export function getExperiences(locale: Locale): Experience[] {
           period: '2016年12月 — 2021年8月',
           summary: '开发定制软件，使各部门的工作方式更加现代化。',
           responsibilities: [
-            '为日程安排、档案管理和奉献记录开发定制软件。',
+            '为日程安排、档案管理、捐款记录和财务报告开发定制软件。',
             '设计关系型与 NoSQL 数据库（MySQL、CouchDB），编写后端逻辑，并构建无障碍用户界面。',
           ],
         };
@@ -691,7 +691,7 @@ export function getProjects(locale: Locale): Project[] {
           highlights: [
             '高コンカレンシーの試験セッション状態を持つコア評価配信エンジンを拡張。',
             '世界中の受験者のためにスムーズな言語切り替えを可能にする多言語国際化(i18n)および動的ローカライゼーションエンジンを構築。',
-            'Vue.js、Bootstrap、Tailwind CSSを使用し、WCAGアクセシビリティ規格に準拠したWebUIを構築。',
+            'Vue.js、React、Bootstrap、Tailwind CSSを使用し、WCAGアクセシビリティ規格に準拠したWebUIを構築。',
           ],
         };
       }
@@ -751,7 +751,7 @@ export function getProjects(locale: Locale): Project[] {
           highlights: [
             'Motor de evaluación central escalado con estado de sesión de examen de alta concurrencia.',
             'Motor de internacionalización multilingüe (i18n) y localización dinámica diseñado para permitir el cambio fluido de idiomas para candidatos globales.',
-            'Interfaces web responsivas con Vue.js, Bootstrap, Tailwind CSS y estándares WCAG.',
+            'Interfaces web responsivas con Vue.js, React, Bootstrap, Tailwind CSS y estándares WCAG.',
           ],
         };
       }
@@ -811,7 +811,7 @@ export function getProjects(locale: Locale): Project[] {
           highlights: [
             'Pinalawak ang core assessment engine para sa maraming sabay-sabay na kumuha ng pagsusulit.',
             'Bumuo ng multi-language internationalization (i18n) at dynamic localization engine na nagbibigay-daan sa mabilis na pagpapalit ng wika para sa mga pandaigdigang kumuha ng pagsusulit.',
-            'Bumuo ng responsive web UI gamit ang Vue.js, Bootstrap, at Tailwind CSS na may WCAG standards.',
+            'Bumuo ng responsive web UI gamit ang Vue.js, React, Bootstrap, at Tailwind CSS na may WCAG standards.',
           ],
         };
       }
@@ -871,7 +871,7 @@ export function getProjects(locale: Locale): Project[] {
           highlights: [
             'Skalierte zentrale Bewertungsengine mit hochparallelem Prüfungsstatus.',
             'Entwicklung einer mehrsprachigen Internationalisierungs- (i18n) und dynamischen Lokalisierungsengine für nahtlosen Sprachwechsel weltweit.',
-            'Responsive Web-Benutzeroberflächen mit Vue.js, Bootstrap, Tailwind CSS und WCAG-Standards entwickelt.',
+            'Responsive Web-Benutzeroberflächen mit Vue.js, React, Bootstrap, Tailwind CSS und WCAG-Standards entwickelt.',
           ],
         };
       }
@@ -931,7 +931,7 @@ export function getProjects(locale: Locale): Project[] {
           highlights: [
             'Mise à l\'échelle du moteur d\'évaluation pour de forts volumes de candidats simultanés.',
             'Conception d\'un moteur d\'internationalisation (i18n) et de localisation dynamique multilingue pour les candidats mondiaux.',
-            'Interfaces web réactives conçues avec Vue.js, Bootstrap, Tailwind CSS et conformité WCAG.',
+            'Interfaces web réactives conçues avec Vue.js, React, Bootstrap, Tailwind CSS et conformité WCAG.',
           ],
         };
       }
@@ -991,7 +991,7 @@ export function getProjects(locale: Locale): Project[] {
           highlights: [
             'Schaalbare assessment-engine met hoge gelijktijdigheid voor kandidaten wereldwijd.',
             'Bouw van een meertalige i18n- en lokalisatie-engine voor soepele taalschakeling.',
-            'Responsieve webinterfaces gebouwd met Vue.js, Bootstrap, Tailwind CSS en WCAG-normen.',
+            'Responsieve webinterfaces gebouwd met Vue.js, React, Bootstrap, Tailwind CSS en WCAG-normen.',
           ],
         };
       }
@@ -1051,7 +1051,7 @@ export function getProjects(locale: Locale): Project[] {
           highlights: [
             '고동시성 시험 세션 상태를 갖춘 핵심 평가 전달 엔진 확장.',
             '전 세계 응시자를 위한 실시간 언어 전환을 지원하는 다국어 국제화(i18n) 및 동적 로컬라이제이션 엔진 구축.',
-            'Vue.js, Bootstrap, Tailwind CSS를 사용하고 WCAG 접근성 표준을 준수한 웹 UI 구축.',
+            'Vue.js, React, Bootstrap, Tailwind CSS를 사용하고 WCAG 접근성 표준을 준수한 웹 UI 구축.',
           ],
         };
       }
@@ -1111,7 +1111,7 @@ export function getProjects(locale: Locale): Project[] {
           highlights: [
             '扩展具有高并发考试会话状态的核心评估交付引擎。',
             '构建支持全球考生无缝无刷切换语言的多语言国际化 (i18n) 与动态本地化引擎。',
-            '使用 Vue.js、Bootstrap 和 Tailwind CSS 构建符合 WCAG 无障碍标准的响应式 Web 界面。',
+            '使用 Vue.js、React、Bootstrap 和 Tailwind CSS 构建符合 WCAG 无障碍标准的响应式 Web 界面。',
           ],
         };
       }

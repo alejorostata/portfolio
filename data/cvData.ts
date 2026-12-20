@@ -10,7 +10,7 @@ export const PERSONAL_INFO = {
   github: 'https://github.com/alejorostata',
   availability: 'Full Stack Software Engineer & Team Lead',
   summary:
-    'Seasoned Senior Full Stack Software Engineer & Team Lead with nearly a decade of experience architecting and delivering web, desktop, and mobile systems. Proven leader driving engineering team performance (KPIs & PAF) while delivering modern scalable applications with WCAG AA Accessibility standards.',
+    'Seasoned Senior Full Stack Software Engineer & Team Lead with ten years of experience in software development. Builds web, desktop and mobile apps. Proven leader driving engineering team performance (KPIs & PAF) while delivering modern scalable applications with WCAG AA Accessibility standards.',
 };
 
 export const EXPERIENCES: Experience[] = [
@@ -23,10 +23,10 @@ export const EXPERIENCES: Experience[] = [
     website: 'https://www.kryterion.com/',
     summary: 'Led four engineering teams on Webassessor, Kryterion\'s online exam platform, while staying hands-on in the code.',
     responsibilities: [
-      'Designed and led the development of multi-tenant SaaS applications for Webassessor with Java (Spring Boot), TypeScript, Next.js, Vue.js and SQL databases.',
-      'Guided four teams through planning, technical decisions and every sprint in Jira.',
-      'Sped up development and raised code review standards with AI tools (GitHub Copilot, Claude Code AI, Gemini).',
+      'Designed and led the development of multi-tenant SaaS applications for Webassessor with Java (Spring Boot), TypeScript, Vue.js, React, React Native and SQL databases.',
+      'Guided four teams through planning, technical decisions and every sprint in Jira, working with product owners, business analysts, UI designers, QA, DevOps and stakeholders.',
       'Kept coding every sprint, mainly on RESTful APIs, secure business logic and system stability.',
+      'Sped up development and raised code review standards with AI tools (GitHub Copilot, Claude Code AI, Gemini).',
       'Oversaw speed improvements and accessibility (WCAG) audits with Chrome DevTools and Lighthouse.',
       'Coordinated code freezes and releases with release managers and DevOps, from QA and UAT to production.',
       'Mentored engineers in regular 1-on-1s, reviewed their performance and helped them plan their careers.',
@@ -37,7 +37,7 @@ export const EXPERIENCES: Experience[] = [
       // Databases & Messaging
       'MariaDB / MySQL', 'Redis', 'Liquibase', 'RabbitMQ',
       // Frontend & Mobile
-      'Next.js', 'Vue.js', 'React', 'React Native', 'Flutter', 'TypeScript', 'Tailwind CSS', 'Bootstrap',
+      'Vue.js', 'React', 'React Native', 'Flutter', 'TypeScript', 'Tailwind CSS', 'Bootstrap',
       // Cloud & DevOps
       'AWS (S3, EC2, CloudWatch, Rekognition)', 'DataDog', 'Docker', 'Ansible', 'Jenkins CI/CD', 'JFrog', 'Git',
       // Integrations, AI & Standards
@@ -57,8 +57,8 @@ export const EXPERIENCES: Experience[] = [
     responsibilities: [
       'Built scalable backend services and microservices with Java (Spring Boot) and Node.js.',
       'Used AWS S3 to process files, AWS Rekognition to verify identities, and CloudWatch and DataDog to monitor the system.',
-      'Connected payments, email and text messages through Stripe, Resend.com and Twilio, including one-time passcodes.',
-      'Secured RESTful APIs with JWT, tested them in Postman, and used RabbitMQ for queues and Liquibase for database changes.',
+      'Connected payments and text messages through Stripe and Twilio, including one-time passcodes.',
+      'Secured RESTful APIs with JWT, tested them in Postman, and used RabbitMQ for queues, Redis for caching and Liquibase for database changes.',
       'Used Docker, Jenkins CI/CD and Jira to keep releases quick and reliable.',
     ],
     technologies: [
@@ -67,7 +67,7 @@ export const EXPERIENCES: Experience[] = [
       // Databases & Messaging
       'MariaDB / MySQL', 'Redis', 'Liquibase', 'RabbitMQ',
       // Frontend & Mobile
-      'Next.js', 'Vue.js', 'React', 'React Native', 'Flutter', 'TypeScript', 'Tailwind CSS', 'Bootstrap',
+      'Vue.js', 'React', 'React Native', 'Flutter', 'TypeScript', 'Tailwind CSS', 'Bootstrap',
       // Cloud & DevOps
       'AWS (S3, EC2, CloudWatch, Rekognition)', 'DataDog', 'Docker', 'Ansible', 'Jenkins CI/CD', 'JFrog', 'Git', 'Jira',
       // Integrations, AI & Standards
@@ -82,9 +82,9 @@ export const EXPERIENCES: Experience[] = [
     period: 'Sept 2021 — Nov 2023',
     summary: 'Built web, desktop and mobile applications for the archdiocese, along with their APIs and databases.',
     responsibilities: [
-      'Designed and launched multi-tenant web applications with a separate database for each tenant, using Java, PHP and modern web frameworks.',
-      'Created secure REST APIs for administrative work, financial reports and document automation.',
-      'Set up the servers and built custom desktop and mobile apps for the organization\'s operations.',
+      'Designed and launched multi-tenant web applications with a separate database for each tenant, using Java, PHP and React.',
+      'Built financial and reporting systems, with secure REST APIs for administrative work and document automation.',
+      'Built custom desktop apps with Electron, along with mobile apps, and set up the servers.',
       'Tuned queries and audited data in relational and NoSQL databases (MySQL, CouchDB/PouchDB) to keep systems available and compliant.',
     ],
     technologies: [
@@ -95,7 +95,7 @@ export const EXPERIENCES: Experience[] = [
       // Frontend, Mobile & Desktop
       'Next.js', 'React', 'React Native', 'Flutter', 'Android Studio (Java)', 'Electron JS', 'TypeScript', 'Bootstrap',
       // Cloud, DevOps & Integrations
-      'Cloudflare', 'Vercel', 'Docker', 'Jenkins CI/CD', 'Git', 'Trello', 'PayMongo', 'Resend.com', 'Google Maps API',
+      'Cloudflare', 'Vercel', 'Docker', 'Jenkins CI/CD', 'Git', 'Trello', 'PayMongo', 'Google Maps API',
     ],
   },
   {
@@ -106,7 +106,7 @@ export const EXPERIENCES: Experience[] = [
     period: 'Dec 2016 — Aug 2021',
     summary: 'Built custom software that modernized how the departments worked.',
     responsibilities: [
-      'Built custom software for scheduling, record keeping and contribution tracking.',
+      'Built custom software for scheduling, record keeping, contribution tracking and financial reporting.',
       'Designed relational and NoSQL databases (MySQL, CouchDB), wrote the backend logic and built accessible user interfaces.',
     ],
     technologies: [
@@ -127,11 +127,11 @@ export const PROJECTS: Project[] = [
     liveUrl: 'https://www.webassessor.com/',
     database: 'MariaDB + Redis Caching',
     description: 'High-concurrency global exam proctoring and test delivery platform serving thousands of candidates simultaneously in active production.',
-    techStack: ['Java (Spring Boot)', 'Vue.js', 'Next.js', 'Bootstrap', 'Tailwind CSS', 'MariaDB', 'Redis', 'Docker', 'Jenkins'],
+    techStack: ['Java (Spring Boot)', 'Vue.js', 'React', 'React Native', 'Bootstrap', 'Tailwind CSS', 'MariaDB', 'Redis', 'Docker', 'Jenkins'],
     highlights: [
       'Scaled core assessment delivery engine with high-concurrency exam session state.',
       'Engineered multi-language internationalization (i18n) and dynamic localization engine supporting seamless language switching for global test candidates.',
-      'Engineered responsive web interfaces using Vue.js, Bootstrap, and Tailwind CSS with WCAG accessibility standards.',
+      'Engineered responsive web interfaces using Vue.js, React, Bootstrap, and Tailwind CSS with WCAG accessibility standards.',
     ],
   },
   {
@@ -144,7 +144,7 @@ export const PROJECTS: Project[] = [
     database: 'Supabase (PostgreSQL)',
     description: 'Cloud-native automated software testing and QA workflow manager, currently live in public beta.',
     liveUrl: 'https://www.qapione.com/',
-    techStack: ['Next.js', 'Vue.js', 'TypeScript', 'Tailwind CSS', 'Shadcn UI', 'Supabase', 'Stripe', 'Vercel'],
+    techStack: ['Next.js', 'Vue.js', 'TypeScript', 'Tailwind CSS', 'Shadcn UI', 'Supabase', 'Stripe', 'Resend.com', 'Vercel'],
     highlights: [
       'Multi-tenant SaaS with Supabase PostgreSQL, Stripe payments, and Row Level Security.',
       'Automated test suite execution, real-time result dashboards, and Vercel cloud hosting.',
@@ -188,17 +188,17 @@ export const PROJECTS: Project[] = [
 export const SKILL_CATEGORIES: SkillCategory[] = [
   {
     id: 'backend',
-    name: 'Backend & Frameworks',
+    name: 'Backend & APIs',
     skills: ['Java 11/17/21', 'Spring Boot', 'Spring MVC', 'Spring Data JPA/Hibernate', 'Spring Security (JWT)', 'Node.js / Express.js', 'PHP / Laravel', 'C# / .NET', 'C++', 'Python', 'SQL', 'REST APIs', 'Microservices', 'Monolith Architecture'],
   },
   {
     id: 'frontend',
-    name: 'Frontend & Mobile',
+    name: 'Frontend, Mobile & Desktop',
     skills: ['Next.js (App Router)', 'Vue.js', 'React', 'React Native (iOS & Android)', 'Flutter (iOS & Android)', 'Electron.js', 'TypeScript', 'JavaScript (ES6+)', 'HTML5 / CSS3', 'Tailwind CSS', 'Bootstrap', 'Shadcn UI', 'Web Accessibility (a11y / WCAG AA)', 'Lighthouse'],
   },
   {
     id: 'devops',
-    name: 'Databases, Cloud & DevOps',
+    name: 'Databases, Cloud & CI/CD',
     skills: ['PostgreSQL / Supabase', 'MariaDB / MySQL', 'CouchDB / PouchDB', 'Redis', 'Liquibase', 'RabbitMQ', 'AWS (S3, Rekognition, CloudWatch, EC2)', 'Vercel (Hosting)', 'Nginx', 'Docker', 'Jenkins CI/CD', 'Git', 'Gradle', 'JFrog', 'DataDog'],
   },
   {
@@ -209,7 +209,7 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
   {
     id: 'leadership',
     name: 'Leadership & Governance',
-    skills: ['Team Leadership (20+ Engineers)', '1-on-1 Mentorship', 'Career Growth Roadmaps', 'Performance Evaluations (PAFs)', 'Sprint Governance', 'Release Management'],
+    skills: ['Team Leadership (20 Engineers)', '1-on-1 Mentorship', 'Career Growth Roadmaps', 'Performance Evaluations (PAFs)', 'Sprint Governance', 'Release Management'],
   },
 ];
 
