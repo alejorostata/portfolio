@@ -13,7 +13,7 @@ const baseMetadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   alternates: { canonical: "/" },
   description:
-    "Official portfolio of Alejo Rostata — Seasoned Full Stack Software Engineer & Team Lead with ~10 years experience in Java, Next.js, Vue.js, Flutter, Supabase & React Native.",
+    "Official portfolio of Alejo Rostata — Seasoned Full Stack Software Engineer & Team Lead with ten years of experience in Java, Next.js, Vue.js, Flutter, Supabase & React Native.",
   keywords: [
     "Alejo Rostata",
     "Full Stack Engineer",
@@ -35,7 +35,7 @@ const baseMetadata: Metadata = {
   openGraph: {
     title: "Alejo Rostata | Senior Full Stack Software Engineer & Team Lead",
     description:
-      "Seasoned Software Engineer with nearly a decade of experience leading, architecting, and building scalable full-stack web, desktop & mobile applications.",
+      "Seasoned Software Engineer with ten years of experience leading, architecting, and building scalable full-stack web, desktop & mobile applications.",
     url: SITE_URL,
     siteName: "Alejo Rostata Portfolio",
     locale: "en_US",
