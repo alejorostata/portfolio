@@ -11,6 +11,7 @@ export interface Experience {
   location: string;
   period: string;
   isCurrent?: boolean;
+  website?: string;
   summary: string;
   responsibilities: string[];
   technologies: string[];
@@ -32,6 +33,7 @@ export interface Project {
   category: string;
   categoryKey?: string;
   projectType: string;
+  status?: 'production' | 'beta' | 'active_dev' | 'paused';
   database: string;
   description: string;
   liveUrl?: string;

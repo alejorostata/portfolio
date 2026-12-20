@@ -1,4 +1,4 @@
-export type Locale = 'en' | 'es' | 'fil' | 'de' | 'ja' | 'ko' | 'zh';
+export type Locale = 'en' | 'es' | 'fil' | 'de' | 'fr' | 'nl' | 'ja' | 'ko' | 'zh';
 
 export interface LanguageOption {
   code: Locale;
@@ -11,6 +11,8 @@ export const SUPPORTED_LANGUAGES: LanguageOption[] = [
   { code: 'es', label: 'Español', englishName: 'Spanish' },
   { code: 'fil', label: 'Filipino', englishName: 'Filipino' },
   { code: 'de', label: 'Deutsch', englishName: 'German' },
+  { code: 'fr', label: 'Français', englishName: 'French' },
+  { code: 'nl', label: 'Nederlands', englishName: 'Dutch' },
   { code: 'ja', label: '日本語', englishName: 'Japanese' },
   { code: 'ko', label: '한국어', englishName: 'Korean' },
   { code: 'zh', label: '中文', englishName: 'Chinese (Simplified)' },
@@ -32,10 +34,16 @@ export interface TranslationSchema {
     greeting: string;
     name: string;
     role: string;
+    role1: string;
+    role2: string;
     metric1Val: string;
     metric1Label: string;
     metric2Val: string;
     metric2Label: string;
+    metric3Val: string;
+    metric3Label: string;
+    metric4Val: string;
+    metric4Label: string;
     tagline: string;
     location: string;
     company: string;
@@ -71,6 +79,12 @@ export interface TranslationSchema {
     present: string;
     keyResponsibilities: string;
     techAndTools: string;
+    techStack: string;
+    itemsCount: string;
+    toolsCount: string;
+    showAllItems: string;
+    showAllTools: string;
+    showLess: string;
   };
   skills: {
     badge: string;
@@ -79,6 +93,7 @@ export interface TranslationSchema {
     allSkills: string;
     filterLabel: string;
     skillsCount: string;
+    showAll: string;
   };
   projects: {
     badge: string;
@@ -88,6 +103,14 @@ export interface TranslationSchema {
     database: string;
     highlights: string;
     visitLiveSite: string;
+    techStack: string;
+    statusProduction: string;
+    statusBeta: string;
+    statusActiveDev: string;
+    statusPaused: string;
+    tagEnterprise: string;
+    tagSaas: string;
+    tagAi: string;
   };
   education: {
     badge: string;
@@ -116,6 +139,20 @@ export interface TranslationSchema {
     messagePlaceholder: string;
     btnSend: string;
     successMessage: string;
+    sendFailed: string;
+    copy: string;
+    copyEmail: string;
+    copyViber: string;
+    fieldRequired: string;
+    emailInvalid: string;
+    sending: string;
+    sendAnother: string;
+    editorLoading: string;
+    attachmentRemove: string;
+    attachmentTooMany: string;
+    attachmentUnsupported: string;
+    attachmentTooLarge: string;
+    messageTooLarge: string;
     copiedClipboard: string;
     copiedViber: string;
     openingMailClient: string;
@@ -135,11 +172,65 @@ export interface TranslationSchema {
     copyLinkSuccess: string;
     closeBtn: string;
   };
+  site: {
+    title: string;
+    subtitle: string;
+    languages: string;
+    appearance: string;
+    light: string;
+    dark: string;
+    appearanceText: string;
+    accessible: string;
+    accessibleText: string;
+    fast: string;
+    fastText: string;
+  };
   footer: {
     rights: string;
     backToTop: string;
     wcagBadge: string;
     visits: string;
     techNote: string;
+  };
+  seo: {
+    title: string;
+  };
+  notFound: {
+    title: string;
+    text: string;
+    home: string;
+  };
+  a11y: {
+    skipToContent: string;
+    homepage: string;
+    mainNav: string;
+    footerNav: string;
+    openMenu: string;
+    closeMenu: string;
+    selectLanguage: string;
+    switchToDark: string;
+    switchToLight: string;
+    careerTimeline: string;
+    pauseAnimations: string;
+    playAnimations: string;
+  };
+  editor: {
+    toolbar: string;
+    bold: string;
+    italic: string;
+    strike: string;
+    code: string;
+    heading: string;
+    bulletList: string;
+    numberedList: string;
+    quote: string;
+    divider: string;
+    link: string;
+    image: string;
+    clearFormatting: string;
+    undo: string;
+    redo: string;
+    linkPrompt: string;
+    imagePrompt: string;
   };
 }

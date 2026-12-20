@@ -1,17 +1,17 @@
 # 🚀 Alejo Rostata — Full Stack Software Engineer & Team Lead Portfolio
 
-![Alejo Rostata Portfolio](https://portfolio-orpin-six-31.vercel.app/og-image.jpg)
+![Alejo Rostata Portfolio](https://www.alejorostata.com/og-image.jpg)
 
 Bespoke, high-performance developer portfolio built with **Next.js 16 (App Router)**, **TypeScript**, **Tailwind CSS v4**, **Tiptap Rich Text Editor**, **Resend API**, and **GoatCounter Analytics**.
 
-**Live Site**: [https://portfolio-orpin-six-31.vercel.app/](https://portfolio-orpin-six-31.vercel.app/)
+**Live Site**: [https://www.alejorostata.com/](https://www.alejorostata.com/)
 
 ---
 
 ## 🌟 Key Highlights & Features
 
 - **💼 Senior Leadership Focus**: Built for showcasing nearly a decade of experience across full-stack engineering, microservices, mobile apps, and engineering team leadership (KPIs, PAF, 1-on-1 mentorship).
-- **🌍 7-Locale Internationalization (i18n)**: Seamless live language switching across **English**, **Spanish (Español)**, **German (Deutsch)**, **Japanese (日本語)**, **Korean (한국어)**, **Chinese (中文)**, and **Filipino**.
+- **🌍 9-Locale Internationalization (i18n)**: Seamless live language switching across **English**, **Spanish (Español)**, **French (Français)**, **Dutch (Nederlands)**, **German (Deutsch)**, **Japanese (日本語)**, **Korean (한국어)**, **Chinese (中文)**, and **Filipino**.
 - **✍️ Tiptap Rich Text Compose**: Integrated email compose field with formatting toolbar (Bold, Italics, Code, Headings, Bullet/Numbered Lists, Quotes, Divider Lines, Links, and Inline Image Pasting/Insertion).
 - **📎 Multi-File Attachment System**: Supports up to 5 safe file attachments (PDF, DOCX, PNG, JPG, TXT up to 10MB total) with real-time file size validation and individual removal controls.
 - **📬 Resend Email API**: Production contact form delivery with customized headers (`X-Entity-Ref-ID`, `Auto-Submitted: no`) configured for direct Gmail **Primary** inbox routing.
@@ -57,7 +57,7 @@ portfolio/
 │   └── sitemap.ts                # Dynamic sitemap.xml route handler
 ├── components/
 │   ├── ContactSection.tsx        # Contact form with Tiptap compose & 5-file attachment dropzone
-│   ├── EducationLeadership.tsx   # Master of Science degree & leadership achievements
+│   ├── EducationLeadership.tsx   # Master's degree & leadership achievements
 │   ├── ExperienceSection.tsx     # Career progression timeline (~10 years)
 │   ├── Footer.tsx                # Footer with live GoatCounter stats & quick links
 │   ├── Header.tsx                # Navigation header with locale selector & theme toggle
@@ -72,7 +72,7 @@ portfolio/
 ├── data/
 │   ├── cvData.ts                 # Master technical data, experiences, projects & skills
 │   ├── localizedCvData.ts        # Dynamic localization helper functions
-│   └── translations/             # Locale dictionaries (en, es, de, ja, ko, zh, fil)
+│   └── translations/             # Locale dictionaries (en, es, fil, de, fr, nl, ja, ko, zh)
 ├── public/                       # Static assets, PDF resume & 1200x630 OpenGraph social image
 └── types/                        # TypeScript schemas for i18n & portfolio data models
 ```
@@ -114,4 +114,4 @@ pnpm build
 
 ## 📜 License
 
-MIT © [Alejo Rostata](https://portfolio-orpin-six-31.vercel.app/)
+MIT © [Alejo Rostata](https://www.alejorostata.com/)

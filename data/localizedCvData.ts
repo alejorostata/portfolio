@@ -10,52 +10,60 @@ export function getSkillCategories(locale: Locale): SkillCategory[] {
   const categoryNames: Record<Locale, Record<string, string>> = {
     en: {},
     ja: {
-      backend: 'バックエンド、API & 言語',
-      frontend: 'フロントエンド Web & デスクトップ',
-      mobile: 'モバイル & クロスプラットフォーム',
-      aitools: 'AI ツール & 生産性',
+      backend: 'バックエンド & フレームワーク',
+      frontend: 'フロントエンド & モバイル',
       devops: 'データベース、クラウド & DevOps',
-      leadership: 'リーダーシップ & デリバリー',
+      integrations: '外部連携 & AIツール',
+      leadership: 'リーダーシップ & ガバナンス',
     },
     es: {
-      backend: 'Backend, APIs y Lenguajes',
-      frontend: 'Frontend Web y Escritorio',
-      mobile: 'Móvil y Multiplataforma',
-      aitools: 'Herramientas de IA y Productividad',
+      backend: 'Backend y Frameworks',
+      frontend: 'Frontend y Móvil',
       devops: 'Bases de Datos, Nube y DevOps',
-      leadership: 'Liderazgo y Entrega',
+      integrations: 'Integraciones y Herramientas IA',
+      leadership: 'Liderazgo y Gobernanza',
     },
     de: {
-      backend: 'Backend, APIs & Sprachen',
-      frontend: 'Frontend Web & Desktop',
-      mobile: 'Mobil & Plattformübergreifend',
-      aitools: 'KI-Tools & Produktivität',
+      backend: 'Backend & Frameworks',
+      frontend: 'Frontend & Mobile',
       devops: 'Datenbanken, Cloud & DevOps',
-      leadership: 'Führung & Delivery',
+      integrations: 'Integrationen & KI-Tools',
+      leadership: 'Leadership & Governance',
+    },
+    fr: {
+      backend: 'Backend & Frameworks',
+      frontend: 'Frontend & Mobile',
+      devops: 'Bases de Données, Cloud & DevOps',
+      integrations: 'Intégrations & Outils IA',
+      leadership: 'Leadership & Gouvernance',
+    },
+    nl: {
+      backend: 'Backend & Frameworks',
+      frontend: 'Frontend & Mobiel',
+      devops: 'Databases, Cloud & DevOps',
+      integrations: 'Integraties & AI Tools',
+      leadership: 'Leiderschap & Governance',
     },
     ko: {
-      backend: '백엔드, API & 언어',
-      frontend: '프론트엔드 웹 & 데스크톱',
-      mobile: '모바일 & 교차 플랫폼',
-      aitools: 'AI 도구 & 생산성',
+      backend: '백엔드 & 프레임워크',
+      frontend: '프론트엔드 & 모바일',
       devops: '데이터베이스, 클라우드 & DevOps',
-      leadership: '리더십 & 딜리버리',
+      integrations: '연동 & AI 개발 도구',
+      leadership: '리더십 & 거버넌스',
     },
     zh: {
-      backend: '后端、API 与编程语言',
-      frontend: '前端 Web & 桌面端',
-      mobile: '移动端 & 跨平台',
-      aitools: 'AI 工具与生产力',
-      devops: '数据库、云端与 DevOps',
-      leadership: '领导力与交付',
+      backend: '后端架构与核心框架',
+      frontend: '前端开发与移动端',
+      devops: '数据库、云原生与 DevOps',
+      integrations: '第三方集成与 AI 生产力工具',
+      leadership: '技术领导力与敏捷治理',
     },
     fil: {
-      backend: 'Backend, APIs & Mga Wika',
-      frontend: 'Frontend Web & Desktop',
-      mobile: 'Mobile & Cross-Platform',
-      aitools: 'AI Tools & Produktibidad',
-      devops: 'Databases, Cloud & DevOps',
-      leadership: 'Pamumuno & Delivery',
+      backend: 'Backend at Mga Framework',
+      frontend: 'Frontend at Mobile',
+      devops: 'Databases, Cloud at DevOps',
+      integrations: 'Mga Integrasyon at AI Tools',
+      leadership: 'Pamumuno at Pamamahala',
     },
   };
 
@@ -76,15 +84,16 @@ export function getExperiences(locale: Locale): Experience[] {
           role: 'Líder de Equipo de Ingeniería de Software',
           company: 'Kryterion, Inc. (Plataforma Webassessor)',
           location: 'Remoto / Phoenix, Arizona, EE. UU.',
-          period: 'Oct 2024 — Presente',
-          summary: 'Liderando la ejecución del equipo de ingeniería, escalado arquitectónico y desarrollo full-stack para la plataforma Webassessor en web y móvil.',
+          period: 'Oct 2024 — Sept 2026',
+          summary: 'Lideré cuatro equipos de ingeniería en Webassessor, la plataforma de exámenes en línea de Kryterion, sin dejar de programar.',
           responsibilities: [
-            'Liderar el diseño, desarrollo y escalado de la plataforma de evaluación en línea Webassessor en web y móvil utilizando Java (Spring Boot), MariaDB, SQL, Vue.js, Next.js, Tailwind CSS, Bootstrap, Flutter y React Native (iOS y Android).',
-            'Brindar liderazgo técnico y orientación arquitectónica para garantizar un alto rendimiento, seguridad, accesibilidad web WCAG AAA, internacionalización multilingüe (i18n) y escalabilidad para sesiones globales de examen.',
-            'Mentorear ingenieros de software a través de sesiones 1 a 1, revisiones de desempeño y planificación de desarrollo profesional.',
-            'Coordinar con equipos multidisciplinarios (Ingenieros, Producto, Analistas, Diseñadores UI/UX, QA, DevOps, CTO) para alinear prioridades.',
-            'Fomentar metodologías Ágiles, mejorando flujos de trabajo del equipo, planificación de sprints y eficiencia de entrega.',
-            'Promover una cultura de ingeniería colaborativa centrada en la innovación, estándares de accesibilidad y mejora continua.',
+            'Diseñé y lideré el desarrollo de aplicaciones SaaS multi-inquilino para Webassessor con Java (Spring Boot), TypeScript, Next.js, Vue.js y bases de datos SQL.',
+            'Guié a cuatro equipos en la planificación, las decisiones técnicas y cada sprint en Jira.',
+            'Aceleré el desarrollo y mejoré la revisión de código con herramientas de IA (GitHub Copilot, Claude Code AI, Gemini).',
+            'Seguí programando en cada sprint, sobre todo APIs RESTful, lógica de negocio segura y estabilidad del sistema.',
+            'Supervisé las mejoras de velocidad y las auditorías de accesibilidad (WCAG) con Chrome DevTools y Lighthouse.',
+            'Coordiné los congelamientos de código y los lanzamientos con Release Managers y DevOps, desde QA y UAT hasta producción.',
+            'Fui mentor de ingenieros en reuniones individuales periódicas, evalué su desempeño y les ayudé a planificar su carrera.',
           ],
         };
       }
@@ -95,13 +104,13 @@ export function getExperiences(locale: Locale): Experience[] {
           company: 'Kryterion, Inc. (Plataforma Webassessor)',
           location: 'Remoto / Phoenix, Arizona, EE. UU.',
           period: 'Nov 2023 — Oct 2024',
-          summary: 'Ingeniería full-stack para la plataforma Webassessor, microservicios e integraciones de API seguras.',
+          summary: 'Desarrollé servicios backend para Webassessor, con integraciones de AWS, pagos y mensajería, y cambios automatizados de base de datos.',
           responsibilities: [
-            'Trabajar eficazmente en un entorno totalmente remoto colaborando a través de Microsoft Teams, Slack y Jira.',
-            'Colaborar estrechamente con equipos internacionales e interdisciplinarios para entregar funcionalidades de alta calidad.',
-            'Desarrollar y mantener aplicaciones web y móviles enfocadas en escalabilidad, rendimiento, accesibilidad y mantenibilidad.',
-            'Diseñar e integrar APIs RESTful con autenticación segura para garantizar un acceso protegido.',
-            'Participar en ceremonias de Agile Scrum como planificación de sprints y retrospectivas.',
+            'Desarrollé servicios backend y microservicios escalables con Java (Spring Boot) y Node.js.',
+            'Usé AWS S3 para procesar archivos, AWS Rekognition para verificar identidades, y CloudWatch y DataDog para monitorear el sistema.',
+            'Conecté pagos, correo y mensajes de texto mediante Stripe, Resend.com y Twilio, incluidos códigos de un solo uso.',
+            'Protegí APIs RESTful con JWT, las probé en Postman y usé RabbitMQ para las colas y Liquibase para los cambios de base de datos.',
+            'Usé Docker, Jenkins CI/CD y Jira para mantener lanzamientos rápidos y confiables.',
           ],
         };
       }
@@ -109,17 +118,15 @@ export function getExperiences(locale: Locale): Experience[] {
         return {
           ...exp,
           role: 'Desarrollador Full Stack',
-          company: 'Arquidiócesis de CÁCERES',
+          company: 'Arquidiócesis de Cáceres',
           location: 'Híbrido / Ciudad de Naga, Filipinas',
           period: 'Sept 2021 — Nov 2023',
-          summary: 'Diseño y despliegue de sistemas web y móviles full-stack, arquitecturas de bases de datos y herramientas automatizadas.',
+          summary: 'Desarrollé aplicaciones web, de escritorio y móviles para la arquidiócesis, junto con sus APIs y bases de datos.',
           responsibilities: [
-            'Diseñar, desarrollar y desplegar aplicaciones web y móviles full-stack escalables a través del frontend, backend, APIs y bases de datos.',
-            'Realizar depuración profunda, análisis de causa raíz y resolución de problemas para garantizar la estabilidad.',
-            'Gestionar entornos de servidor, implementar pipelines CI/CD y asegurar la arquitectura del sistema.',
-            'Construir integraciones y herramientas de automatización para generación de documentos y procesamiento de datos.',
-            'Brindar asistencia técnica, sesiones de incorporación y documentación de usuario.',
-            'Aplicar controles de acceso, monitoreo y auditorías de rutina para salvaguardar la información sensible.',
+            'Diseñé y lancé aplicaciones web multi-inquilino con una base de datos separada por inquilino, usando Java, PHP y frameworks web modernos.',
+            'Creé REST APIs seguras para tareas administrativas, informes financieros y automatización de documentos.',
+            'Configuré los servidores y desarrollé aplicaciones de escritorio y móviles a medida para las operaciones de la organización.',
+            'Optimicé consultas y audité datos en bases relacionales y NoSQL (MySQL, CouchDB/PouchDB) para mantener los sistemas disponibles y en regla.',
           ],
         };
       }
@@ -127,16 +134,13 @@ export function getExperiences(locale: Locale): Experience[] {
         return {
           ...exp,
           role: 'Desarrollador de Sistemas',
-          company: 'Arquidiócesis de CÁCERES',
+          company: 'Arquidiócesis de Cáceres',
           location: 'Presencial / Ciudad de Naga, Filipinas',
           period: 'Dic 2016 — Ago 2021',
-          summary: 'Construcción de software administrativo, automatización de procesos y sistemas de bases de datos.',
+          summary: 'Desarrollé software a medida que modernizó la forma de trabajar de los departamentos.',
           responsibilities: [
-            'Progreso desde soporte de TI y administrativo hacia el desarrollo de sistemas, contribuyendo al diseño y mantenimiento de aplicaciones.',
-            'Construir soluciones para digitalizar la programación, seguimiento de contribuciones y elaboración de informes.',
-            'Mejorar la usabilidad, el rendimiento y los flujos de trabajo en sistemas financieros y administrativos.',
-            'Brindar asistencia diaria de TI a usuarios finales asegurando una adopción fluida del sistema.',
-            'Estructurar bases de datos, implementar lógica backend y ajustar interfaces frontend.',
+            'Desarrollé software a medida para la programación de actividades, la gestión de registros y el seguimiento de contribuciones.',
+            'Diseñé bases de datos relacionales y NoSQL (MySQL, CouchDB), escribí la lógica backend y creé interfaces de usuario accesibles.',
           ],
         };
       }
@@ -149,15 +153,16 @@ export function getExperiences(locale: Locale): Experience[] {
           role: 'Software Engineering Team Lead',
           company: 'Kryterion, Inc. (Webassessor Platform)',
           location: 'Remote / Phoenix, Arizona, USA',
-          period: 'Okt 2024 — Kasalukuyan',
-          summary: 'Pinamumunuan ang inhinyerya, arkitektura, at full-stack development para sa Webassessor platform sa web at mobile.',
+          period: 'Okt 2024 — Set 2026',
+          summary: 'Pinamunuan ang apat na engineering team sa Webassessor, ang online exam platform ng Kryterion, habang patuloy na nagko-code.',
           responsibilities: [
-            'Pamunuan ang pagdidisenyo, pagbuo, at pagpapalawak ng Webassessor online assessment platform sa web at mobile gamit ang Java (Spring Boot), MariaDB, SQL, Vue.js, Next.js, Tailwind CSS, Bootstrap, Flutter, at React Native.',
-            'Magbigay ng teknikal na pamumuno at gabay sa arkitektura upang matiyak ang mataas na pagganap, seguridad, WCAG AAA web accessibility, multi-language internationalization (i18n), at scalability para sa mga pandaigdigang pagsusulit.',
-            'Mag-mentor sa mga inhinyero sa pamamagitan ng regular na 1-on-1 sessions at performance reviews.',
-            'Makipag-ugnayan sa mga cross-functional na koponan (Product, Designers, QA, DevOps, CTO) para sa mga estratehikong prayoridad.',
-            'Isulong ang Agile methodologies upang mapabuti ang daloy ng trabaho at kahusayan sa paghahatid.',
-            'Linangin ang isang kolaboratibong kultura ng inhinyerya na nakatutok sa makabagong ideya at patuloy na pag-unlad.',
+            'Nagdisenyo at namuno sa pagbuo ng mga multi-tenant SaaS application para sa Webassessor gamit ang Java (Spring Boot), TypeScript, Next.js, Vue.js, at mga SQL database.',
+            'Ginabayan ang apat na team sa pagpaplano, mga teknikal na desisyon, at bawat sprint sa Jira.',
+            'Pinabilis ang development at pinahusay ang code review gamit ang mga AI tool (GitHub Copilot, Claude Code AI, Gemini).',
+            'Patuloy na nag-code sa bawat sprint, lalo na sa mga RESTful API, ligtas na business logic, at katatagan ng sistema.',
+            'Pinangasiwaan ang pagpapabilis ng site at mga accessibility (WCAG) audit gamit ang Chrome DevTools at Lighthouse.',
+            'Inayos ang mga code freeze at release kasama ang mga release manager at DevOps, mula QA at UAT hanggang production.',
+            'Nag-mentor ng mga inhinyero sa regular na 1-on-1, sinuri ang kanilang performance, at tinulungan silang planuhin ang kanilang karera.',
           ],
         };
       }
@@ -168,13 +173,13 @@ export function getExperiences(locale: Locale): Experience[] {
           company: 'Kryterion, Inc. (Webassessor Platform)',
           location: 'Remote / Phoenix, Arizona, USA',
           period: 'Nob 2023 — Okt 2024',
-          summary: 'Full-stack engineering para sa Webassessor platform, microservices, at ligtas na API integrations.',
+          summary: 'Bumuo ng mga backend service para sa Webassessor, kasama ang mga integrasyon sa AWS, bayad, at mensahe, at automated na pagbabago sa database.',
           responsibilities: [
-            'Mahusay na nagtrabaho sa isang fully remote na kapaligiran gamit ang Microsoft Teams, Slack, at Jira.',
-            'Nakipagtulungan sa mga internasyonal na koponan upang maghatid ng mga de-kalidad na tampok.',
-            'Bumuo at nagpanatili ng mga web at mobile application na nakatuon sa scalability, performance, at accessibility.',
-            'Nagdisenyo at nag-integrate ng RESTful APIs na may ligtas na awtentikasyon.',
-            'Sumali sa mga Agile Scrum ceremonies tulad ng sprint planning at retrospectives.',
+            'Bumuo ng mga scalable na backend service at microservice gamit ang Java (Spring Boot) at Node.js.',
+            'Ginamit ang AWS S3 sa pagproseso ng mga file, AWS Rekognition sa pagkumpirma ng pagkakakilanlan, at CloudWatch at DataDog sa pagbabantay ng sistema.',
+            'Ikinonekta ang bayad, email, at text message gamit ang Stripe, Resend.com, at Twilio, kasama ang mga one-time passcode.',
+            'Siniguro ang mga RESTful API gamit ang JWT, sinubok sa Postman, at ginamit ang RabbitMQ para sa mga queue at Liquibase para sa mga pagbabago sa database.',
+            'Ginamit ang Docker, Jenkins CI/CD, at Jira para manatiling mabilis at maaasahan ang mga release.',
           ],
         };
       }
@@ -185,14 +190,12 @@ export function getExperiences(locale: Locale): Experience[] {
           company: 'Arkodyosesis ng Caceres',
           location: 'Hybrid / Lungsod ng Naga, Pilipinas',
           period: 'Set 2021 — Nob 2023',
-          summary: 'Pagdidisenyo at pagpapatakbo ng mga full-stack web at mobile system, arkitektura ng database, at mga awtomatikong tool.',
+          summary: 'Bumuo ng mga web, desktop, at mobile application para sa arkidiyosesis, pati ang kanilang mga API at database.',
           responsibilities: [
-            'Nagdisenyo, nagbuo, at nagpatakbo ng mga scalable na full-stack web at mobile application sa frontend, backend, APIs, at databases.',
-            'Nagsagawa ng malalim na debugging at pagsusuri upang matiyak ang katatagan ng application.',
-            'Nangasiwa ng mga kapaligiran ng server, nagpatupad ng CI/CD pipelines, at nag-secure ng system architecture.',
-            'Bumuo ng mga tool sa awtomasyon para sa paggawa ng dokumento at pagproseso ng data.',
-            'Nagbigay ng teknikal na tulong at dokumentasyon sa mga gumagamit.',
-            'Nagpatupad ng mga kontrol sa pag-access at regular na audit upang protektahan ang sensitibong impormasyon.',
+            'Nagdisenyo at naglunsad ng mga multi-tenant web application na may hiwalay na database ang bawat tenant, gamit ang Java, PHP, at mga modernong web framework.',
+            'Gumawa ng mga ligtas na REST API para sa gawaing administratibo, ulat pinansyal, at document automation.',
+            'Nag-set up ng mga server at bumuo ng mga pasadyang desktop at mobile app para sa operasyon ng organisasyon.',
+            'Pinahusay ang mga query at sinuri ang data sa mga relational at NoSQL database (MySQL, CouchDB/PouchDB) para manatiling available at sumusunod sa patakaran ang mga sistema.',
           ],
         };
       }
@@ -203,13 +206,10 @@ export function getExperiences(locale: Locale): Experience[] {
           company: 'Arkodyosesis ng Caceres',
           location: 'On-Site / Lungsod ng Naga, Pilipinas',
           period: 'Dis 2016 — Ago 2021',
-          summary: 'Pagbuo ng administrative software, awtomasyon ng proseso, at mga sistema ng database.',
+          summary: 'Bumuo ng pasadyang software na nagmoderno sa paraan ng pagtatrabaho ng mga departamento.',
           responsibilities: [
-            'Umunlad mula sa IT support tungo sa system development, tumutulong sa pagdidisenyo at pagpapanatili ng mga application.',
-            'Bumuo ng mga solusyon upang i-digitize ang iskedyul, pagsubaybay sa ambag, at pag-uulat.',
-            'Pinabuti ang kakayahang magamit at pagganap sa mga sistemang pinansyal at administratibo.',
-            'Nagbigay ng araw-araw na tulong sa IT sa mga gumagamit.',
-            'Nag-ayos ng mga database, nagpatupad ng backend logic, at nag-ayos ng mga frontend interface.',
+            'Bumuo ng pasadyang software para sa pag-iskedyul, pag-iingat ng rekord, at pagsubaybay sa kontribusyon.',
+            'Nagdisenyo ng mga relational at NoSQL database (MySQL, CouchDB), sumulat ng backend logic, at bumuo ng mga accessible na user interface.',
           ],
         };
       }
@@ -222,15 +222,16 @@ export function getExperiences(locale: Locale): Experience[] {
           role: 'Software Engineering Team Lead',
           company: 'Kryterion, Inc. (Webassessor-Plattform)',
           location: 'Remote / Phoenix, Arizona, USA',
-          period: 'Okt 2024 — Heute',
-          summary: 'Leitung der Ausführung des Entwicklungsteams, der architektonischen Skalierung und der Full-Stack-Entwicklung für die Webassessor-Plattform auf Web und Mobile.',
+          period: 'Okt 2024 — Sept 2026',
+          summary: 'Vier Engineering-Teams an Webassessor geleitet, der Online-Prüfungsplattform von Kryterion, und dabei selbst weiter programmiert.',
           responsibilities: [
-            'Leitung des Designs, der Entwicklung und der Skalierung der Webassessor-Plattform mit Java (Spring Boot), MariaDB, Vue.js, Next.js, Tailwind CSS, Flutter und React Native.',
-            'Bereitstellung technischer Führung und Architekturberatung zur Gewährleistung von hoher Leistung, Sicherheit, WCAG AAA Barrierefreiheit, mehrsprachiger Internationalisierung (i18n) und Skalierbarkeit.',
-            'Mentoring von Softwareingenieuren durch regelmäßige 1-zu-1-Sitzungen und Leistungsbeurteilungen.',
-            'Koordinierung mit funktionsübergreifenden Teams (Produkt, UI/UX, QA, DevOps, CTO) zur Ausrichtung von Prioritäten.',
-            'Förderung von Agile-Methoden zur Verbesserung der Team-Workflows und Liefer-Effizienz.',
-            'Pflege einer kollaborativen Entwicklungskultur mit Fokus auf Innovation und kontinuierliche Verbesserung.',
+            'Mandantenfähige SaaS-Anwendungen für Webassessor entworfen und ihre Entwicklung geleitet, mit Java (Spring Boot), TypeScript, Next.js, Vue.js und SQL-Datenbanken.',
+            'Vier Teams bei Planung, technischen Entscheidungen und jedem Sprint in Jira begleitet.',
+            'Die Entwicklung beschleunigt und Code-Reviews verbessert, mit KI-Tools (GitHub Copilot, Claude Code AI, Gemini).',
+            'In jedem Sprint selbst programmiert, vor allem RESTful APIs, sichere Geschäftslogik und Systemstabilität.',
+            'Die Verbesserung der Ladezeiten und Audits zur Barrierefreiheit (WCAG) mit Chrome DevTools und Lighthouse betreut.',
+            'Code Freezes und Releases mit Release Managern und DevOps abgestimmt, von QA und UAT bis zur Produktion.',
+            'Ingenieure in regelmäßigen Einzelgesprächen betreut, ihre Leistung beurteilt und sie bei der Karriereplanung unterstützt.',
           ],
         };
       }
@@ -241,13 +242,13 @@ export function getExperiences(locale: Locale): Experience[] {
           company: 'Kryterion, Inc. (Webassessor-Plattform)',
           location: 'Remote / Phoenix, Arizona, USA',
           period: 'Nov 2023 — Okt 2024',
-          summary: 'Full-Stack-Engineering für die Webassessor-Plattform, Mikroservices und sichere API-Integrationen.',
+          summary: 'Backend-Dienste für Webassessor entwickelt, mit Anbindungen an AWS, Zahlungs- und Nachrichtendienste sowie automatisierten Datenbankänderungen.',
           responsibilities: [
-            'Effektive Arbeit in einer Remote-Umgebung über Microsoft Teams, Slack und Jira.',
-            'Enger Austausch mit internationalen Teams zur Lieferung hochwertiger Funktionen.',
-            'Entwicklung und Wartung von Web- und mobilen Anwendungen mit Fokus auf Leistung und Wartbarkeit.',
-            'Entwurf und Integration von RESTful-APIs mit sicherer Authentifizierung.',
-            'Teilnahme an Agile-Scrum-Ceremonies wie Sprint-Planung und Retrospektiven.',
+            'Skalierbare Backend-Dienste und Microservices mit Java (Spring Boot) und Node.js entwickelt.',
+            'AWS S3 zur Dateiverarbeitung, AWS Rekognition zur Identitätsprüfung sowie CloudWatch und DataDog zur Überwachung eingesetzt.',
+            'Zahlungen, E-Mails und SMS über Stripe, Resend.com und Twilio angebunden, einschließlich Einmalcodes.',
+            'RESTful APIs mit JWT abgesichert, in Postman getestet und RabbitMQ für Warteschlangen sowie Liquibase für Datenbankänderungen genutzt.',
+            'Mit Docker, Jenkins CI/CD und Jira für schnelle und zuverlässige Releases gesorgt.',
           ],
         };
       }
@@ -258,14 +259,12 @@ export function getExperiences(locale: Locale): Experience[] {
           company: 'Erzdiözese Caceres',
           location: 'Hybrid / Naga City, Philippinen',
           period: 'Sept 2021 — Nov 2023',
-          summary: 'Architektur und Bereitstellung von Full-Stack-Web- und Mobil-Systemen sowie Datenbankarchitekturen.',
+          summary: 'Web-, Desktop- und mobile Anwendungen für die Erzdiözese entwickelt, samt APIs und Datenbanken.',
           responsibilities: [
-            'Design, Entwicklung und Bereitstellung skalierbarer Full-Stack-Anwendungen über Frontend, Backend, APIs und Datenbanken.',
-            'Durchführung tiefgreifender Fehlerbehebung zur Gewährleistung der Anwendungsstabilität.',
-            'Verwaltung von Serverumgebungen, Implementierung von CI/CD-Pipelines und Sicherung der Systemarchitektur.',
-            'Erstellung von Automatisierungstools zur Dokumentengenerierung und Datenverarbeitung.',
-            'Bereitstellung technischer Unterstützung und Benutzdokumentation.',
-            'Anwendung von Zugriffskontrollen und Audits zum Schutz sensibler Informationen.',
+            'Mandantenfähige Webanwendungen mit eigener Datenbank je Mandant entworfen und eingeführt, mit Java, PHP und modernen Web-Frameworks.',
+            'Sichere REST APIs für Verwaltungsaufgaben, Finanzberichte und Dokumentenautomatisierung erstellt.',
+            'Server eingerichtet und eigene Desktop- und mobile Apps für die Abläufe der Organisation entwickelt.',
+            'Abfragen optimiert und Daten in relationalen und NoSQL-Datenbanken (MySQL, CouchDB/PouchDB) geprüft, damit Systeme verfügbar und regelkonform bleiben.',
           ],
         };
       }
@@ -276,13 +275,148 @@ export function getExperiences(locale: Locale): Experience[] {
           company: 'Erzdiözese Caceres',
           location: 'Vor Ort / Naga City, Philippinen',
           period: 'Dez 2016 — Aug 2021',
-          summary: 'Entwicklung von Verwaltungssoftware, Prozessautomatisierung und Datenbank-Systemen.',
+          summary: 'Individuelle Software entwickelt, die die Arbeitsweise der Abteilungen modernisiert hat.',
           responsibilities: [
-            'Aufstieg vom IT-Support zur Systementwicklung mit Beiträgen zu Design und Wartung.',
-            'Entwicklung von Lösungen zur Digitalisierung von Terminplanung, Beitragsverfolgung und Berichterstattung.',
-            'Verbesserung der Benutzerfreundlichkeit und Leistung in Finanz- und Verwaltungssystemen.',
-            'Tägliche IT-Unterstützung für Endbenutzer.',
-            'Strukturierung von Datenbanken, Implementierung von Backend-Logik und Anpassen von Benutzeroberflächen.',
+            'Individuelle Software für Terminplanung, Aktenverwaltung und die Erfassung von Beiträgen entwickelt.',
+            'Relationale und NoSQL-Datenbanken (MySQL, CouchDB) entworfen, die Backend-Logik geschrieben und barrierefreie Oberflächen gebaut.',
+          ],
+        };
+      }
+    }
+
+    if (locale === 'fr') {
+      if (exp.id === 'kryterion-lead') {
+        return {
+          ...exp,
+          role: 'Lead Tech Ingénierie Logicielle',
+          company: 'Kryterion, Inc. (Plateforme Webassessor)',
+          location: 'Télétravail / Phoenix, Arizona, États-Unis',
+          period: 'Oct 2024 — Sept 2026',
+          summary: 'Direction de quatre équipes d\'ingénierie sur Webassessor, la plateforme d\'examens en ligne de Kryterion, tout en continuant à coder.',
+          responsibilities: [
+            'Conception et direction du développement d\'applications SaaS multi-locataires pour Webassessor avec Java (Spring Boot), TypeScript, Next.js, Vue.js et des bases de données SQL.',
+            'Accompagnement de quatre équipes dans la planification, les décisions techniques et chaque sprint sous Jira.',
+            'Développement accéléré et revues de code plus exigeantes grâce aux outils d\'IA (GitHub Copilot, Claude Code AI, Gemini).',
+            'Code écrit à chaque sprint, surtout des RESTful APIs, une logique métier sécurisée et la stabilité du système.',
+            'Supervision des gains de vitesse et des audits d\'accessibilité (WCAG) avec Chrome DevTools et Lighthouse.',
+            'Coordination des gels de code et des mises en production avec les release managers et l\'équipe DevOps, de la QA et l\'UAT à la production.',
+            'Mentorat des ingénieurs lors de points individuels réguliers, évaluation de leurs performances et aide à leur plan de carrière.',
+          ],
+        };
+      }
+      if (exp.id === 'kryterion-engineer') {
+        return {
+          ...exp,
+          role: 'Ingénieur Logiciel (Full Stack)',
+          company: 'Kryterion, Inc. (Plateforme Webassessor)',
+          location: 'Télétravail / Phoenix, Arizona, États-Unis',
+          period: 'Nov 2023 — Oct 2024',
+          summary: 'Développement de services backend pour Webassessor, avec intégrations AWS, paiement et messagerie, et évolutions automatisées de la base de données.',
+          responsibilities: [
+            'Développement de services backend et de microservices évolutifs avec Java (Spring Boot) et Node.js.',
+            'Utilisation d\'AWS S3 pour traiter les fichiers, d\'AWS Rekognition pour vérifier les identités, et de CloudWatch et DataDog pour surveiller le système.',
+            'Intégration des paiements, e-mails et SMS avec Stripe, Resend.com et Twilio, y compris les codes à usage unique.',
+            'Sécurisation des RESTful APIs avec JWT, tests dans Postman, files d\'attente RabbitMQ et évolutions de la base de données avec Liquibase.',
+            'Utilisation de Docker, Jenkins CI/CD et Jira pour des livraisons rapides et fiables.',
+          ],
+        };
+      }
+      if (exp.id === 'caceres-fullstack') {
+        return {
+          ...exp,
+          role: 'Développeur Full Stack',
+          company: 'Archidiocèse de Cáceres',
+          location: 'Hybride / Naga City, Philippines',
+          period: 'Sept 2021 — Nov 2023',
+          summary: 'Développement d\'applications web, desktop et mobiles pour l\'archidiocèse, avec leurs API et bases de données.',
+          responsibilities: [
+            'Conception et lancement d\'applications web multi-locataires avec une base de données distincte par locataire, en Java, PHP et frameworks web modernes.',
+            'Création de REST APIs sécurisées pour les tâches administratives, les rapports financiers et l\'automatisation de documents.',
+            'Mise en place des serveurs et création d\'applications desktop et mobiles sur mesure pour les opérations de l\'organisation.',
+            'Optimisation des requêtes et audit des données dans des bases relationnelles et NoSQL (MySQL, CouchDB/PouchDB) pour garder des systèmes disponibles et conformes.',
+          ],
+        };
+      }
+      if (exp.id === 'caceres-system') {
+        return {
+          ...exp,
+          role: 'Développeur Systèmes',
+          company: 'Archidiocèse de Cáceres',
+          location: 'Sur Site / Naga City, Philippines',
+          period: 'Déc 2016 — Août 2021',
+          summary: 'Création de logiciels sur mesure qui ont modernisé le travail des services.',
+          responsibilities: [
+            'Création de logiciels sur mesure pour la planification, la tenue des dossiers et le suivi des contributions.',
+            'Conception de bases relationnelles et NoSQL (MySQL, CouchDB), écriture de la logique backend et création d\'interfaces accessibles.',
+          ],
+        };
+      }
+    }
+
+    if (locale === 'nl') {
+      if (exp.id === 'kryterion-lead') {
+        return {
+          ...exp,
+          role: 'Software Engineering Team Lead',
+          company: 'Kryterion, Inc. (Webassessor Platform)',
+          location: 'Remote / Phoenix, Arizona, VS',
+          period: 'Okt 2024 — Sept 2026',
+          summary: 'Vier engineeringteams geleid aan Webassessor, het online examenplatform van Kryterion, en zelf blijven programmeren.',
+          responsibilities: [
+            'Multi-tenant SaaS-applicaties voor Webassessor ontworpen en de ontwikkeling geleid, met Java (Spring Boot), TypeScript, Next.js, Vue.js en SQL-databases.',
+            'Vier teams begeleid bij planning, technische beslissingen en elke sprint in Jira.',
+            'De ontwikkeling versneld en codereviews verbeterd met AI-tools (GitHub Copilot, Claude Code AI, Gemini).',
+            'Elke sprint zelf geprogrammeerd, vooral aan RESTful API\'s, veilige bedrijfslogica en systeemstabiliteit.',
+            'Toezicht gehouden op snelheidsverbeteringen en toegankelijkheidsaudits (WCAG) met Chrome DevTools en Lighthouse.',
+            'Code freezes en releases afgestemd met releasemanagers en DevOps, van QA en UAT tot productie.',
+            'Engineers begeleid in regelmatige 1-op-1-gesprekken, hun prestaties beoordeeld en geholpen met hun loopbaanplanning.',
+          ],
+        };
+      }
+      if (exp.id === 'kryterion-engineer') {
+        return {
+          ...exp,
+          role: 'Software Engineer (Full Stack)',
+          company: 'Kryterion, Inc. (Webassessor Platform)',
+          location: 'Remote / Phoenix, Arizona, VS',
+          period: 'Nov 2023 — Okt 2024',
+          summary: 'Backendservices gebouwd voor Webassessor, met koppelingen voor AWS, betalingen en berichten en geautomatiseerde databasewijzigingen.',
+          responsibilities: [
+            'Schaalbare backendservices en microservices gebouwd met Java (Spring Boot) en Node.js.',
+            'AWS S3 gebruikt om bestanden te verwerken, AWS Rekognition om identiteiten te controleren, en CloudWatch en DataDog om het systeem te bewaken.',
+            'Betalingen, e-mail en sms gekoppeld via Stripe, Resend.com en Twilio, inclusief eenmalige codes.',
+            'RESTful API\'s beveiligd met JWT, getest in Postman, en RabbitMQ gebruikt voor wachtrijen en Liquibase voor databasewijzigingen.',
+            'Docker, Jenkins CI/CD en Jira gebruikt om releases snel en betrouwbaar te houden.',
+          ],
+        };
+      }
+      if (exp.id === 'caceres-fullstack') {
+        return {
+          ...exp,
+          role: 'Full Stack Developer',
+          company: 'Aartsbisdom van Cáceres',
+          location: 'Hybride / Naga City, Filipijnen',
+          period: 'Sept 2021 — Nov 2023',
+          summary: 'Web-, desktop- en mobiele applicaties gebouwd voor het aartsbisdom, met de bijbehorende API\'s en databases.',
+          responsibilities: [
+            'Multi-tenant webapplicaties ontworpen en gelanceerd met een aparte database per tenant, met Java, PHP en moderne webframeworks.',
+            'Veilige REST API\'s gemaakt voor administratief werk, financiële rapporten en documentautomatisering.',
+            'De servers ingericht en desktop- en mobiele apps op maat gebouwd voor de werkzaamheden van de organisatie.',
+            'Query\'s geoptimaliseerd en gegevens gecontroleerd in relationele en NoSQL-databases (MySQL, CouchDB/PouchDB), zodat systemen beschikbaar en conform de regels blijven.',
+          ],
+        };
+      }
+      if (exp.id === 'caceres-system') {
+        return {
+          ...exp,
+          role: 'Systeemontwikkelaar',
+          company: 'Aartsbisdom van Cáceres',
+          location: 'Op Locatie / Naga City, Filipijnen',
+          period: 'Dec 2016 — Aug 2021',
+          summary: 'Maatwerksoftware gebouwd die de werkwijze van de afdelingen moderniseerde.',
+          responsibilities: [
+            'Maatwerksoftware gebouwd voor planning, dossierbeheer en het bijhouden van bijdragen.',
+            'Relationele en NoSQL-databases (MySQL, CouchDB) ontworpen, de backendlogica geschreven en toegankelijke interfaces gebouwd.',
           ],
         };
       }
@@ -295,15 +429,16 @@ export function getExperiences(locale: Locale): Experience[] {
           role: 'ソフトウェアエンジニアリング チームリード',
           company: 'Kryterion 社 (Webassessor プラットフォーム)',
           location: 'リモート / 米国 アリゾナ州 フェニックス',
-          period: '2024年10月 — 現在',
-          summary: 'WebおよびモバイルにわたるWebassessor試験配信プラットフォームの開発チーム統括、アーキテクチャ拡張、フルスタック開発を牽引。',
+          period: '2024年10月 — 2026年9月',
+          summary: 'Kryterionのオンライン試験プラットフォーム「Webassessor」で4つの開発チームを率い、自らもコードを書き続けました。',
           responsibilities: [
-            'Java (Spring Boot)、MariaDB、Vue.js、Next.js、Tailwind CSS、Bootstrap、Flutter、React Nativeを用いたWebassessorの設計・開発・拡張の統括。',
-            'グローバルな試験セッションにおける高性能、セキュリティ、WCAG AAAアクセシビリティ、多言語国際化(i18n)および拡張性を確保する技術指導。',
-            '定期的な1対1の面談、人事評価、キャリア開発計画を通じたエンジニアの育成。',
-            'プロダクト、UI/UX、QA、DevOps、CTOなどのクロスファンクショナルチームとの連携。',
-            'アジャイル開発の推進によるスプリント計画と配信効率の向上。',
-            'イノベーション、アクセシビリティ標準、継続的改善に焦点を当てた協力的なエンジニアリング文化の育成。',
+            'Java (Spring Boot)、TypeScript、Next.js、Vue.js、SQLデータベースを用いて、Webassessor向けのマルチテナントSaaSアプリケーションを設計し、開発を主導。',
+            '4つのチームの計画、技術的な意思決定、Jiraでの各スプリントを指導。',
+            'AIツール（GitHub Copilot、Claude Code AI、Gemini）を活用し、開発を加速してコードレビューの水準を向上。',
+            '毎スプリント自らもコードを書き、主にRESTful API、安全な業務ロジック、システムの安定性を担当。',
+            'Chrome DevToolsとLighthouseを使った表示速度の改善とアクセシビリティ（WCAG）監査を統括。',
+            'リリースマネージャーやDevOpsと連携し、QA・UATから本番環境までのコードフリーズとリリースを調整。',
+            '定期的な1on1でエンジニアを指導し、業績を評価してキャリア計画を支援。',
           ],
         };
       }
@@ -314,13 +449,13 @@ export function getExperiences(locale: Locale): Experience[] {
           company: 'Kryterion 社 (Webassessor プラットフォーム)',
           location: 'リモート / 米国 アリゾナ州 フェニックス',
           period: '2023年11月 — 2024年10月',
-          summary: 'Webassessorプラットフォーム、マイクロサービス、セキュアなAPI連携のフルスタック開発。',
+          summary: 'Webassessorのバックエンドサービスを開発し、AWS・決済・メッセージ機能の連携とデータベース変更の自動化に取り組みました。',
           responsibilities: [
-            'Microsoft Teams、Slack、Jiraを活用した完全リモート環境でのスムーズな連携。',
-            'プロダクトオーナー、開発マネージャー、QA、DevOps、デザイナーと協力した高品質な機能の提供。',
-            '拡張性、パフォーマンス、アクセシビリティ、保守性に優れたWebおよびモバイルアプリの開発・保守。',
-            '安全な認証を備えたRESTful APIの設計と統合。',
-            'スプリント計画やレトロスペクティブなどのアジャイルスクラム開発への参加。',
+            'Java (Spring Boot) とNode.jsで、拡張性の高いバックエンドサービスとマイクロサービスを開発。',
+            'ファイル処理にAWS S3、本人確認にAWS Rekognition、システム監視にCloudWatchとDataDogを活用。',
+            'Stripe、Resend.com、Twilioを使い、決済、メール、SMS、ワンタイムパスコードを連携。',
+            'RESTful APIをJWTで保護してPostmanでテストし、キューにRabbitMQ、データベース変更にLiquibaseを使用。',
+            'Docker、Jenkins CI/CD、Jiraを活用し、迅速で信頼性の高いリリースを維持。',
           ],
         };
       }
@@ -331,14 +466,12 @@ export function getExperiences(locale: Locale): Experience[] {
           company: 'カセレス大司教区',
           location: 'ハイブリッド / フィリピン ナガ市',
           period: '2021年9月 — 2023年11月',
-          summary: 'フルスタックWeb・モバイルシステム、データベース設計、自動化ツールの設計および運用。',
+          summary: '大司教区向けのWeb・デスクトップ・モバイルアプリケーションと、そのAPI・データベースを開発しました。',
           responsibilities: [
-            'フロントエンド、バックエンド、API、データベースにわたる拡張可能なフルスタックWebおよびモバイルアプリの設計・開発・運用。',
-            '詳細なデバッグ、根本原因分析、問題解決によるアプリケーションの安定性確保。',
-            'サーバー環境の管理、CI/CDパイプラインの構築、システムアーキテクチャのセキュリティ強化。',
-            '書類生成、データ処理、レポート作成などの自動化ツール構築による手動作業の削減。',
-            'スムーズな導入のための技術サポート、オンボーディング、ユーザーマニュアルの作成。',
-            'アクセス制御、モニタリング、定期監査による機密情報の保護。',
+            'Java、PHP、最新のWebフレームワークを用いて、テナントごとに独立したデータベースを持つマルチテナントWebアプリケーションを設計・公開。',
+            '管理業務、財務報告、文書の自動化に使う安全なREST APIを作成。',
+            'サーバーを構築し、組織の業務に合わせたデスクトップアプリとモバイルアプリを開発。',
+            'リレーショナルおよびNoSQLデータベース（MySQL、CouchDB/PouchDB）のクエリを最適化してデータを監査し、可用性とコンプライアンスを維持。',
           ],
         };
       }
@@ -349,13 +482,10 @@ export function getExperiences(locale: Locale): Experience[] {
           company: 'カセレス大司教区',
           location: 'オンサイト / フィリピン ナガ市',
           period: '2016年12月 — 2021年8月',
-          summary: '管理ソフトウェア開発、プロセス自動化、データベースシステムの構築。',
+          summary: '各部門の働き方を近代化する専用ソフトウェアを開発しました。',
           responsibilities: [
-            'ITサポートからシステム開発へと昇格し、Webおよびモバイルアプリの設計・開発・保守に貢献。',
-            'スケジュール管理、寄付追跡、レポート作成をデジタル化するソリューションの構築。',
-            '財務および管理システムにおける使いやすさ、パフォーマンス、ワークフローの改善。',
-            '日常的なITサポートの提供によるシステム導入の支援。',
-            'データベース構造の設計、バックエンドロジックの実装、フロントエンド画面の調整。',
+            'スケジュール管理、記録管理、献金の追跡のための専用ソフトウェアを開発。',
+            'リレーショナルおよびNoSQLデータベース（MySQL、CouchDB）を設計し、バックエンドのロジックとアクセシブルなUIを開発。',
           ],
         };
       }
@@ -368,15 +498,16 @@ export function getExperiences(locale: Locale): Experience[] {
           role: '소프트웨어 엔지니어링 팀 리드',
           company: 'Kryterion, Inc. (Webassessor 플랫폼)',
           location: '원격 / 미국 아리조나 피닉스',
-          period: '2024년 10월 — 현재',
-          summary: '웹 및 모바일 플랫폼 Webassessor의 엔지니어링 팀 실행, 아키텍처 확장 및 풀스택 개발 주도.',
+          period: '2024년 10월 — 2026년 9월',
+          summary: 'Kryterion의 온라인 시험 플랫폼 Webassessor에서 네 개의 엔지니어링 팀을 이끌며 직접 코드도 작성했습니다.',
           responsibilities: [
-            'Java (Spring Boot), MariaDB, SQL, Vue.js, Next.js, Tailwind CSS, Bootstrap, Flutter, React Native를 사용한 Webassessor 플랫폼의 설계, 개발 및 확장 총괄.',
-            '글로벌 시험 세션을 위한 고성능, 보안, WCAG AAA 접근성, 다국어 국제화(i18n) 및 확장성을 보장하는 기술 지도.',
-            '정기적인 1대1 세션 및 성과 평가를 통한 소프트웨어 엔지니어 멘토링.',
-            '다기능 팀(제품, UI/UX, QA, DevOps, CTO)과 협력하여 전략적 우선순위 조율.',
-            '애자일 방법론을 추진하여 팀 워크플로우 및 스프린트 제공 효율성 향상.',
-            '혁신 및 지속적인 개선에 중점을 둔 협력적인 엔지니어링 문화 조성.',
+            'Java (Spring Boot), TypeScript, Next.js, Vue.js, SQL 데이터베이스로 Webassessor용 멀티테넌트 SaaS 애플리케이션을 설계하고 개발을 주도했습니다.',
+            '네 개 팀의 계획 수립과 기술적 의사결정, Jira에서의 모든 스프린트를 이끌었습니다.',
+            'AI 도구(GitHub Copilot, Claude Code AI, Gemini)로 개발 속도와 코드 리뷰 수준을 높였습니다.',
+            '매 스프린트마다 직접 코드를 작성하며 주로 RESTful API, 안전한 비즈니스 로직, 시스템 안정성을 맡았습니다.',
+            'Chrome DevTools와 Lighthouse를 활용한 속도 개선과 접근성(WCAG) 감사를 총괄했습니다.',
+            '릴리스 매니저, DevOps 팀과 협력해 QA와 UAT부터 프로덕션까지 코드 프리즈와 릴리스를 조율했습니다.',
+            '정기적인 1대1 면담으로 엔지니어를 멘토링하고, 성과를 평가하며 커리어 계획을 도왔습니다.',
           ],
         };
       }
@@ -387,13 +518,13 @@ export function getExperiences(locale: Locale): Experience[] {
           company: 'Kryterion, Inc. (Webassessor 플랫폼)',
           location: '원격 / 미국 아리조나 피닉스',
           period: '2023년 11월 — 2024년 10월',
-          summary: 'Webassessor 플랫폼, 마이크로서비스 및 안전한 API 통합을 위한 풀스택 엔지니어링.',
+          summary: 'Webassessor의 백엔드 서비스를 개발하고 AWS, 결제, 메시지 기능 연동과 데이터베이스 변경 자동화를 맡았습니다.',
           responsibilities: [
-            'Microsoft Teams, Slack, Jira를 통해 원격 환경에서 효율적으로 협업.',
-            '글로벌 다기능 팀과 긴밀히 협력하여 고품질 기능 제공.',
-            '확장성, 성능, 접근성 및 유지 관리성에 중점을 둔 웹 및 모바일 앱 개발.',
-            '안전한 인증을 갖춘 RESTful API 설계 및 통합.',
-            '스프린트 계획 및 회고 등 애자일 스크럼 회의 참여.',
+            'Java (Spring Boot)와 Node.js로 확장 가능한 백엔드 서비스와 마이크로서비스를 개발했습니다.',
+            '파일 처리에 AWS S3, 본인 확인에 AWS Rekognition, 시스템 모니터링에 CloudWatch와 DataDog를 활용했습니다.',
+            'Stripe, Resend.com, Twilio로 결제, 이메일, 문자 메시지와 일회용 인증 코드를 연동했습니다.',
+            'JWT로 RESTful API를 보호하고 Postman으로 테스트했으며, 큐에는 RabbitMQ, 데이터베이스 변경에는 Liquibase를 사용했습니다.',
+            'Docker, Jenkins CI/CD, Jira로 빠르고 안정적인 릴리스를 유지했습니다.',
           ],
         };
       }
@@ -404,14 +535,12 @@ export function getExperiences(locale: Locale): Experience[] {
           company: '카세레스 대교구',
           location: '하이브리드 / 필리핀 나가 시',
           period: '2021년 9월 — 2023년 11월',
-          summary: '풀스택 웹 및 모바일 시스템, 데이터베이스 아키텍처 및 자동화 도구 설계 및 배포.',
+          summary: '대교구를 위한 웹, 데스크톱, 모바일 애플리케이션과 그 API 및 데이터베이스를 개발했습니다.',
           responsibilities: [
-            '프론트엔드, 백엔드, API, 데이터베이스 전반에 걸친 풀스택 웹 및 모바일 애플리케이션 설계 및 배포.',
-            '심층 디버깅 및 문제 해결을 통한 애플리케이션 안정성 확보.',
-            '서버 환경 관리, CI/CD 파이프라인 구현 및 시스템 아키텍처 보안 강화.',
-            '문서 생성 및 데이터 처리를 위한 자동화 도구 구축.',
-            '기술 지원, 온보딩 세션 및 사용자 문서 제공.',
-            '민감한 정보를 보호하기 위한 접근 제어 및 정기 감사 실시.',
+            'Java, PHP, 최신 웹 프레임워크로 테넌트마다 별도의 데이터베이스를 갖춘 멀티테넌트 웹 애플리케이션을 설계하고 출시했습니다.',
+            '행정 업무, 재무 보고, 문서 자동화를 위한 안전한 REST API를 만들었습니다.',
+            '서버를 구축하고 조직 운영에 맞춘 데스크톱 및 모바일 앱을 개발했습니다.',
+            '관계형 및 NoSQL 데이터베이스(MySQL, CouchDB/PouchDB)의 쿼리를 최적화하고 데이터를 점검해 시스템의 가용성과 규정 준수를 유지했습니다.',
           ],
         };
       }
@@ -421,14 +550,11 @@ export function getExperiences(locale: Locale): Experience[] {
           role: '시스템 개발자',
           company: '카세레스 대교구',
           location: '온사이트 / 필리핀 나가 시',
-          period: '2016년 12월 — 2021년 8월',
-          summary: '행정 소프트웨어 개발, 프로세스 자동화 및 데이터베이스 시스템 구축.',
+          period: '2016년 12월 — 2021年 8월',
+          summary: '부서의 업무 방식을 현대화한 맞춤형 소프트웨어를 개발했습니다.',
           responsibilities: [
-            'IT 지원에서 시스템 개발로 성장하여 웹 및 모바일 앱의 설계 및 유지 관리에 기여.',
-            '일정 관리, 기부 추적 및 보고서 작성을 디지털화하는 솔루션 구축.',
-            '재무 및 행정 시스템의 사용성, 성능 및 워크플로우 개선.',
-            '원활한 시스템 도입을 위한 일상적인 IT 지원 제공.',
-            '데이터베이스 구조 설계, 백엔드 로직 구현 및 프론트엔드 화면 조정.',
+            '일정 관리, 기록 관리, 헌금 추적을 위한 맞춤형 소프트웨어를 개발했습니다.',
+            '관계형 및 NoSQL 데이터베이스(MySQL, CouchDB)를 설계하고, 백엔드 로직과 접근성 높은 사용자 인터페이스를 개발했습니다.',
           ],
         };
       }
@@ -441,15 +567,16 @@ export function getExperiences(locale: Locale): Experience[] {
           role: '软件工程团队负责人',
           company: 'Kryterion, Inc. (Webassessor 平台)',
           location: '远程 / 美国 亚利桑那州 菲尼克斯',
-          period: '2024年10月 — 至今',
-          summary: '领导 Web 和移动端 Webassessor 考试交付平台的工程团队执行、架构扩展及全栈开发。',
+          period: '2024年10月 — 2026年9月',
+          summary: '在 Kryterion 的在线考试平台 Webassessor 带领四个工程团队，同时坚持亲自编写代码。',
           responsibilities: [
-            '主导使用 Java (Spring Boot)、MariaDB、Vue.js、Next.js、Tailwind CSS、Flutter 与 React Native 开发和扩展 Webassessor 考试平台。',
-            '提供技术领导与架构指导，确保全球考试会话的高性能、安全性、WCAG AAA 无障碍标准与多语言国际化 (i18n)。',
-            '通过定期一对一辅导、绩效评估与职业发展规划指导软件工程师。',
-            '与跨职能团队（产品、UI/UX、QA、DevOps、CTO）协调，对齐战略优先级。',
-            '推行敏捷开发方法，优化团队工作流、冲刺计划与交付效率。',
-            '培养以创新、无障碍标准与持续改进为核心的协作型工程文化。',
+            '使用 Java (Spring Boot)、TypeScript、Next.js、Vue.js 和 SQL 数据库，为 Webassessor 设计多租户 SaaS 应用并主导开发。',
+            '指导四个团队完成规划、技术决策以及 Jira 中的每个冲刺。',
+            '借助 AI 工具（GitHub Copilot、Claude Code AI、Gemini）加快开发速度，提升代码评审水准。',
+            '每个冲刺都亲自编写代码，主要负责 RESTful API、安全的业务逻辑和系统稳定性。',
+            '使用 Chrome DevTools 和 Lighthouse，统筹网站提速与无障碍（WCAG）审查。',
+            '与发布经理和 DevOps 团队协调代码冻结与发布，覆盖从 QA、UAT 到生产环境的全过程。',
+            '定期与工程师一对一沟通，评估绩效，并帮助他们规划职业发展。',
           ],
         };
       }
@@ -460,48 +587,43 @@ export function getExperiences(locale: Locale): Experience[] {
           company: 'Kryterion, Inc. (Webassessor 平台)',
           location: '远程 / 美国 亚利桑那州 菲尼克斯',
           period: '2023年11月 — 2024年10月',
-          summary: 'Webassessor 平台的全栈工程、微服务及安全 API 集成。',
+          summary: '为 Webassessor 开发后端服务，集成 AWS、支付与消息功能，并实现数据库变更自动化。',
           responsibilities: [
-            '通过 Microsoft Teams、Slack 和 Jira 在完全远程的环境中高效协作。',
-            '与全球跨职能团队紧密合作，交付高质量功能。',
-            '开发与维护注重可扩展性、高性能、无障碍与可维护性的 Web 和移动端应用。',
-            '设计并集成具备安全身份验证的 RESTful API。',
-            '参与敏捷 Scrum 仪式，包括冲刺计划与回顾会议。',
+            '使用 Java (Spring Boot) 和 Node.js 开发可扩展的后端服务与微服务。',
+            '使用 AWS S3 处理文件，用 AWS Rekognition 核验身份，并用 CloudWatch 和 DataDog 监控系统。',
+            '通过 Stripe、Resend.com 和 Twilio 接入支付、邮件、短信以及一次性验证码。',
+            '用 JWT 保护 RESTful API，在 Postman 中测试，并用 RabbitMQ 处理队列、用 Liquibase 管理数据库变更。',
+            '使用 Docker、Jenkins CI/CD 和 Jira，保持发布快速可靠。',
           ],
         };
       }
       if (exp.id === 'caceres-fullstack') {
         return {
           ...exp,
-          role: '全栈开发人员',
+          role: '全栈开发工程师',
           company: '卡塞雷斯总教区',
           location: '混合办公 / 菲律宾 纳加市',
           period: '2021年9月 — 2023年11月',
-          summary: '架构与部署全栈 Web 和移动端系统、数据库架构及自动化工具。',
+          summary: '为总教区开发 Web、桌面和移动应用，以及相应的 API 和数据库。',
           responsibilities: [
-            '设计、开发并部署涵盖前端、后端、API 和数据库的可扩展全栈 Web 与移动端应用。',
-            '执行深度调试、根本原因分析与问题解决，确保应用稳定性。',
-            '管理服务器环境、实施 CI/CD 流水线并保障系统架构安全。',
-            '构建用于文档生成和数据处理的自动化工具，减少人工工作量。',
-            '提供技术支持、入职培训与用户文档。',
-            '实施访问控制、监控和日常审计，以保护敏感信息。',
+            '使用 Java、PHP 和现代 Web 框架，设计并上线每个租户拥有独立数据库的多租户 Web 应用。',
+            '为行政工作、财务报告和文档自动化创建安全的 REST API。',
+            '搭建服务器，并为机构运营开发定制的桌面和移动应用。',
+            '优化关系型与 NoSQL 数据库（MySQL、CouchDB/PouchDB）的查询并审核数据，确保系统可用且合规。',
           ],
         };
       }
       if (exp.id === 'caceres-system') {
         return {
           ...exp,
-          role: '系统开发人员',
+          role: '系统开发工程师',
           company: '卡塞雷斯总教区',
           location: '现场办公 / 菲律宾 纳加市',
           period: '2016年12月 — 2021年8月',
-          summary: '构建行政管理软件、流程自动化与数据库系统。',
+          summary: '开发定制软件，使各部门的工作方式更加现代化。',
           responsibilities: [
-            '从 IT 支持晋升至系统开发，参与 Web 与移动端应用的设计、开发与维护。',
-            '构建解决方案以实现日程安排、捐赠跟踪与报告生成的数字化。',
-            '改进财务与行政管理系统的易用性、性能与工作流。',
-            '为终端用户提供日常 IT 支持，确保系统平稳采用。',
-            '设计数据库结构、实现后端逻辑并调整前端界面。',
+            '为日程安排、档案管理和奉献记录开发定制软件。',
+            '设计关系型与 NoSQL 数据库（MySQL、CouchDB），编写后端逻辑，并构建无障碍用户界面。',
           ],
         };
       }
@@ -579,6 +701,7 @@ export function getProjects(locale: Locale): Project[] {
       if (proj.id === 'qapione-saas') {
         return {
           ...proj,
+          title: 'QAPione — Plataforma Automatizada de Control de Calidad',
           category: 'Web y Nube',
           projectType: 'Plataforma SaaS / B2B',
           database: 'Supabase (PostgreSQL)',
@@ -592,6 +715,7 @@ export function getProjects(locale: Locale): Project[] {
       if (proj.id === 'stelifo-platform') {
         return {
           ...proj,
+          title: 'Stelifo — Plataforma Web y Móvil SaaS y B2B',
           category: 'Web y Nube',
           projectType: 'Plataforma Web y Móvil SaaS / B2B',
           database: 'Supabase (PostgreSQL)',
@@ -605,6 +729,7 @@ export function getProjects(locale: Locale): Project[] {
       if (proj.id === 'vibe-ai') {
         return {
           ...proj,
+          title: 'Vibe AI — Asistente Inteligente de Trabajo',
           category: 'Web y Nube',
           projectType: 'Producto SaaS / IA',
           database: 'Supabase (PostgreSQL)',
@@ -618,6 +743,7 @@ export function getProjects(locale: Locale): Project[] {
       if (proj.id === 'kryterion-engine') {
         return {
           ...proj,
+          title: 'Webassessor — Plataforma de Evaluación en Línea de Kryterion',
           category: 'Empresarial y Automatización',
           projectType: 'Plataforma Empresarial de Evaluación',
           database: 'MariaDB + Caché Redis',
@@ -635,6 +761,8 @@ export function getProjects(locale: Locale): Project[] {
       if (proj.id === 'qapione-saas') {
         return {
           ...proj,
+          title: 'QAPione — Automated na Plataporma para sa Quality Assurance',
+          description: 'Cloud-native na tagapamahala ng automated software testing at QA workflow, kasalukuyang live sa public beta.',
           category: 'Web at Cloud',
           projectType: 'SaaS / B2B Platform',
           database: 'Supabase (PostgreSQL)',
@@ -647,6 +775,8 @@ export function getProjects(locale: Locale): Project[] {
       if (proj.id === 'stelifo-platform') {
         return {
           ...proj,
+          title: 'Stelifo — SaaS at B2B na Plataporma para sa Web at Mobile',
+          description: 'SaaS na plataporma para sa digital transformation na may web at mobile app para sa mga automated na proseso ng negosyo, live at patuloy na dine-develop.',
           category: 'Web at Cloud',
           projectType: 'SaaS / B2B Web at Mobile Platform',
           database: 'Supabase (PostgreSQL)',
@@ -659,6 +789,8 @@ export function getProjects(locale: Locale): Project[] {
       if (proj.id === 'vibe-ai') {
         return {
           ...proj,
+          title: 'Vibe AI — Matalinong Katulong sa Trabaho',
+          description: 'AI engine para sa nilalaman at produktibidad na pinapagana ng mga generative AI model (pansamantalang nakahinto ang development para sa muling pagdidisenyo ng arkitektura).',
           category: 'Web at Cloud',
           projectType: 'SaaS / AI Product',
           database: 'Supabase (PostgreSQL)',
@@ -671,6 +803,8 @@ export function getProjects(locale: Locale): Project[] {
       if (proj.id === 'kryterion-engine') {
         return {
           ...proj,
+          title: 'Webassessor — Online na Plataporma ng Pagsusulit ng Kryterion',
+          description: 'Pandaigdigang plataporma para sa pagbabantay at paghahatid ng mga pagsusulit, na sabay-sabay na ginagamit ng libu-libong kandidato sa production.',
           category: 'Enterprise at Awtomasyon',
           projectType: 'Enterprise Assessment Platform',
           database: 'MariaDB + Redis Caching',
@@ -687,6 +821,8 @@ export function getProjects(locale: Locale): Project[] {
       if (proj.id === 'qapione-saas') {
         return {
           ...proj,
+          title: 'QAPione — Automatisierte Plattform für Qualitätssicherung',
+          description: 'Cloud-native Verwaltung für automatisierte Softwaretests und QA-Workflows, derzeit live in der öffentlichen Beta.',
           category: 'Web & Cloud',
           projectType: 'SaaS / B2B-Plattform',
           database: 'Supabase (PostgreSQL)',
@@ -699,6 +835,8 @@ export function getProjects(locale: Locale): Project[] {
       if (proj.id === 'stelifo-platform') {
         return {
           ...proj,
+          title: 'Stelifo — SaaS- & B2B-Plattform für Web und Mobile',
+          description: 'SaaS-Plattform für die digitale Transformation mit Web- und Mobile-Apps für automatisierte Geschäftsprozesse, live und in aktiver Entwicklung.',
           category: 'Web & Cloud',
           projectType: 'SaaS / B2B-Web- & Mobilplattform',
           database: 'Supabase (PostgreSQL)',
@@ -711,6 +849,8 @@ export function getProjects(locale: Locale): Project[] {
       if (proj.id === 'vibe-ai') {
         return {
           ...proj,
+          title: 'Vibe AI — Intelligenter Arbeitsassistent',
+          description: 'KI-gestützte Content- und Produktivitäts-Engine auf Basis generativer KI-Modelle (Entwicklung derzeit für eine strategische Neuarchitektur pausiert).',
           category: 'Web & Cloud',
           projectType: 'SaaS / KI-Produkt',
           database: 'Supabase (PostgreSQL)',
@@ -723,6 +863,8 @@ export function getProjects(locale: Locale): Project[] {
       if (proj.id === 'kryterion-engine') {
         return {
           ...proj,
+          title: 'Webassessor — Online-Prüfungsplattform von Kryterion',
+          description: 'Hochparallele, weltweite Plattform für Prüfungsaufsicht und Testdurchführung, die Tausende Kandidaten gleichzeitig im Produktivbetrieb bedient.',
           category: 'Enterprise & Automatisierung',
           projectType: 'Enterprise-Bewertungsplattform',
           database: 'MariaDB + Redis-Caching',
@@ -730,6 +872,126 @@ export function getProjects(locale: Locale): Project[] {
             'Skalierte zentrale Bewertungsengine mit hochparallelem Prüfungsstatus.',
             'Entwicklung einer mehrsprachigen Internationalisierungs- (i18n) und dynamischen Lokalisierungsengine für nahtlosen Sprachwechsel weltweit.',
             'Responsive Web-Benutzeroberflächen mit Vue.js, Bootstrap, Tailwind CSS und WCAG-Standards entwickelt.',
+          ],
+        };
+      }
+    }
+
+    if (locale === 'fr') {
+      if (proj.id === 'qapione-saas') {
+        return {
+          ...proj,
+          title: 'QAPione — Plateforme d\'assurance qualité automatisée',
+          description: 'Gestionnaire cloud-native de tests logiciels automatisés et de workflows QA, actuellement disponible en bêta publique.',
+          category: 'Web & Cloud',
+          projectType: 'Plateforme SaaS / B2B',
+          database: 'Supabase (PostgreSQL)',
+          highlights: [
+            'SaaS multi-locataire avec Supabase PostgreSQL, paiements Stripe et Row Level Security (RLS).',
+            'Exécution de tests automatisés, tableaux de bord en temps réel et hébergement cloud Vercel.',
+          ],
+        };
+      }
+      if (proj.id === 'stelifo-platform') {
+        return {
+          ...proj,
+          title: 'Stelifo — Plateforme SaaS & B2B web et mobile',
+          description: 'Plateforme SaaS de transformation numérique avec applications web et mobiles pour automatiser les processus métier, en ligne et en développement actif.',
+          category: 'Web & Cloud',
+          projectType: 'Plateforme SaaS / B2B Web & Mobile',
+          database: 'Supabase (PostgreSQL)',
+          highlights: [
+            'Application web et application mobile multiplateforme développées avec React Native.',
+            'Intégration des abonnements Stripe, emails transactionnels Resend.com et hébergement Vercel.',
+          ],
+        };
+      }
+      if (proj.id === 'vibe-ai') {
+        return {
+          ...proj,
+          title: 'Vibe AI — Assistant de travail intelligent',
+          description: 'Moteur de contenu et de productivité alimenté par des modèles d\'IA générative (développement actuellement en pause pour une refonte stratégique de l\'architecture).',
+          category: 'Web & Cloud',
+          projectType: 'Produit SaaS / IA',
+          database: 'Supabase (PostgreSQL)',
+          highlights: [
+            'Intégration de flux LLM pour la génération de prompts et la refactorisation de code.',
+            'Déployé sur Vercel avec l\'architecture Next.js App Router haute performance.',
+          ],
+        };
+      }
+      if (proj.id === 'kryterion-engine') {
+        return {
+          ...proj,
+          title: 'Webassessor — Plateforme d\'évaluation en ligne de Kryterion',
+          description: 'Plateforme mondiale de surveillance et de passage d\'examens à forte concurrence, au service de milliers de candidats simultanés en production.',
+          category: 'Entreprise & Automatisation',
+          projectType: 'Plateforme d\'Évaluation d\'Entreprise',
+          database: 'MariaDB + Cache Redis',
+          highlights: [
+            'Mise à l\'échelle du moteur d\'évaluation pour de forts volumes de candidats simultanés.',
+            'Conception d\'un moteur d\'internationalisation (i18n) et de localisation dynamique multilingue pour les candidats mondiaux.',
+            'Interfaces web réactives conçues avec Vue.js, Bootstrap, Tailwind CSS et conformité WCAG.',
+          ],
+        };
+      }
+    }
+
+    if (locale === 'nl') {
+      if (proj.id === 'qapione-saas') {
+        return {
+          ...proj,
+          title: 'QAPione — Geautomatiseerd platform voor kwaliteitsborging',
+          description: 'Cloud-native beheer van geautomatiseerde softwaretests en QA-workflows, momenteel live in openbare bèta.',
+          category: 'Web & Cloud',
+          projectType: 'SaaS / B2B Platform',
+          database: 'Supabase (PostgreSQL)',
+          highlights: [
+            'Multi-tenant SaaS met Supabase PostgreSQL, Stripe betalingen en Row Level Security (RLS).',
+            'Geautomatiseerde testuitvoering, realtime resultatendashboards en Vercel cloud hosting.',
+          ],
+        };
+      }
+      if (proj.id === 'stelifo-platform') {
+        return {
+          ...proj,
+          title: 'Stelifo — SaaS- & B2B-platform voor web en mobiel',
+          description: 'SaaS-platform voor digitale transformatie met web- en mobiele apps voor geautomatiseerde bedrijfsprocessen, live en in actieve ontwikkeling.',
+          category: 'Web & Cloud',
+          projectType: 'SaaS / B2B Web & Mobiel Platform',
+          database: 'Supabase (PostgreSQL)',
+          highlights: [
+            'Webapplicatie en cross-platform mobiele app gebouwd met React Native.',
+            'Geïntegreerde Stripe abonnementsbetalingen, Resend.com e-mails en Vercel hosting.',
+          ],
+        };
+      }
+      if (proj.id === 'vibe-ai') {
+        return {
+          ...proj,
+          title: 'Vibe AI — Intelligente werkassistent',
+          description: 'AI-gestuurde content- en productiviteitsengine op basis van generatieve AI-modellen (ontwikkeling momenteel gepauzeerd voor een strategische herziening van de architectuur).',
+          category: 'Web & Cloud',
+          projectType: 'SaaS / AI Product',
+          database: 'Supabase (PostgreSQL)',
+          highlights: [
+            'Geïntegreerde LLM API-streams voor promptgeneratie en code-refactoring.',
+            'Gehost op Vercel met hoogwaardige Next.js App Router architectuur.',
+          ],
+        };
+      }
+      if (proj.id === 'kryterion-engine') {
+        return {
+          ...proj,
+          title: 'Webassessor — Online examenplatform van Kryterion',
+          description: 'Wereldwijd platform voor examentoezicht en -afname met hoge gelijktijdigheid, dat in productie duizenden kandidaten tegelijk bedient.',
+          category: 'Enterprise & Automatisering',
+          projectType: 'Enterprise Examenplatform',
+          database: 'MariaDB + Redis Caching',
+          highlights: [
+            'Schaalbare assessment-engine met hoge gelijktijdigheid voor kandidaten wereldwijd.',
+            'Bouw van een meertalige i18n- en lokalisatie-engine voor soepele taalschakeling.',
+            'Responsieve webinterfaces gebouwd met Vue.js, Bootstrap, Tailwind CSS en WCAG-normen.',
           ],
         };
       }
@@ -864,10 +1126,10 @@ export function getEducation(locale: Locale): Education[] {
 
   return EDUCATION.map((edu) => {
     if (locale === 'ja') {
-      if (edu.id === 'msit') {
+      if (edu.id === 'mit') {
         return {
           ...edu,
-          degree: '情報技術修士 (MS IT)',
+          degree: '情報技術修士 (MIT)',
           institution: 'アテネオ・デ・ナガ大学',
           period: '2023年 — 現在',
           location: 'フィリピン ナガ市',
@@ -889,10 +1151,10 @@ export function getEducation(locale: Locale): Education[] {
     }
 
     if (locale === 'es') {
-      if (edu.id === 'msit') {
+      if (edu.id === 'mit') {
         return {
           ...edu,
-          degree: 'Maestría en Tecnologías de la Información (MS IT)',
+          degree: 'Maestría en Tecnologías de la Información (MIT)',
           institution: 'Universidad Ateneo de Naga',
           period: '2023 — Presente',
           location: 'Ciudad de Naga, Filipinas',
@@ -914,10 +1176,10 @@ export function getEducation(locale: Locale): Education[] {
     }
 
     if (locale === 'fil') {
-      if (edu.id === 'msit') {
+      if (edu.id === 'mit') {
         return {
           ...edu,
-          degree: 'Master of Science in Information Technology (MS IT)',
+          degree: 'Master of Information Technology (MIT)',
           institution: 'Ateneo de Naga University',
           badge: 'Kandidato sa Graduate School',
           period: '2023 — Kasalukuyan',
@@ -939,10 +1201,10 @@ export function getEducation(locale: Locale): Education[] {
     }
 
     if (locale === 'de') {
-      if (edu.id === 'msit') {
+      if (edu.id === 'mit') {
         return {
           ...edu,
-          degree: 'Master of Science in Information Technology (MS IT)',
+          degree: 'Master of Information Technology (MIT)',
           institution: 'Ateneo de Naga Universität',
           period: '2023 — Heute',
           location: 'Naga City, Philippinen',
@@ -964,10 +1226,10 @@ export function getEducation(locale: Locale): Education[] {
     }
 
     if (locale === 'ko') {
-      if (edu.id === 'msit') {
+      if (edu.id === 'mit') {
         return {
           ...edu,
-          degree: '정보기술 석사 (MS IT)',
+          degree: '정보기술 석사 (MIT)',
           institution: '아테네오 데 나가 대학교',
           period: '2023년 — 현재',
           location: '필리핀 나가 시',
@@ -989,10 +1251,10 @@ export function getEducation(locale: Locale): Education[] {
     }
 
     if (locale === 'zh') {
-      if (edu.id === 'msit') {
+      if (edu.id === 'mit') {
         return {
           ...edu,
-          degree: '信息技术硕士 (MS IT)',
+          degree: '信息技术硕士 (MIT)',
           institution: '雅典耀纳加大学',
           period: '2023年 — 至今',
           location: '菲律宾 纳加市',
@@ -1009,6 +1271,54 @@ export function getEducation(locale: Locale): Education[] {
           location: '菲律宾 卡马林斯州',
           badge: '已毕业',
           details: '具备扎实的计算机科学、数据结构和算法编程基础并顺利毕业。',
+        };
+      }
+    }
+
+    if (locale === 'fr') {
+      if (edu.id === 'mit') {
+        return {
+          ...edu,
+          degree: 'Master en Technologies de l\'Information (MIT)',
+          institution: 'Université Ateneo de Naga',
+          period: '2023 — Présent',
+          location: 'Naga City, Philippines',
+          badge: 'Master en cours',
+          details: 'Développement de systèmes et architecture d\'entreprise avancée.',
+        };
+      }
+      if (edu.id === 'bsit') {
+        return {
+          ...edu,
+          degree: 'Licence en Technologies de l\'Information (BS IT)',
+          institution: 'Université d\'État de Partido',
+          location: 'Camarines Sur, Philippines',
+          badge: 'Participant ACM-ICPC 2014',
+          details: 'Diplômé avec de solides bases en informatique, structures de données et programmation algorithmique. Participant à l\'ACM-ICPC 2014.',
+        };
+      }
+    }
+
+    if (locale === 'nl') {
+      if (edu.id === 'mit') {
+        return {
+          ...edu,
+          degree: 'Master in Informatietechnologie (MIT)',
+          institution: 'Ateneo de Naga Universiteit',
+          period: '2023 — Heden',
+          location: 'Naga City, Filipijnen',
+          badge: 'Masterstudent',
+          details: 'Systeemontwikkeling en geavanceerde enterprise-architectuur.',
+        };
+      }
+      if (edu.id === 'bsit') {
+        return {
+          ...edu,
+          degree: 'Bachelor of Science in Informatietechnologie (BS IT)',
+          institution: 'Partido Staatsuniversiteit',
+          location: 'Camarines Sur, Filipijnen',
+          badge: 'Deelnemer ACM-ICPC 2014',
+          details: 'Afgestudeerd met een sterke basis in informatica, datastructuren en algoritmisch programmeren. Deelnemer aan ACM-ICPC 2014.',
         };
       }
     }
@@ -1131,6 +1441,44 @@ export function getAchievements(locale: Locale): Achievement[] {
           title: '工程团队负责人晋升',
           organization: 'Kryterion, Inc.',
           description: '获晋升领导 Webassessor 平台的全栈工程团队，掌控架构、多语言本地化 (i18n)、团队 KPI 与绩效评估。',
+        };
+      }
+    }
+
+    if (locale === 'fr') {
+      if (ach.id === 'acm-icpc') {
+        return {
+          ...ach,
+          title: 'Participant national philippin à l\'ACM-ICPC',
+          organization: 'Concours international universitaire de programmation ACM',
+          description: 'Sélectionné comme participant national pour représenter l\'Université d\'État de Partido au prestigieux concours de programmation algorithmique ACM-ICPC.',
+        };
+      }
+      if (ach.id === 'team-lead-kryterion') {
+        return {
+          ...ach,
+          title: 'Promotion au poste de chef d\'équipe ingénierie',
+          organization: 'Kryterion, Inc.',
+          description: 'Promu à la tête de l\'équipe d\'ingénierie full-stack de la plateforme Webassessor, en charge de l\'architecture, des KPI de l\'équipe et des évaluations de performance (PAF).',
+        };
+      }
+    }
+
+    if (locale === 'nl') {
+      if (ach.id === 'acm-icpc') {
+        return {
+          ...ach,
+          title: 'ACM-ICPC Nationaal Deelnemer Filipijnen',
+          organization: 'ACM International Collegiate Programming Contest',
+          description: 'Geselecteerd als nationaal deelnemer om Partido Staatsuniversiteit te vertegenwoordigen in de prestigieuze ACM-ICPC-wedstrijd algoritmisch programmeren.',
+        };
+      }
+      if (ach.id === 'team-lead-kryterion') {
+        return {
+          ...ach,
+          title: 'Promotie tot Engineering Team Lead',
+          organization: 'Kryterion, Inc.',
+          description: 'Gepromoveerd tot leider van het full-stack engineeringteam voor het Webassessor-platform, verantwoordelijk voor architectuur, team-KPI\'s en PAF-beoordelingen.',
         };
       }
     }

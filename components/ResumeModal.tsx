@@ -21,6 +21,10 @@ export const ResumeModal: React.FC<ResumeModalProps> = ({ isOpen, onClose }) => 
     if (!isOpen) return;
 
     previousActiveElementRef.current = document.activeElement as HTMLElement;
+    // Fill the space of the hidden scrollbar, so the page behind doesn't jump sideways
+    const scrollbarWidth = `${window.innerWidth - document.documentElement.clientWidth}px`;
+    document.body.style.paddingRight = scrollbarWidth;
+    document.documentElement.style.setProperty('--hidden-scrollbar', scrollbarWidth);
     document.body.style.overflow = 'hidden';
 
     setTimeout(() => closeButtonRef.current?.focus(), 50);
@@ -59,6 +63,8 @@ export const ResumeModal: React.FC<ResumeModalProps> = ({ isOpen, onClose }) => 
 
     return () => {
       document.body.style.overflow = '';
+      document.body.style.paddingRight = '';
+      document.documentElement.style.removeProperty('--hidden-scrollbar');
       window.removeEventListener('keydown', handleKeyDown);
 
       if (previousActiveElementRef.current) {
@@ -75,8 +81,7 @@ export const ResumeModal: React.FC<ResumeModalProps> = ({ isOpen, onClose }) => 
     if (typeof navigator !== 'undefined' && navigator.share) {
       try {
         await navigator.share({
-          title: 'Alejo Rostata — CV (Software Engineer & Team Lead)',
-          text: 'View Alejo Rostata\'s Curriculum Vitae on his official portfolio',
+          title: `${PERSONAL_INFO.name} — ${t('cvModal.title')}`,
           url: cvShareUrl,
         });
         return;
@@ -96,7 +101,7 @@ export const ResumeModal: React.FC<ResumeModalProps> = ({ isOpen, onClose }) => 
 
   return (
     <div
-      className="fixed inset-0 z-[100] flex items-center justify-center p-2.5 sm:p-6 bg-slate-950/80 backdrop-blur-md animate-in fade-in duration-200"
+      className="fixed inset-0 z-[100] flex items-center justify-center p-2.5 sm:p-6 bg-[#15171a]/80"
       onClick={onClose}
       role="dialog"
       aria-modal="true"
@@ -104,21 +109,21 @@ export const ResumeModal: React.FC<ResumeModalProps> = ({ isOpen, onClose }) => 
     >
       <div
         ref={modalRef}
-        className="relative w-full max-w-4xl h-[90vh] max-h-[850px] bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl shadow-2xl overflow-hidden flex flex-col animate-in zoom-in-95 duration-200"
+        className="relative w-full max-w-4xl h-[90vh] max-h-[850px] bg-ground border border-line rounded-md overflow-hidden flex flex-col"
         onClick={(e) => e.stopPropagation()}
       >
         {/* Modal Top Header Bar */}
-        <div className="flex items-center justify-between p-3.5 sm:p-5 border-b border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-950 shrink-0">
+        <div className="flex items-center justify-between p-3.5 sm:p-5 border-b border-line bg-tint shrink-0">
           <div className="flex items-center gap-2.5 sm:gap-3 min-w-0">
-            <div className="p-2 rounded-xl bg-blue-50 dark:bg-blue-500/10 border border-blue-200 dark:border-blue-500/30 text-blue-600 dark:text-blue-400 shrink-0">
+            <div className="p-2 rounded-sm bg-tint border border-line text-ink shrink-0">
               <FileText className="w-5 h-5" aria-hidden="true" />
             </div>
             <div className="truncate">
-              <h2 id="resume-modal-title" className="text-sm sm:text-base font-extrabold text-slate-900 dark:text-slate-100 truncate">
+              <h2 id="resume-modal-title" className="text-sm sm:text-base font-medium text-ink truncate">
                 {t('cvModal.title')} — {PERSONAL_INFO.name}
               </h2>
-              <p className="text-[11px] sm:text-xs text-slate-600 dark:text-slate-400 flex items-center gap-1 mt-0.5 truncate">
-                <ShieldCheck className="w-3.5 h-3.5 text-blue-600 dark:text-blue-400 shrink-0" aria-hidden="true" />
+              <p className="text-[11px] sm:text-xs text-soft flex items-center gap-1 mt-0.5 truncate">
+                <ShieldCheck className="w-3.5 h-3.5 text-ink shrink-0" aria-hidden="true" />
                 <span className="truncate">{t('cvModal.verifiedPdf')}</span>
               </p>
             </div>
@@ -129,51 +134,51 @@ export const ResumeModal: React.FC<ResumeModalProps> = ({ isOpen, onClose }) => 
             ref={closeButtonRef}
             onClick={onClose}
             type="button"
-            className="w-9 h-9 rounded-xl bg-slate-200/60 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-slate-300 dark:hover:bg-slate-700 transition-colors flex items-center justify-center shrink-0 cursor-pointer focus-visible:ring-2 focus-visible:ring-blue-500"
-            aria-label="Close modal dialog"
+            className="w-9 h-9 rounded-sm text-soft hover:text-ink hover:bg-ground transition-colors flex items-center justify-center shrink-0 cursor-pointer"
+            aria-label={t('cvModal.closeBtn')}
           >
             <X className="w-5 h-5" aria-hidden="true" />
           </button>
         </div>
 
         {/* Modal Body: PDF Container & Mobile Notification Banner */}
-        <div className="flex-1 min-h-0 bg-slate-100 dark:bg-slate-950 p-2.5 sm:p-4 flex flex-col space-y-2.5 overflow-hidden">
+        <div className="flex-1 min-h-0 bg-tint p-2.5 sm:p-4 flex flex-col space-y-2.5 overflow-hidden">
           
           {/* Mobile PDF Notice Banner */}
-          <div className="sm:hidden p-2.5 rounded-xl bg-blue-50 dark:bg-blue-950/40 border border-blue-200 dark:border-blue-800/60 text-[11px] font-medium text-blue-900 dark:text-blue-300 text-center shrink-0">
+          <div className="sm:hidden p-2.5 rounded-sm bg-tint border border-line text-[11px] font-medium text-ink text-center shrink-0">
             {t('cvModal.mobileNotice')}
           </div>
 
           {/* Embedded PDF iframe */}
-          <div className="flex-1 min-h-0 rounded-xl overflow-hidden border border-slate-200 dark:border-slate-800 bg-white">
+          <div className="flex-1 min-h-0 rounded-sm overflow-hidden border border-line bg-ground">
             <iframe
               src="/alejo_rostata_cv.pdf#toolbar=1&navpanes=0&view=FitH"
-              title="Alejo Rostata PDF Resume"
+              title={`${t('cvModal.title')} — ${PERSONAL_INFO.name} (PDF)`}
               className="w-full h-full border-0"
             />
           </div>
         </div>
 
         {/* Modal Action Footer Bar */}
-        <div className="p-3.5 sm:p-4 border-t border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-950 shrink-0">
+        <div className="p-3.5 sm:p-4 border-t border-line bg-tint shrink-0">
           <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-2.5">
             
             {/* Left Secondary Actions */}
-            <div className="flex items-center gap-2">
+            <div className="relative flex flex-wrap items-center gap-2">
+              <span role="status" className="sr-only">{copiedShare ? t('cvModal.copyLinkSuccess') : ''}</span>
               <button
                 onClick={handleShareCV}
                 type="button"
-                className="flex-1 sm:flex-initial h-10 px-3.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-200 hover:text-blue-600 dark:hover:text-blue-400 font-bold text-xs flex items-center justify-center gap-1.5 transition-all shadow-xs cursor-pointer focus-visible:ring-2 focus-visible:ring-blue-500"
-                title="Share link to CV"
+                className="flex-1 sm:flex-initial h-10 px-3.5 rounded-sm bg-ground border border-edge text-ink hover:border-ink font-medium text-xs flex items-center justify-center gap-1.5 transition-all cursor-pointer"
               >
                 {copiedShare ? (
                   <>
-                    <Check className="w-3.5 h-3.5 text-emerald-500" aria-hidden="true" />
-                    <span className="text-emerald-600 dark:text-emerald-400">{t('cvModal.copyLinkSuccess')}</span>
+                    <Check className="w-3.5 h-3.5 text-ink" aria-hidden="true" />
+                    <span className="text-ink">{t('cvModal.copyLinkSuccess')}</span>
                   </>
                 ) : (
                   <>
-                    <Share2 className="w-3.5 h-3.5 text-blue-600 dark:text-blue-400" aria-hidden="true" />
+                    <Share2 className="w-3.5 h-3.5 text-ink" aria-hidden="true" />
                     <span>{t('cvModal.shareBtn')}</span>
                   </>
                 )}
@@ -183,9 +188,9 @@ export const ResumeModal: React.FC<ResumeModalProps> = ({ isOpen, onClose }) => 
                 href="/alejo_rostata_cv.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex-1 sm:flex-initial h-10 px-3.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-200 hover:text-blue-600 dark:hover:text-blue-400 font-bold text-xs flex items-center justify-center gap-1.5 transition-all shadow-xs focus-visible:ring-2 focus-visible:ring-blue-500"
+                className="flex-1 sm:flex-initial h-10 px-3.5 rounded-sm bg-ground border border-edge text-ink hover:border-ink font-medium text-xs flex items-center justify-center gap-1.5 transition-all"
               >
-                <ExternalLink className="w-3.5 h-3.5 text-blue-600 dark:text-blue-400" aria-hidden="true" />
+                <ExternalLink className="w-3.5 h-3.5 text-ink" aria-hidden="true" />
                 <span>{t('cvModal.openNewTab')}</span>
               </a>
             </div>
@@ -195,7 +200,7 @@ export const ResumeModal: React.FC<ResumeModalProps> = ({ isOpen, onClose }) => 
               <a
                 href="/alejo_rostata_cv.pdf"
                 download="CV (Software Engineer) - Alejo Rostata.pdf"
-                className="w-full sm:w-auto h-10 px-5 rounded-xl bg-blue-600 hover:bg-blue-700 active:bg-blue-800 text-white font-bold text-xs flex items-center justify-center gap-2 transition-all shadow-sm focus-visible:ring-2 focus-visible:ring-blue-500"
+                className="w-full sm:w-auto h-10 px-5 rounded-sm bg-ink hover:opacity-90 text-ground font-medium text-xs flex items-center justify-center gap-2 transition-all"
               >
                 <Download className="w-4 h-4" aria-hidden="true" />
                 <span>{t('cvModal.downloadBtn')}</span>

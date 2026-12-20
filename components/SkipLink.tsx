@@ -1,12 +1,17 @@
+'use client';
+
 import React from 'react';
+import { useLanguage } from '@/context/LanguageContext';
 
 export const SkipLink: React.FC = () => {
+  const { t } = useLanguage();
+
   return (
     <a
       href="#main-content"
-      className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:px-4 focus:py-2 focus:bg-emerald-500 focus:text-slate-950 focus:font-semibold focus:rounded-md focus:shadow-lg focus:outline-none"
+      className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[60] focus:px-4 focus:py-2 focus:bg-ink focus:text-ground focus:font-medium focus:rounded-md focus:outline-none"
     >
-      Skip to main content
+      {t('a11y.skipToContent')}
     </a>
   );
 };

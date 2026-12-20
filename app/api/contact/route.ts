@@ -1,13 +1,35 @@
 import { NextResponse } from 'next/server';
 import { Resend } from 'resend';
+import { escapeHtml, sanitizeMessageHtml } from '@/lib/emailHtml';
+
+const EMAIL_PATTERN = /^[^\s@<>"]+@[^\s@<>"]+\.[^\s@<>"]+$/;
+
+const toSingleLine = (value: unknown) =>
+  typeof value === 'string' ? value.replace(/\s+/g, ' ').trim() : '';
 
 export async function POST(request: Request) {
   try {
-    const { name, email, subject, message, attachments, attachment } = await request.json();
+    const body = await request.json();
+    const { attachments, attachment } = body;
+    const name = toSingleLine(body.name);
+    const email = toSingleLine(body.email);
+    const subject = toSingleLine(body.subject);
+    const message = typeof body.message === 'string' ? body.message : '';
+    const hasMessage = /<img\s/i.test(message) || message.replace(/<[^<>]*>/g, '').trim() !== '';
 
-    if (!name || !email || !message) {
+    if (!name || !email || !hasMessage) {
       return NextResponse.json({ error: 'Missing required fields' }, { status: 400 });
     }
+
+    if (!EMAIL_PATTERN.test(email)) {
+      return NextResponse.json({ error: 'Invalid email address' }, { status: 400 });
+    }
+
+    // Everything the visitor typed is escaped before it goes into the HTML email below.
+    const safeName = escapeHtml(name);
+    const safeEmail = escapeHtml(email);
+    const safeSubject = escapeHtml(subject);
+    const mailtoHref = `mailto:${encodeURIComponent(email).replace('%40', '@')}`;
 
     const apiKey = process.env.RESEND_API_KEY;
 
@@ -36,10 +58,10 @@ export async function POST(request: Request) {
     if (rawList.length > 0) {
       attachmentsPayload = [];
       for (const item of rawList) {
-        if (!item.name || !item.content) continue;
+        if (typeof item?.name !== 'string' || typeof item?.content !== 'string' || !item.name || !item.content) continue;
         const buffer = Buffer.from(item.content, 'base64');
         const sizeMB = (buffer.length / (1024 * 1024)).toFixed(2);
-        attachmentDetailsHtml += `<div style="color: #2563eb; font-weight: 600; margin-top: 2px;">📎 ${item.name} (${sizeMB} MB)</div>`;
+        attachmentDetailsHtml += `<div style="color: #2563eb; font-weight: 600; margin-top: 2px;">📎 ${escapeHtml(item.name)} (${sizeMB} MB)</div>`;
         attachmentsPayload.push({
           filename: item.name,
           content: buffer,
@@ -67,7 +89,7 @@ export async function POST(request: Request) {
           </div>
 
           <h2 style="color: #0f172a; margin-top: 0; margin-bottom: 8px; font-size: 22px; font-weight: 800; tracking: -0.02em;">
-            New Inquiry from ${name}
+            New Inquiry from ${safeName}
           </h2>
           <p style="color: #64748b; font-size: 13px; margin: 0 0 20px 0;">
             A potential client or recruiter submitted a direct message via your portfolio website.
@@ -79,15 +101,15 @@ export async function POST(request: Request) {
           <table style="width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 14px;">
             <tr>
               <td style="padding: 6px 0; color: #64748b; font-weight: 600; width: 120px;">Sender Name:</td>
-              <td style="padding: 6px 0; color: #0f172a; font-weight: 700;">${name}</td>
+              <td style="padding: 6px 0; color: #0f172a; font-weight: 700;">${safeName}</td>
             </tr>
             <tr>
               <td style="padding: 6px 0; color: #64748b; font-weight: 600;">Email Address:</td>
-              <td style="padding: 6px 0;"><a href="mailto:${email}" style="color: #2563eb; font-weight: 600; text-decoration: none;">${email}</a></td>
+              <td style="padding: 6px 0;"><a href="${mailtoHref}" style="color: #2563eb; font-weight: 600; text-decoration: none;">${safeEmail}</a></td>
             </tr>
             <tr>
               <td style="padding: 6px 0; color: #64748b; font-weight: 600;">Subject:</td>
-              <td style="padding: 6px 0; color: #0f172a;">${subject || 'N/A'}</td>
+              <td style="padding: 6px 0; color: #0f172a;">${safeSubject || 'N/A'}</td>
             </tr>
             ${attachmentDetailsHtml ? `
             <tr>
@@ -101,14 +123,14 @@ export async function POST(request: Request) {
           <div style="margin-bottom: 24px;">
             <p style="color: #475569; font-size: 12px; font-weight: 700; uppercase; tracking: 0.05em; margin: 0 0 8px 0;">Message Content:</p>
             <div style="background-color: #f8fafc; padding: 18px; border-radius: 12px; font-size: 14px; line-height: 1.6; color: #1e293b; border: 1px solid #e2e8f0;">
-              ${message}
+              ${sanitizeMessageHtml(message)}
             </div>
           </div>
 
           <!-- Quick Action Button -->
           <div style="text-align: center; margin-bottom: 24px;">
-            <a href="mailto:${email}" style="display: inline-block; padding: 12px 24px; border-radius: 10px; background-color: #2563eb; color: #ffffff; font-weight: 700; font-size: 13px; text-decoration: none; box-shadow: 0 2px 4px rgba(37, 99, 235, 0.2);">
-              Reply directly to ${name} (${email})
+            <a href="${mailtoHref}" style="display: inline-block; padding: 12px 24px; border-radius: 10px; background-color: #2563eb; color: #ffffff; font-weight: 700; font-size: 13px; text-decoration: none; box-shadow: 0 2px 4px rgba(37, 99, 235, 0.2);">
+              Reply directly to ${safeName} (${safeEmail})
             </a>
           </div>
 

@@ -2,15 +2,15 @@ import { Experience, Education, Achievement, SkillCategory, Project } from '@/ty
 
 export const PERSONAL_INFO = {
   name: 'Alejo Rostata',
-  title: 'Full Stack Software Engineer & Team Lead',
+  title: 'Senior Software Engineer & Team Lead',
   location: 'Naga City, Camarines Sur, Philippines',
   email: 'alejorostata@gmail.com',
-  viberPhone: '+63 949 575 6987',
+  viberPhone: '+63 919 082 2089',
   linkedin: 'https://www.linkedin.com/in/alejorostata/',
   github: 'https://github.com/alejorostata',
-  availability: 'Available for Full-Stack & Engineering Lead Roles',
+  availability: 'Full Stack Software Engineer & Team Lead',
   summary:
-    'Seasoned Full Stack Software Engineer & Team Lead with nearly a decade of experience architecting and delivering web, desktop, and mobile systems. Proven leader driving engineering team performance (KPIs & PAF) while delivering modern scalable applications with WCAG AA Accessibility standards.',
+    'Seasoned Senior Full Stack Software Engineer & Team Lead with nearly a decade of experience architecting and delivering web, desktop, and mobile systems. Proven leader driving engineering team performance (KPIs & PAF) while delivering modern scalable applications with WCAG AA Accessibility standards.',
 };
 
 export const EXPERIENCES: Experience[] = [
@@ -19,19 +19,32 @@ export const EXPERIENCES: Experience[] = [
     role: 'Software Engineering Team Lead',
     company: 'Kryterion, Inc. (Webassessor Platform)',
     location: 'Remote / Phoenix, Arizona, USA',
-    period: 'Oct 2024 — Present',
-    isCurrent: true,
-    summary: 'Architecting and leading multi-tenant enterprise SaaS applications while providing technical oversight and sprint governance in Jira for 20 Software Engineers across 4 cross-functional sub-teams.',
+    period: 'Oct 2024 — Sept 2026',
+    website: 'https://www.kryterion.com/',
+    summary: 'Led four engineering teams on Webassessor, Kryterion\'s online exam platform, while staying hands-on in the code.',
     responsibilities: [
-      'Architect and lead development of multi-tenant enterprise SaaS applications using Java (Spring Boot), TypeScript, Next.js, Vue.js, and SQL databases.',
-      'Provide technical oversight and sprint governance in Jira for 20 Software Engineers across 4 cross-functional sub-teams.',
-      'Accelerate engineering delivery and code review standards by integrating AI-assisted developer tooling (GitHub Copilot, Claude Code AI, Gemini).',
-      'Maintain active coding velocity delivering 8+ story points per sprint, focusing on core RESTful APIs, secure business logic, and system stability.',
-      'Oversee site performance optimization and Web Accessibility (a11y / WCAG) compliance audits using Chrome DevTools & Lighthouse.',
-      'Coordinate deployment pipelines, code freezes, and production rollouts with Release Managers and DevOps teams across QA, UAT, and production.',
-      'Mentor engineers through scheduled 1-on-1 sessions, KPI performance evaluations (PAFs), and technical career growth roadmaps.',
+      'Designed and led the development of multi-tenant SaaS applications for Webassessor with Java (Spring Boot), TypeScript, Next.js, Vue.js and SQL databases.',
+      'Guided four teams through planning, technical decisions and every sprint in Jira.',
+      'Sped up development and raised code review standards with AI tools (GitHub Copilot, Claude Code AI, Gemini).',
+      'Kept coding every sprint, mainly on RESTful APIs, secure business logic and system stability.',
+      'Oversaw speed improvements and accessibility (WCAG) audits with Chrome DevTools and Lighthouse.',
+      'Coordinated code freezes and releases with release managers and DevOps, from QA and UAT to production.',
+      'Mentored engineers in regular 1-on-1s, reviewed their performance and helped them plan their careers.',
     ],
-    technologies: ['Java 11/17/21 (Spring Boot)', 'Spring MVC', 'Spring Data JPA', 'Spring Security', 'TypeScript', 'Next.js', 'Vue.js', 'React Native', 'Flutter', 'Node.js', 'Tailwind CSS', 'Bootstrap', 'MariaDB', 'PostgreSQL', 'Liquibase', 'JWT', 'REST API', 'AWS (S3, CloudWatch, EC2)', 'Twilio API', 'Stripe', 'Resend.com', 'Docker', 'Jenkins CI/CD', 'Git', 'Jira', 'Postman', 'Lighthouse', 'a11y / WCAG', '1-on-1 Mentorship', 'Agile Scrum'],
+    technologies: [
+      // Java, then the other languages and APIs
+      'Java 11/17/21 (Spring Boot)', 'Spring MVC', 'Spring Data JPA', 'Spring Security', 'Struts', 'OAuth 2.0 / OIDC', 'JWT', 'REST API', 'Swagger', 'Postman', 'Node.js', 'Python',
+      // Databases & Messaging
+      'MariaDB / MySQL', 'Redis', 'Liquibase', 'RabbitMQ',
+      // Frontend & Mobile
+      'Next.js', 'Vue.js', 'React', 'React Native', 'Flutter', 'TypeScript', 'Tailwind CSS', 'Bootstrap',
+      // Cloud & DevOps
+      'AWS (S3, EC2, CloudWatch, Rekognition)', 'DataDog', 'Docker', 'Ansible', 'Jenkins CI/CD', 'JFrog', 'Git',
+      // Integrations, AI & Standards
+      'Stripe', 'Twilio API', 'GitHub Copilot', 'Claude Code AI', 'Gemini / Antigravity', 'a11y / WCAG', 'Lighthouse',
+      // Leadership & Agile
+      'Jira', 'Agile Scrum', 'Sprint Governance', '1-on-1 Mentorship', 'KPI & PAF Evaluations',
+    ],
   },
   {
     id: 'kryterion-engineer',
@@ -39,15 +52,27 @@ export const EXPERIENCES: Experience[] = [
     company: 'Kryterion, Inc. (Webassessor Platform)',
     location: 'Remote / Phoenix, Arizona, USA',
     period: 'Nov 2023 — Oct 2024',
-    summary: 'Engineered scalable backend microservices, AWS Cloud integrations, payment/communication APIs, and automated schema migrations.',
+    website: 'https://www.kryterion.com/',
+    summary: 'Built backend services for Webassessor, with AWS, payment and messaging integrations and automated database changes.',
     responsibilities: [
-      'Engineered scalable backend services and microservices using Java 11/17/21 (Spring Boot, MVC, JPA, Security) and Node.js in a remote environment.',
-      'Built AWS Cloud integrations: S3 file processing pipelines, AWS Rekognition identity verification, and CloudWatch/DataDog monitoring.',
-      'Integrated payment processing and communication APIs (Stripe, Resend.com, Twilio) for secure transactions, SMS/email pipelines, and OTP workflows.',
-      'Developed and validated secure RESTful APIs (JWT) using Postman, with RabbitMQ queuing and automated schema migrations via Liquibase.',
-      'Utilized Docker, Jenkins CI/CD pipelines, and Jira to support rapid and reliable release cycles.',
+      'Built scalable backend services and microservices with Java (Spring Boot) and Node.js.',
+      'Used AWS S3 to process files, AWS Rekognition to verify identities, and CloudWatch and DataDog to monitor the system.',
+      'Connected payments, email and text messages through Stripe, Resend.com and Twilio, including one-time passcodes.',
+      'Secured RESTful APIs with JWT, tested them in Postman, and used RabbitMQ for queues and Liquibase for database changes.',
+      'Used Docker, Jenkins CI/CD and Jira to keep releases quick and reliable.',
     ],
-    technologies: ['Java 11/17/21 (Spring Boot)', 'Spring MVC', 'Spring Data JPA', 'Spring Security', 'Node.js', 'Express.js', 'Vue.js', 'Next.js', 'Flutter', 'React Native', 'AWS (S3, Rekognition, CloudWatch)', 'DataDog', 'MariaDB', 'PostgreSQL', 'Liquibase', 'JWT', 'REST API', 'RabbitMQ', 'Twilio API', 'Stripe', 'Resend.com', 'Docker', 'Jenkins CI/CD', 'Postman', 'Git', 'Jira'],
+    technologies: [
+      // Java, then the other languages and APIs
+      'Java 11/17/21 (Spring Boot)', 'Spring MVC', 'Spring Data JPA', 'Spring Security', 'Struts', 'OAuth 2.0 / OIDC', 'JWT', 'REST API', 'Swagger', 'Postman', 'Node.js', 'Python',
+      // Databases & Messaging
+      'MariaDB / MySQL', 'Redis', 'Liquibase', 'RabbitMQ',
+      // Frontend & Mobile
+      'Next.js', 'Vue.js', 'React', 'React Native', 'Flutter', 'TypeScript', 'Tailwind CSS', 'Bootstrap',
+      // Cloud & DevOps
+      'AWS (S3, EC2, CloudWatch, Rekognition)', 'DataDog', 'Docker', 'Ansible', 'Jenkins CI/CD', 'JFrog', 'Git', 'Jira',
+      // Integrations, AI & Standards
+      'Stripe', 'Twilio API', 'GitHub Copilot', 'Claude Code AI', 'Gemini / Antigravity', 'a11y / WCAG', 'Lighthouse',
+    ],
   },
   {
     id: 'caceres-fullstack',
@@ -55,14 +80,23 @@ export const EXPERIENCES: Experience[] = [
     company: 'Archdiocese of Caceres',
     location: 'Hybrid / Naga City, Philippines',
     period: 'Sept 2021 — Nov 2023',
-    summary: 'Designed and deployed multi-tenant enterprise web and mobile applications, REST APIs, and database architectures.',
+    summary: 'Built web, desktop and mobile applications for the archdiocese, along with their APIs and databases.',
     responsibilities: [
-      'Designed and deployed multi-tenant enterprise web applications with isolated tenant databases utilizing Java, PHP, and modern web frameworks.',
-      'Created and secured REST APIs for administrative workflows, financial reporting, and document automation.',
-      'Set up server environments and built custom cross-platform desktop and mobile applications for organizational operations.',
-      'Conducted query optimization and data auditing across Relational and NoSQL databases (MySQL, CouchDB/PouchDB) ensuring high availability and compliance.',
+      'Designed and launched multi-tenant web applications with a separate database for each tenant, using Java, PHP and modern web frameworks.',
+      'Created secure REST APIs for administrative work, financial reports and document automation.',
+      'Set up the servers and built custom desktop and mobile apps for the organization\'s operations.',
+      'Tuned queries and audited data in relational and NoSQL databases (MySQL, CouchDB/PouchDB) to keep systems available and compliant.',
     ],
-    technologies: ['Java', 'PHP', 'React', 'Node.js', 'Bootstrap', 'Electron JS', 'Python', 'MySQL', 'CouchDB', 'PouchDB', 'Google Maps API', 'REST API', 'Git', 'Jenkins CI/CD', 'Docker', 'Relational & NoSQL', 'Android Studio'],
+    technologies: [
+      // Java, then the other languages and APIs
+      'Java 11/17/21 (Spring Boot)', 'Spring MVC', 'Spring Data JPA', 'Spring Security', 'JWT', 'REST API', 'Node.js', 'Express.js', 'PHP', 'WordPress', 'WooCommerce', 'Elementor', 'C# (.NET)',
+      // Databases
+      'MySQL', 'SQLite', 'CouchDB', 'PouchDB', 'Relational & NoSQL',
+      // Frontend, Mobile & Desktop
+      'Next.js', 'React', 'React Native', 'Flutter', 'Android Studio (Java)', 'Electron JS', 'TypeScript', 'Bootstrap',
+      // Cloud, DevOps & Integrations
+      'Cloudflare', 'Vercel', 'Docker', 'Jenkins CI/CD', 'Git', 'Trello', 'PayMongo', 'Resend.com', 'Google Maps API',
+    ],
   },
   {
     id: 'caceres-system',
@@ -70,26 +104,47 @@ export const EXPERIENCES: Experience[] = [
     company: 'Archdiocese of Caceres',
     location: 'On-Site / Naga City, Philippines',
     period: 'Dec 2016 — Aug 2021',
-    summary: 'Modernized departmental operations through custom digital solutions, relational/NoSQL databases, and accessible user interfaces.',
+    summary: 'Built custom software that modernized how the departments worked.',
     responsibilities: [
-      'Modernized departmental operations through custom digital solutions for scheduling, record management, and contribution tracking.',
-      'Structured relational and NoSQL databases (MySQL, CouchDB), authored backend business logic, and delivered accessible user interfaces.',
+      'Built custom software for scheduling, record keeping and contribution tracking.',
+      'Designed relational and NoSQL databases (MySQL, CouchDB), wrote the backend logic and built accessible user interfaces.',
     ],
-    technologies: ['Java', 'PHP', 'Electron JS', 'Python', 'MySQL', 'CouchDB', 'Android Studio', 'Git', 'Troubleshooting'],
+    technologies: [
+      'Java', 'Android Studio (Java)', 'PHP', 'Python', 'MySQL', 'CouchDB', 'Relational & NoSQL', 'REST API', 'Electron JS', 'Bootstrap', 'Git'
+    ],
   },
 ];
 
 export const PROJECTS: Project[] = [
+  {
+    id: 'kryterion-engine',
+    title: 'Webassessor — Kryterion Online Assessment Platform',
+    category: 'Enterprise & Automation',
+    categoryKey: 'Enterprise & Automation',
+    projectType: 'Enterprise Assessment Platform',
+    status: 'production',
+    company: 'Kryterion, Inc.',
+    liveUrl: 'https://www.webassessor.com/',
+    database: 'MariaDB + Redis Caching',
+    description: 'High-concurrency global exam proctoring and test delivery platform serving thousands of candidates simultaneously in active production.',
+    techStack: ['Java (Spring Boot)', 'Vue.js', 'Next.js', 'Bootstrap', 'Tailwind CSS', 'MariaDB', 'Redis', 'Docker', 'Jenkins'],
+    highlights: [
+      'Scaled core assessment delivery engine with high-concurrency exam session state.',
+      'Engineered multi-language internationalization (i18n) and dynamic localization engine supporting seamless language switching for global test candidates.',
+      'Engineered responsive web interfaces using Vue.js, Bootstrap, and Tailwind CSS with WCAG accessibility standards.',
+    ],
+  },
   {
     id: 'qapione-saas',
     title: 'QAPione — Automated Quality Assurance Platform',
     category: 'Web & Cloud',
     categoryKey: 'Web & Cloud',
     projectType: 'SaaS / B2B Platform',
+    status: 'beta',
     database: 'Supabase (PostgreSQL)',
-    description: 'Cloud-native automated software testing and QA workflow manager.',
+    description: 'Cloud-native automated software testing and QA workflow manager, currently live in public beta.',
     liveUrl: 'https://www.qapione.com/',
-    techStack: ['Next.js', 'Vue.js', 'TypeScript', 'Supabase', 'Tailwind CSS', 'Shadcn UI', 'Stripe', 'Vercel'],
+    techStack: ['Next.js', 'Vue.js', 'TypeScript', 'Tailwind CSS', 'Shadcn UI', 'Supabase', 'Stripe', 'Vercel'],
     highlights: [
       'Multi-tenant SaaS with Supabase PostgreSQL, Stripe payments, and Row Level Security.',
       'Automated test suite execution, real-time result dashboards, and Vercel cloud hosting.',
@@ -101,10 +156,11 @@ export const PROJECTS: Project[] = [
     category: 'Web & Cloud',
     categoryKey: 'Web & Cloud',
     projectType: 'SaaS / B2B Web & Mobile Platform',
+    status: 'active_dev',
     database: 'Supabase (PostgreSQL)',
-    description: 'Digital transformation SaaS platform featuring web and mobile apps for automated business workflows.',
+    description: 'Digital transformation SaaS platform with web and mobile apps for automated business workflows, in active live development.',
     liveUrl: 'https://stelifo.com/',
-    techStack: ['Next.js', 'React', 'React Native', 'Supabase', 'Shadcn UI', 'Tailwind CSS', 'Stripe', 'Resend.com', 'Vercel'],
+    techStack: ['Next.js', 'React', 'React Native', 'Tailwind CSS', 'Shadcn UI', 'Supabase', 'Stripe', 'Resend.com', 'Vercel'],
     highlights: [
       'Web application platform and cross-platform mobile app built with React Native.',
       'Integrated Stripe subscription payments, Resend.com transactional emails, and Vercel hosting.',
@@ -116,65 +172,51 @@ export const PROJECTS: Project[] = [
     category: 'Web & Cloud',
     categoryKey: 'Web & Cloud',
     projectType: 'SaaS / AI Product',
+    status: 'paused',
     database: 'Supabase (PostgreSQL)',
-    description: 'AI-driven content and productivity engine powered by generative AI models.',
+    description: 'AI-driven content and productivity engine powered by generative AI models (development currently paused for strategic re-architecture).',
     liveUrl: 'https://vibe-ai-rho.vercel.app/',
-    techStack: ['Next.js', 'React', 'TypeScript', 'Supabase', 'Shadcn UI', 'Tailwind CSS', 'Vercel'],
+    techStack: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'Shadcn UI', 'Supabase', 'Vercel'],
     highlights: [
       'Integrated LLM API streams for prompt generation and code refactoring.',
       'Deployed on Vercel with high-performance Next.js App Router architecture.',
     ],
   },
-  {
-    id: 'kryterion-engine',
-    title: 'Webassessor — Kryterion Online Assessment Platform',
-    category: 'Enterprise & Automation',
-    categoryKey: 'Enterprise & Automation',
-    projectType: 'Enterprise Assessment Platform',
-    company: 'Kryterion, Inc.',
-    database: 'MariaDB + Redis Caching',
-    description: 'High-concurrency global exam proctoring and test delivery platform serving thousands of candidates simultaneously.',
-    techStack: ['Java (Spring Boot)', 'Vue.js', 'Next.js', 'Bootstrap', 'Tailwind CSS', 'MariaDB', 'Redis', 'Docker', 'Jenkins'],
-    highlights: [
-      'Scaled core assessment delivery engine with high-concurrency exam session state.',
-      'Engineered multi-language internationalization (i18n) and dynamic localization engine supporting seamless language switching for global test candidates.',
-      'Engineered responsive web interfaces using Vue.js, Bootstrap, and Tailwind CSS with WCAG accessibility standards.',
-    ],
-  },
 ];
 
+// Listed in reading order: related skills sit next to each other, and the short list keeps the same order.
 export const SKILL_CATEGORIES: SkillCategory[] = [
   {
     id: 'backend',
     name: 'Backend & Frameworks',
-    skills: ['Java 11/17/21', 'Spring Boot', 'Spring MVC', 'Spring Data JPA/Hibernate', 'Spring Security (JWT)', 'C# / .NET', 'PHP / Laravel', 'Node.js / Express.js', 'Python', 'REST APIs', 'Microservices'],
+    skills: ['Java 11/17/21', 'Spring Boot', 'Spring MVC', 'Spring Data JPA/Hibernate', 'Spring Security (JWT)', 'Node.js / Express.js', 'PHP / Laravel', 'C# / .NET', 'C++', 'Python', 'SQL', 'REST APIs', 'Microservices', 'Monolith Architecture'],
   },
   {
     id: 'frontend',
     name: 'Frontend & Mobile',
-    skills: ['Next.js (App Router)', 'Vue.js', 'React', 'TypeScript', 'React Native (iOS & Android)', 'Flutter (iOS & Android)', 'Electron.js', 'Shadcn UI', 'Tailwind CSS', 'Bootstrap', 'Web Accessibility (a11y / WCAG AA)', 'Lighthouse'],
+    skills: ['Next.js (App Router)', 'Vue.js', 'React', 'React Native (iOS & Android)', 'Flutter (iOS & Android)', 'Electron.js', 'TypeScript', 'JavaScript (ES6+)', 'HTML5 / CSS3', 'Tailwind CSS', 'Bootstrap', 'Shadcn UI', 'Web Accessibility (a11y / WCAG AA)', 'Lighthouse'],
   },
   {
     id: 'devops',
     name: 'Databases, Cloud & DevOps',
-    skills: ['PostgreSQL / Supabase', 'MariaDB / MySQL', 'CouchDB / PouchDB', 'Redis', 'Liquibase', 'AWS (S3, Rekognition, CloudWatch, EC2)', 'DataDog', 'Vercel (Hosting)', 'Docker', 'Git', 'Jenkins CI/CD', 'Gradle', 'JFrog', 'Nginx', 'RabbitMQ'],
+    skills: ['PostgreSQL / Supabase', 'MariaDB / MySQL', 'CouchDB / PouchDB', 'Redis', 'Liquibase', 'RabbitMQ', 'AWS (S3, Rekognition, CloudWatch, EC2)', 'Vercel (Hosting)', 'Nginx', 'Docker', 'Jenkins CI/CD', 'Git', 'Gradle', 'JFrog', 'DataDog'],
   },
   {
     id: 'integrations',
     name: 'Integrations & Tooling',
-    skills: ['Twilio API', 'Stripe (Payments)', 'Resend.com', 'GitHub Copilot', 'Claude Code AI', 'Gemini AI', 'Postman', 'Jira (Agile/Scrum)', 'Google Maps API'],
+    skills: ['Stripe (Payments)', 'Twilio API', 'Resend.com', 'Google Maps API', 'Claude Code AI', 'GitHub Copilot', 'Gemini AI', 'Postman', 'Jira (Agile/Scrum)'],
   },
   {
     id: 'leadership',
     name: 'Leadership & Governance',
-    skills: ['Team Leadership (20+ Engineers)', 'Sprint Governance', 'Performance Evaluations (PAFs)', '1-on-1 Mentorship', 'Career Growth Roadmaps', 'Release Management'],
+    skills: ['Team Leadership (20+ Engineers)', '1-on-1 Mentorship', 'Career Growth Roadmaps', 'Performance Evaluations (PAFs)', 'Sprint Governance', 'Release Management'],
   },
 ];
 
 export const EDUCATION: Education[] = [
   {
-    id: 'msit',
-    degree: 'Master of Science in Information Technology (MS IT)',
+    id: 'mit',
+    degree: 'Master of Information Technology (MIT)',
     institution: 'Ateneo de Naga University',
     period: '2023 — Present',
     location: 'Naga City, Philippines',

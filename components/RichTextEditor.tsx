@@ -1,62 +1,100 @@
 'use client';
 
-import React, { useMemo } from 'react';
+import React from 'react';
 import { useEditor, EditorContent } from '@tiptap/react';
 import StarterKit from '@tiptap/starter-kit';
 import Link from '@tiptap/extension-link';
 import Image from '@tiptap/extension-image';
 import Placeholder from '@tiptap/extension-placeholder';
-import { Bold, Italic, List, ListOrdered, Link as LinkIcon, Heading2, Quote, Undo, Redo, Strikethrough, Code, ImageIcon, Minus, RemoveFormatting } from 'lucide-react';
+import { Bold, Italic, List, ListOrdered, Link as LinkIcon, Heading2, Quote, Undo, Redo, Strikethrough, Code, ImageIcon, Minus, RemoveFormatting, type LucideIcon } from 'lucide-react';
+import { useLanguage } from '@/context/LanguageContext';
 
 interface RichTextEditorProps {
   content: string;
   onChange: (html: string) => void;
-  placeholder?: string;
-  id?: string;
+  placeholder: string;
+  id: string;
+  labelledBy: string;
+  errorId?: string;
 }
+
+interface ToolbarButtonProps {
+  label: string;
+  icon: LucideIcon;
+  onClick: () => void;
+  /** Leave out for buttons that do something once instead of switching on and off */
+  active?: boolean;
+  disabled?: boolean;
+}
+
+const ToolbarButton: React.FC<ToolbarButtonProps> = ({ label, icon: Icon, onClick, active, disabled }) => (
+  <button
+    type="button"
+    onClick={onClick}
+    disabled={disabled}
+    className={`p-1.5 rounded-sm hover:bg-tint disabled:opacity-40 transition-colors cursor-pointer disabled:cursor-not-allowed ${
+      active ? 'bg-tint text-ink' : ''
+    }`}
+    aria-pressed={active}
+    aria-label={label}
+    title={label}
+  >
+    <Icon className="w-4 h-4" aria-hidden="true" />
+  </button>
+);
+
+const extensions = [
+  StarterKit.configure({
+    link: false,
+  }),
+  Image.configure({
+    inline: true,
+    allowBase64: true,
+    HTMLAttributes: {
+      class: 'rounded-sm max-h-64 object-contain my-2 border border-line ',
+    },
+  }),
+  Link.configure({
+    openOnClick: false,
+    HTMLAttributes: {
+      class: 'text-ink underline font-medium',
+    },
+  }),
+  Placeholder.configure({
+    // Read from the field itself, which changes with the language
+    placeholder: ({ editor }) => {
+      const attributes = editor.options.editorProps.attributes;
+      return (typeof attributes === 'object' && attributes['aria-placeholder']) || '';
+    },
+  }),
+];
 
 export const RichTextEditor: React.FC<RichTextEditorProps> = ({
   content,
   onChange,
-  placeholder = 'Write your message...',
-  id = 'contact-message',
+  placeholder,
+  id,
+  labelledBy,
+  errorId,
 }) => {
-  const extensions = useMemo(
-    () => [
-      StarterKit.configure({
-        link: false,
-      }),
-      Image.configure({
-        inline: true,
-        allowBase64: true,
-        HTMLAttributes: {
-          class: 'rounded-xl max-h-64 object-contain my-2 border border-slate-200 dark:border-slate-800',
-        },
-      }),
-      Link.configure({
-        openOnClick: false,
-        HTMLAttributes: {
-          class: 'text-blue-600 dark:text-blue-400 underline font-medium',
-        },
-      }),
-      Placeholder.configure({
-        placeholder,
-      }),
-    ],
-    [placeholder]
-  );
+  const { t } = useLanguage();
 
   const editor = useEditor({
     immediatelyRender: false,
+    // Keeps the toolbar's on/off buttons in step with the cursor
+    shouldRerenderOnTransaction: true,
     extensions,
     content,
     editorProps: {
       attributes: {
         id,
-        class: 'prose dark:prose-invert max-w-none p-3.5 min-h-[140px] focus:outline-none text-slate-900 dark:text-slate-100 text-sm leading-relaxed',
+        class: 'prose dark:prose-invert max-w-none p-3.5 min-h-[140px] focus:outline-none text-ink text-sm leading-relaxed',
         role: 'textbox',
         'aria-multiline': 'true',
-        'aria-label': placeholder || 'Message content',
+        'aria-labelledby': labelledBy,
+        'aria-required': 'true',
+        'aria-placeholder': placeholder,
+        ...(errorId ? { 'aria-invalid': 'true', 'aria-describedby': errorId } : {}),
       },
     },
     onUpdate: ({ editor }) => {
@@ -68,7 +106,7 @@ export const RichTextEditor: React.FC<RichTextEditorProps> = ({
 
   const setLink = () => {
     const previousUrl = editor.getAttributes('link').href;
-    const url = window.prompt('Enter URL:', previousUrl);
+    const url = window.prompt(t('editor.linkPrompt'), previousUrl);
     if (url === null) return;
     if (url === '') {
       editor.chain().focus().extendMarkRange('link').unsetMark('link').run();
@@ -78,181 +116,39 @@ export const RichTextEditor: React.FC<RichTextEditorProps> = ({
   };
 
   const addImage = () => {
-    const url = window.prompt('Enter Image URL (or paste image directly into editor):');
+    const url = window.prompt(t('editor.imagePrompt'));
     if (url) {
       editor.chain().focus().setImage({ src: url }).run();
     }
   };
 
+  const divider = <div className="w-px h-4 bg-line mx-1" />;
+
   return (
-    <div className="rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-950 overflow-hidden focus-within:border-blue-500 transition-colors">
+    <div className="editor rounded-md border border-edge bg-ground overflow-hidden focus-within:border-ink has-[.tiptap:focus]:ring-2 has-[.tiptap:focus]:ring-ink transition-colors">
       {/* Formatting Toolbar */}
-      <div className="flex flex-wrap items-center gap-1 p-2 bg-white dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800 text-slate-600 dark:text-slate-400">
-        <button
-          type="button"
-          onClick={() => editor.chain().focus().toggleBold().run()}
-          className={`p-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors cursor-pointer ${
-            editor.isActive('bold') ? 'bg-blue-50 dark:bg-blue-500/20 text-blue-600 dark:text-blue-400 font-bold' : ''
-          }`}
-          title="Bold"
-          aria-label="Bold"
-        >
-          <Bold className="w-4 h-4" />
-        </button>
-
-        <button
-          type="button"
-          onClick={() => editor.chain().focus().toggleItalic().run()}
-          className={`p-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors cursor-pointer ${
-            editor.isActive('italic') ? 'bg-blue-50 dark:bg-blue-500/20 text-blue-600 dark:text-blue-400' : ''
-          }`}
-          title="Italic"
-          aria-label="Italic"
-        >
-          <Italic className="w-4 h-4" />
-        </button>
-
-        <button
-          type="button"
-          onClick={() => editor.chain().focus().toggleStrike().run()}
-          className={`p-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors cursor-pointer ${
-            editor.isActive('strike') ? 'bg-blue-50 dark:bg-blue-500/20 text-blue-600 dark:text-blue-400' : ''
-          }`}
-          title="Strikethrough"
-          aria-label="Strikethrough"
-        >
-          <Strikethrough className="w-4 h-4" />
-        </button>
-
-        <button
-          type="button"
-          onClick={() => editor.chain().focus().toggleCode().run()}
-          className={`p-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors cursor-pointer ${
-            editor.isActive('code') ? 'bg-blue-50 dark:bg-blue-500/20 text-blue-600 dark:text-blue-400' : ''
-          }`}
-          title="Inline Code"
-          aria-label="Inline Code"
-        >
-          <Code className="w-4 h-4" />
-        </button>
-
-        <div className="w-px h-4 bg-slate-200 dark:bg-slate-800 mx-1" />
-
-        <button
-          type="button"
-          onClick={() => editor.chain().focus().toggleHeading({ level: 2 }).run()}
-          className={`p-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors cursor-pointer ${
-            editor.isActive('heading', { level: 2 }) ? 'bg-blue-50 dark:bg-blue-500/20 text-blue-600 dark:text-blue-400 font-bold' : ''
-          }`}
-          title="Heading"
-          aria-label="Heading"
-        >
-          <Heading2 className="w-4 h-4" />
-        </button>
-
-        <button
-          type="button"
-          onClick={() => editor.chain().focus().toggleBulletList().run()}
-          className={`p-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors cursor-pointer ${
-            editor.isActive('bulletList') ? 'bg-blue-50 dark:bg-blue-500/20 text-blue-600 dark:text-blue-400' : ''
-          }`}
-          title="Bullet List"
-          aria-label="Bullet List"
-        >
-          <List className="w-4 h-4" />
-        </button>
-
-        <button
-          type="button"
-          onClick={() => editor.chain().focus().toggleOrderedList().run()}
-          className={`p-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors cursor-pointer ${
-            editor.isActive('orderedList') ? 'bg-blue-50 dark:bg-blue-500/20 text-blue-600 dark:text-blue-400' : ''
-          }`}
-          title="Numbered List"
-          aria-label="Numbered List"
-        >
-          <ListOrdered className="w-4 h-4" />
-        </button>
-
-        <button
-          type="button"
-          onClick={() => editor.chain().focus().toggleBlockquote().run()}
-          className={`p-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors cursor-pointer ${
-            editor.isActive('blockquote') ? 'bg-blue-50 dark:bg-blue-500/20 text-blue-600 dark:text-blue-400' : ''
-          }`}
-          title="Quote"
-          aria-label="Quote"
-        >
-          <Quote className="w-4 h-4" />
-        </button>
-
-        <button
-          type="button"
-          onClick={() => editor.chain().focus().setHorizontalRule().run()}
-          className="p-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors cursor-pointer"
-          title="Divider Line"
-          aria-label="Divider Line"
-        >
-          <Minus className="w-4 h-4" />
-        </button>
-
-        <div className="w-px h-4 bg-slate-200 dark:bg-slate-800 mx-1" />
-
-        <button
-          type="button"
-          onClick={setLink}
-          className={`p-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors cursor-pointer ${
-            editor.isActive('link') ? 'bg-blue-50 dark:bg-blue-500/20 text-blue-600 dark:text-blue-400' : ''
-          }`}
-          title="Insert Link"
-          aria-label="Insert Link"
-        >
-          <LinkIcon className="w-4 h-4" />
-        </button>
-
-        <button
-          type="button"
-          onClick={addImage}
-          className="p-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors cursor-pointer"
-          title="Insert / Paste Image"
-          aria-label="Insert / Paste Image"
-        >
-          <ImageIcon className="w-4 h-4" />
-        </button>
-
-        <button
-          type="button"
-          onClick={() => editor.chain().focus().unsetAllMarks().clearNodes().run()}
-          className="p-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors cursor-pointer"
-          title="Clear Formatting"
-          aria-label="Clear Formatting"
-        >
-          <RemoveFormatting className="w-4 h-4" />
-        </button>
-
-        <div className="w-px h-4 bg-slate-200 dark:bg-slate-800 mx-1" />
-
-        <button
-          type="button"
-          onClick={() => editor.chain().focus().undo().run()}
-          disabled={!editor.can().undo()}
-          className="p-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 disabled:opacity-40 transition-colors cursor-pointer disabled:cursor-not-allowed"
-          title="Undo"
-          aria-label="Undo"
-        >
-          <Undo className="w-4 h-4" />
-        </button>
-
-        <button
-          type="button"
-          onClick={() => editor.chain().focus().redo().run()}
-          disabled={!editor.can().redo()}
-          className="p-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 disabled:opacity-40 transition-colors cursor-pointer disabled:cursor-not-allowed"
-          title="Redo"
-          aria-label="Redo"
-        >
-          <Redo className="w-4 h-4" />
-        </button>
+      <div
+        role="group"
+        aria-label={t('editor.toolbar')}
+        className="flex flex-wrap items-center gap-1 p-2 bg-ground border-b border-line text-soft"
+      >
+        <ToolbarButton label={t('editor.bold')} icon={Bold} onClick={() => editor.chain().focus().toggleBold().run()} active={editor.isActive('bold')} />
+        <ToolbarButton label={t('editor.italic')} icon={Italic} onClick={() => editor.chain().focus().toggleItalic().run()} active={editor.isActive('italic')} />
+        <ToolbarButton label={t('editor.strike')} icon={Strikethrough} onClick={() => editor.chain().focus().toggleStrike().run()} active={editor.isActive('strike')} />
+        <ToolbarButton label={t('editor.code')} icon={Code} onClick={() => editor.chain().focus().toggleCode().run()} active={editor.isActive('code')} />
+        {divider}
+        <ToolbarButton label={t('editor.heading')} icon={Heading2} onClick={() => editor.chain().focus().toggleHeading({ level: 2 }).run()} active={editor.isActive('heading', { level: 2 })} />
+        <ToolbarButton label={t('editor.bulletList')} icon={List} onClick={() => editor.chain().focus().toggleBulletList().run()} active={editor.isActive('bulletList')} />
+        <ToolbarButton label={t('editor.numberedList')} icon={ListOrdered} onClick={() => editor.chain().focus().toggleOrderedList().run()} active={editor.isActive('orderedList')} />
+        <ToolbarButton label={t('editor.quote')} icon={Quote} onClick={() => editor.chain().focus().toggleBlockquote().run()} active={editor.isActive('blockquote')} />
+        <ToolbarButton label={t('editor.divider')} icon={Minus} onClick={() => editor.chain().focus().setHorizontalRule().run()} />
+        {divider}
+        <ToolbarButton label={t('editor.link')} icon={LinkIcon} onClick={setLink} active={editor.isActive('link')} />
+        <ToolbarButton label={t('editor.image')} icon={ImageIcon} onClick={addImage} />
+        <ToolbarButton label={t('editor.clearFormatting')} icon={RemoveFormatting} onClick={() => editor.chain().focus().unsetAllMarks().clearNodes().run()} />
+        {divider}
+        <ToolbarButton label={t('editor.undo')} icon={Undo} onClick={() => editor.chain().focus().undo().run()} disabled={!editor.can().undo()} />
+        <ToolbarButton label={t('editor.redo')} icon={Redo} onClick={() => editor.chain().focus().redo().run()} disabled={!editor.can().redo()} />
       </div>
 
       {/* Editor Area */}

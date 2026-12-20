@@ -1,69 +1,209 @@
 @import "tailwindcss";
 
-@theme {
-  --font-sans: var(--font-geist-sans), system-ui, -apple-system, sans-serif;
-  --font-mono: var(--font-geist-mono), monospace;
+@custom-variant dark (&:where(.dark, .dark *));
+
+/*
+ * Colours. One background, one text colour and greys. Components only use the names; the theme is decided here.
+ *   ground / tint        the page, and a quiet step away from it for menus and hover
+ *   ink / copy / soft    headings, reading text, and secondary text
+ *   line / edge          dividers, and the outline of a form field or the underline of a link
+ */
+:root {
+  --ground: #ffffff;
+  --tint: #f4f5f6;
+  --ink: #1a1c20;
+  --copy: #43474e;
+  --soft: #5c6068;
+  --line: #dfe1e4;
+  --edge: #858a92;
 }
 
-@custom-variant dark (&:where(.dark, .dark *));
+.dark {
+  --ground: #15171a;
+  --tint: #202328;
+  --ink: #f1f2f3;
+  --copy: #c5c9cf;
+  --soft: #a3a8b0;
+  --line: #31353b;
+  --edge: #7b818a;
+}
+
+@theme inline {
+  --font-sans: var(--font-figtree), system-ui, -apple-system, sans-serif;
+  --font-display: var(--font-newsreader), var(--font-figtree), system-ui, sans-serif;
+  --color-ground: var(--ground);
+  --color-tint: var(--tint);
+  --color-ink: var(--ink);
+  --color-copy: var(--copy);
+  --color-soft: var(--soft);
+  --color-line: var(--line);
+  --color-edge: var(--edge);
+}
 
 @layer base {
   html {
     scroll-behavior: smooth;
     -webkit-tap-highlight-color: transparent;
+    background-color: var(--ground);
+    color-scheme: light;
+  }
+
+  html.dark {
+    color-scheme: dark;
   }
 
   body {
-    font-family: var(--font-sans), system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-family: var(--font-figtree), system-ui, -apple-system, sans-serif;
+    font-optical-sizing: auto;
+    background-color: var(--ground);
+    color: var(--ink);
     overflow-x: hidden;
     line-height: 1.6;
-    transition: background-color 0.2s ease, color 0.2s ease;
   }
 }
 
-/* Rich Visible Blue Ambient Glow Background for Hero */
-.bg-ambient-slate {
-  background-image: 
-    radial-gradient(circle at 50% -10%, rgba(59, 130, 246, 0.15), transparent 60%),
-    radial-gradient(circle at 90% 20%, rgba(14, 165, 233, 0.1), transparent 50%);
-}
+@layer components {
+  /* The page width every section shares */
+  .shell {
+    width: 100%;
+    max-width: 70rem;
+    margin-inline: auto;
+    padding-inline: 1.25rem;
+  }
 
-.dark .bg-ambient-slate {
-  background-image: 
-    radial-gradient(circle at 50% -10%, rgba(59, 130, 246, 0.18), transparent 65%),
-    radial-gradient(circle at 90% 20%, rgba(14, 165, 233, 0.12), transparent 55%);
+  @media (min-width: 40rem) {
+    .shell {
+      padding-inline: 2.5rem;
+    }
+  }
+
+  .title {
+    font-family: var(--font-display);
+    font-weight: 300;
+    font-size: clamp(2rem, 1.45rem + 2.3vw, 3.25rem);
+    line-height: 1.1;
+    letter-spacing: -0.025em;
+    text-wrap: balance;
+  }
+
+  .name {
+    font-family: var(--font-display);
+    font-weight: 400;
+    font-size: clamp(1.375rem, 1.25rem + 0.5vw, 1.625rem);
+    line-height: 1.25;
+    letter-spacing: -0.012em;
+    text-wrap: balance;
+  }
+
+  /* Tight spacing suits Latin letters only */
+  :is(.title, .name):lang(ja, ko, zh) {
+    letter-spacing: 0;
+  }
+
+  .link {
+    cursor: pointer;
+    font-weight: 500;
+    text-align: left;
+    text-decoration: underline;
+    text-decoration-color: var(--edge);
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.35em;
+    transition: text-decoration-color 150ms ease-out;
+  }
+
+  .link:hover {
+    text-decoration-color: var(--ink);
+  }
+
+  .button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.625rem;
+    min-height: 3.25rem;
+    padding: 0.5rem 1.625rem;
+    border-radius: 0.375rem;
+    background-color: var(--ink);
+    color: var(--ground);
+    font-weight: 500;
+    text-align: center;
+    cursor: pointer;
+    transition: background-color 150ms ease-out;
+  }
+
+  .button:hover {
+    background-color: color-mix(in srgb, var(--ink) 84%, var(--ground));
+  }
+
+  .button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+  }
+
+  /* Logos in shades of grey, so a long list stays calm */
+  .logo-grey {
+    filter: grayscale(1) brightness(0.82);
+  }
+
+  .dark .logo-grey {
+    filter: grayscale(1) brightness(1.45);
+  }
+
+  .company-logo {
+    filter: grayscale(1);
+  }
+
+  /* Its purple and pink turn into almost the same grey, so the mark needs more contrast */
+  .company-logo[src*='kryterion'] {
+    filter: grayscale(1) brightness(1.75) contrast(3);
+  }
 }
 
 ::selection {
-  background: rgba(59, 130, 246, 0.25);
+  background: var(--ink);
+  color: var(--ground);
 }
 
-/* 100% Curved Rounded Keyboard Tab Focus Ring System */
+/* Keyboard focus: an ink ring with a gap, so it shows on every background */
 *:focus {
   outline: none !important;
 }
 
 *:focus-visible {
-  outline: none !important;
-  box-shadow: 0 0 0 2px #f8fafc, 0 0 0 4px #3b82f6 !important;
+  /* Transparent here, but Windows high-contrast themes make it visible */
+  outline: 2px solid transparent !important;
+  box-shadow: 0 0 0 2px var(--ground), 0 0 0 4px var(--ink) !important;
 }
 
-.dark *:focus-visible {
-  box-shadow: 0 0 0 2px #020617, 0 0 0 4px #3b82f6 !important;
+/* Icons keep their shape next to long text */
+.lucide {
+  flex-shrink: 0;
 }
 
-/* Mobile Scroll Utility */
-.no-scrollbar::-webkit-scrollbar {
-  display: none;
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    transition-delay: 0ms !important;
+  }
 }
-.no-scrollbar {
-  -ms-overflow-style: none;
-  scrollbar-width: none;
+
+/* Field hints: 4.5:1 contrast on the field background */
+:is(input, textarea)::placeholder {
+  color: var(--soft);
+  opacity: 1;
 }
 
 /* Tiptap Editor Placeholder & Formatting */
 .tiptap p.is-editor-empty:first-child::before {
-  color: #94a3b8;
+  color: var(--soft);
   content: attr(data-placeholder);
   float: left;
   height: 0;
@@ -83,13 +223,9 @@
 }
 
 .tiptap blockquote {
-  border-left: 3px solid #3b82f6;
+  border-left: 2px solid var(--edge);
   padding-left: 0.75rem;
   margin: 0.5rem 0;
   font-style: italic;
-  color: #64748b;
-}
-
-.dark .tiptap blockquote {
-  color: #94a3b8;
+  color: var(--soft);
 }

@@ -1,19 +1,24 @@
 'use client';
 
 import React, { useEffect, useState } from 'react';
-import { Users } from 'lucide-react';
 import { useLanguage } from '@/context/LanguageContext';
 
-// Configurable offset for baseline display count
-const VISITOR_OFFSET = 5000;
+// Never shown; it only reserves the right width until the real number arrives
+const PLACEHOLDER_COUNT = 5000;
+
+// Matches the server's cache time; asking more often would return the same number
+const REFRESH_INTERVAL_MS = 60_000;
 
 export const VisitorCounter: React.FC = () => {
-  const { t } = useLanguage();
+  const { t, locale } = useLanguage();
   const [count, setCount] = useState<number | null>(null);
-  const [loading, setLoading] = useState(true);
 
   useEffect(() => {
     let intervalId: NodeJS.Timeout;
+
+    const refreshWhenVisible = () => {
+      if (!document.hidden) fetchCount();
+    };
 
     const fetchCount = async () => {
       try {
@@ -27,8 +32,6 @@ export const VisitorCounter: React.FC = () => {
         }
       } catch {
         // Silently fail — visitor counter is non-critical
-      } finally {
-        setLoading(false);
       }
     };
 
@@ -37,12 +40,12 @@ export const VisitorCounter: React.FC = () => {
       if (typeof window !== 'undefined' && 'requestIdleCallback' in window) {
         window.requestIdleCallback(() => {
           fetchCount();
-          intervalId = setInterval(fetchCount, 15000);
+          intervalId = setInterval(refreshWhenVisible, REFRESH_INTERVAL_MS);
         });
       } else {
         setTimeout(() => {
           fetchCount();
-          intervalId = setInterval(fetchCount, 15000);
+          intervalId = setInterval(refreshWhenVisible, REFRESH_INTERVAL_MS);
         }, 300);
       }
     };
@@ -54,25 +57,12 @@ export const VisitorCounter: React.FC = () => {
     };
   }, []);
 
-  // Hide while initial loading or if API fails
-  if (loading || count === null) {
-    return (
-      <span
-        className="inline-block w-28 h-6 rounded-full bg-slate-800/50 border border-slate-700/30 animate-pulse"
-        aria-hidden="true"
-      />
-    );
-  }
-
-  const totalVisits = count + VISITOR_OFFSET;
+  // Until the number arrives (or if it can't load), keep its space free so the footer doesn't move
+  const isReady = count !== null;
 
   return (
-    <span
-      className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-slate-800 border border-slate-700/60 text-slate-400 font-semibold text-[11px] transition-all"
-      title="Live portfolio visits tracked by GoatCounter"
-    >
-      <Users className="w-3 h-3 text-slate-400 shrink-0" aria-hidden="true" />
-      <span>{totalVisits.toLocaleString()} {t('footer.visits')}</span>
+    <span aria-hidden={!isReady} className={`tabular-nums ${isReady ? '' : 'invisible'}`}>
+      {(count ?? PLACEHOLDER_COUNT).toLocaleString(locale)} {t('footer.visits')}
     </span>
   );
 };

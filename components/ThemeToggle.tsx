@@ -2,24 +2,25 @@
 
 import React from 'react';
 import { useTheme } from './ThemeProvider';
+import { useLanguage } from '@/context/LanguageContext';
 import { Sun, Moon } from 'lucide-react';
 
 export const ThemeToggle: React.FC = () => {
   const { theme, toggleTheme } = useTheme();
+  const { t } = useLanguage();
+  const label = t(theme === 'dark' ? 'a11y.switchToLight' : 'a11y.switchToDark');
 
   return (
     <button
       onClick={toggleTheme}
       type="button"
-      className="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-amber-600 dark:text-amber-400 hover:border-blue-400 dark:hover:border-blue-500 transition-all focus-visible:ring-2 focus-visible:ring-blue-500 focus-visible:ring-offset-2 dark:focus-visible:ring-offset-slate-950 flex items-center justify-center cursor-pointer select-none shadow-xs shrink-0"
-      aria-label={`Switch to ${theme === 'dark' ? 'Light' : 'Dark'} mode`}
-      title={`Switch to ${theme === 'dark' ? 'Light' : 'Dark'} mode`}
+      className="w-10 h-10 rounded-md flex items-center justify-center cursor-pointer select-none shrink-0"
+      aria-label={label}
+      title={label}
     >
-      {theme === 'dark' ? (
-        <Sun className="w-4 h-4 text-amber-400" />
-      ) : (
-        <Moon className="w-4 h-4 text-blue-600" />
-      )}
+      {/* CSS picks the icon, so it is already right in the first paint */}
+      <Sun className="w-[1.125rem] h-[1.125rem] hidden dark:block" strokeWidth={1.75} aria-hidden="true" />
+      <Moon className="w-[1.125rem] h-[1.125rem] dark:hidden" strokeWidth={1.75} aria-hidden="true" />
     </button>
   );
 };

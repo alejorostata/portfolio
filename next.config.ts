@@ -6,6 +6,8 @@ const nextConfig: NextConfig = {
     formats: ['image/avif', 'image/webp'],
   },
   experimental: {
+    // The root layout lives under app/[lang], so addresses that don't exist use app/global-not-found.tsx
+    globalNotFound: true,
     optimizePackageImports: ['lucide-react', '@tiptap/react', '@tiptap/starter-kit'],
   },
 };

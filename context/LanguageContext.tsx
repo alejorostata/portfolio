@@ -3,6 +3,7 @@
 import React, { createContext, useContext, useState, useEffect } from 'react';
 import { Locale, SUPPORTED_LANGUAGES, LanguageOption } from '@/types/i18n';
 import { translations } from '@/data/translations';
+import { LANGUAGE_KEY, isLocale } from '@/lib/locale';
 
 interface LanguageContextType {
   locale: Locale;
@@ -13,44 +14,40 @@ interface LanguageContextType {
 
 const LanguageContext = createContext<LanguageContextType | undefined>(undefined);
 
-const STORAGE_KEY = 'portfolio-lang';
+// proxy.ts reads the cookie, so the next visit is served in this language from the start
+const rememberLocale = (locale: Locale) => {
+  document.cookie = `${LANGUAGE_KEY}=${locale}; path=/; max-age=31536000; samesite=lax`;
+  try {
+    localStorage.setItem(LANGUAGE_KEY, locale);
+  } catch {
+    // Ignore storage write errors
+  }
+};
 
-export const LanguageProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
-  const [locale, setLocaleState] = useState<Locale>('en');
-  const [mounted, setMounted] = useState(false);
+export const LanguageProvider: React.FC<{ children: React.ReactNode; initialLocale: Locale }> = ({
+  children,
+  initialLocale,
+}) => {
+  const [locale, setLocaleState] = useState<Locale>(initialLocale);
 
+  const setLocale = (newLocale: Locale) => {
+    if (!isLocale(newLocale)) return;
+    setLocaleState(newLocale);
+    document.documentElement.lang = newLocale;
+    document.title = translations[newLocale].seo.title;
+    rememberLocale(newLocale);
+  };
+
+  // Choices saved before the cookie existed are only in localStorage; carry them over once
   useEffect(() => {
-    setMounted(true);
+    if (document.cookie.includes(`${LANGUAGE_KEY}=`)) return;
     try {
-      const saved = localStorage.getItem(STORAGE_KEY) as Locale | null;
-      if (saved && translations[saved]) {
-        setLocaleState(saved);
-        document.documentElement.lang = saved;
-        return;
-      }
-
-      // Auto-detect browser language preference
-      const browserLang = navigator.language.split('-')[0].toLowerCase();
-      const matched = SUPPORTED_LANGUAGES.find((l) => l.code === browserLang);
-      if (matched) {
-        setLocaleState(matched.code);
-        document.documentElement.lang = matched.code;
-      }
+      const saved = localStorage.getItem(LANGUAGE_KEY);
+      if (isLocale(saved)) setLocale(saved);
     } catch {
       // Ignore storage read errors
     }
   }, []);
-
-  const setLocale = (newLocale: Locale) => {
-    if (!translations[newLocale]) return;
-    setLocaleState(newLocale);
-    try {
-      localStorage.setItem(STORAGE_KEY, newLocale);
-      document.documentElement.lang = newLocale;
-    } catch {
-      // Ignore storage write errors
-    }
-  };
 
   // Dot-notated getter helper with fallback to English
   const t = (path: string): string => {
