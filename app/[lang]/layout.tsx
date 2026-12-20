@@ -38,14 +38,6 @@ const baseMetadata: Metadata = {
       "Seasoned Software Engineer with nearly a decade of experience leading, architecting, and building scalable full-stack web, desktop & mobile applications.",
     url: SITE_URL,
     siteName: "Alejo Rostata Portfolio",
-    images: [
-      {
-        url: "/og-image.jpg",
-        width: 1200,
-        height: 630,
-        alt: "Alejo Rostata — Full Stack Software Engineer & Team Lead",
-      },
-    ],
     locale: "en_US",
     type: "website",
   },
@@ -54,7 +46,6 @@ const baseMetadata: Metadata = {
     title: "Alejo Rostata | Senior Full Stack Software Engineer & Team Lead",
     description:
       "Full Stack Software Engineer & Team Lead specializing in Java, Next.js, Vue.js, Flutter, Supabase, and React Native.",
-    images: ["/og-image.jpg"],
   },
   robots: {
     index: true,
@@ -70,7 +61,15 @@ export const generateStaticParams = () => SUPPORTED_LANGUAGES.map(({ code }) => 
 
 export async function generateMetadata({ params }: LayoutParams): Promise<Metadata> {
   const { lang } = await params;
-  return { ...baseMetadata, title: translations[isLocale(lang) ? lang : "en"].seo.title };
+  const { seo, hero } = translations[isLocale(lang) ? lang : "en"];
+  const images = [{ url: "/og-image.jpg", width: 1200, height: 630, alt: `Alejo Rostata, ${hero.role}` }];
+
+  return {
+    ...baseMetadata,
+    title: seo.title,
+    openGraph: { ...baseMetadata.openGraph, images },
+    twitter: { ...baseMetadata.twitter, images },
+  };
 }
 
 export default async function RootLayout({ children, params }: LayoutParams & { children: React.ReactNode }) {
