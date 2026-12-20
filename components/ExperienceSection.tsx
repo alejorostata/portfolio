@@ -7,7 +7,7 @@ import { useLanguage } from '@/context/LanguageContext';
 import { Locale } from '@/types/i18n';
 import { keepInPlace } from '@/lib/keepInPlace';
 import { SectionHeading } from './SectionHeading';
-import { HighlightTech, TechLabel } from './TechLabel';
+import { HighlightTech, TechList } from './TechLabel';
 
 // Shown once the role is open. Two roles share a company, so closed rows stay free of repeated logos.
 const COMPANY_LOGOS: Record<string, string> = {
@@ -24,12 +24,14 @@ const HIGHLIGHTS = 3;
 const MAIN_TOOLS: Record<string, string[]> = {
   'kryterion-lead': [
     'Java 11/17/21 (Spring Boot)', 'TypeScript', 'Next.js', 'Vue.js', 'MariaDB / MySQL', 'REST API', 'Docker', 'Jenkins CI/CD',
+    'AWS (S3, EC2, CloudWatch, Rekognition)',
   ],
   'kryterion-engineer': [
     'Java 11/17/21 (Spring Boot)', 'Node.js', 'AWS (S3, EC2, CloudWatch, Rekognition)', 'Stripe', 'Twilio API', 'RabbitMQ', 'Liquibase', 'Docker',
+    'REST API',
   ],
   'caceres-fullstack': [
-    'Java 11/17/21 (Spring Boot)', 'PHP', 'REST API', 'MySQL', 'CouchDB', 'PouchDB', 'Electron JS', 'React Native',
+    'Java 11/17/21 (Spring Boot)', 'PHP', 'REST API', 'MySQL', 'CouchDB', 'PouchDB', 'Electron JS', 'React Native', 'Docker',
   ],
 };
 
@@ -199,14 +201,13 @@ export const ExperienceSection: React.FC = () => {
                   )}
 
                   <h4 className="sr-only">{t('experience.techStack')}</h4>
-                  <div id={`exp-tools-${exp.id}`} className="mt-5 text-[0.9375rem] text-ink leading-snug">
-                    <ul className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-x-3 gap-y-3.5">
-                      {exp.technologies.filter((tool) => !mainTools || allTools || mainTools.includes(tool)).map((tool) => (
-                        <li key={tool}>
-                          <TechLabel name={tool} label={formatTechName(tool, locale)} showDetail={!mainTools || allTools} />
-                        </li>
-                      ))}
-                    </ul>
+                  <div id={`exp-tools-${exp.id}`} className="mt-5">
+                    <TechList
+                      showDetail={!mainTools || allTools}
+                      items={exp.technologies
+                        .filter((tool) => !mainTools || allTools || mainTools.includes(tool))
+                        .map((tool) => ({ name: tool, label: formatTechName(tool, locale) }))}
+                    />
                   </div>
                   {mainTools && (
                     <button

@@ -4,7 +4,7 @@ import React from 'react';
 import { getProjects } from '@/data/localizedCvData';
 import { useLanguage } from '@/context/LanguageContext';
 import { SectionHeading } from './SectionHeading';
-import { TechLabel } from './TechLabel';
+import { TechList } from './TechLabel';
 
 const STATUS: Record<string, string> = {
   production: 'projects.statusProduction',
@@ -37,16 +37,12 @@ export const ProjectsSection: React.FC = () => {
               </div>
               <div className="mt-4 md:mt-1.5">
                 <p className="lg:text-[1.0625rem] text-copy leading-relaxed text-pretty">{project.description}</p>
-                <ul
-                  aria-label={t('projects.techStack')}
-                  className="mt-5 grid grid-cols-2 sm:grid-cols-3 gap-x-4 gap-y-3 text-[0.9375rem] leading-snug"
-                >
-                  {project.techStack.map((tech) => (
-                    <li key={tech}>
-                      <TechLabel name={tech} label={tech} showDetail />
-                    </li>
-                  ))}
-                </ul>
+                <TechList
+                  className="mt-5"
+                  label={t('projects.techStack')}
+                  showDetail
+                  items={project.techStack.map((tech) => ({ name: tech, label: tech }))}
+                />
                 {project.liveUrl && (
                   <a href={project.liveUrl} target="_blank" rel="noopener noreferrer" className="link inline-block mt-3.5 py-2">
                     {t('projects.visitLiveSite')}

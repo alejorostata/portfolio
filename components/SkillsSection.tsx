@@ -6,15 +6,15 @@ import { useLanguage } from '@/context/LanguageContext';
 import { Locale } from '@/types/i18n';
 import { keepInPlace } from '@/lib/keepInPlace';
 import { SectionHeading } from './SectionHeading';
-import { TechLabel } from './TechLabel';
+import { TechList } from './TechLabel';
 
 // The strongest skills per group, shown before "Show all": the first list everywhere, the second from tablets up.
 // This only picks them. Their order comes from data/cvData.ts, which keeps related skills together.
 const TOP_SKILLS: Record<string, [string[], string[]]> = {
-  backend: [['Java 11/17/21', 'Spring Boot', 'Node.js / Express.js', 'C# / .NET'], ['PHP / Laravel', 'Python', 'REST APIs', 'Microservices']],
-  frontend: [['Next.js (App Router)', 'Vue.js', 'React', 'TypeScript'], ['React Native (iOS & Android)', 'Flutter (iOS & Android)', 'Tailwind CSS', 'Web Accessibility (a11y / WCAG AA)']],
-  devops: [['PostgreSQL / Supabase', 'MariaDB / MySQL', 'AWS (S3, Rekognition, CloudWatch, EC2)', 'Docker'], ['Redis', 'RabbitMQ', 'Jenkins CI/CD', 'Git']],
-  integrations: [['Stripe (Payments)', 'Twilio API', 'Claude Code AI', 'GitHub Copilot'], ['Resend.com', 'Google Maps API', 'Postman', 'Jira (Agile/Scrum)']],
+  backend: [['Java 11/17/21', 'Spring Boot', 'Node.js / Express.js', 'C# / .NET'], ['PHP / Laravel', 'Python', 'REST APIs', 'Microservices', 'SQL']],
+  frontend: [['Next.js (App Router)', 'Vue.js', 'React', 'TypeScript'], ['React Native (iOS & Android)', 'Flutter (iOS & Android)', 'Tailwind CSS', 'Web Accessibility (a11y / WCAG AA)', 'JavaScript (ES6+)']],
+  devops: [['PostgreSQL / Supabase', 'MariaDB / MySQL', 'AWS (S3, Rekognition, CloudWatch, EC2)', 'Docker'], ['Redis', 'RabbitMQ', 'Jenkins CI/CD', 'Git', 'CouchDB / PouchDB']],
+  integrations: [['Stripe (Payments)', 'Twilio API', 'Claude Code AI', 'GitHub Copilot'], ['Resend.com', 'Google Maps API', 'Postman', 'Jira (Agile/Scrum)', 'Gemini AI']],
   leadership: [['Team Leadership (20+ Engineers)', '1-on-1 Mentorship', 'Performance Evaluations (PAFs)', 'Sprint Governance'], ['Career Growth Roadmaps', 'Release Management']],
 };
 
@@ -224,7 +224,7 @@ export const SkillsSection: React.FC = () => {
             return (
               <div
                 key={category.id}
-                className="py-5 sm:py-6 border-t border-line lg:grid lg:grid-cols-[minmax(0,1fr)_minmax(0,2.35fr)] lg:gap-x-9"
+                className="py-5 sm:py-6 border-t border-line lg:grid lg:grid-cols-[minmax(0,1fr)_minmax(0,2.4fr)] lg:gap-x-6"
               >
                 <div>
                   <h3 className="name lg:text-[1.375rem]">{category.name}</h3>
@@ -232,13 +232,15 @@ export const SkillsSection: React.FC = () => {
                     {CATEGORY_DESCRIPTIONS[locale][category.id]}
                   </p>
                 </div>
-                <ul className="mt-4 lg:mt-1 grid content-start grid-cols-2 md:grid-cols-4 gap-x-4 sm:gap-x-6 gap-y-3 sm:gap-y-4 text-[0.9375rem] text-ink leading-snug">
-                  {skills.map((skill) => (
-                    <li key={skill} className={!showAll && !top.includes(skill) ? 'hidden md:block' : undefined}>
-                      <TechLabel name={skill} label={formatSkillName(skill, locale)} showDetail={showAll} />
-                    </li>
-                  ))}
-                </ul>
+                <TechList
+                  className="mt-4 lg:mt-1"
+                  showDetail={showAll}
+                  items={skills.map((skill) => ({
+                    name: skill,
+                    label: formatSkillName(skill, locale),
+                    className: !showAll && !top.includes(skill) ? 'hidden md:block' : undefined,
+                  }))}
+                />
               </div>
             );
           })}
