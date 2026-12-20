@@ -108,7 +108,7 @@ export function getExperiences(locale: Locale): Experience[] {
           responsibilities: [
             'Desarrollé servicios backend y microservicios escalables con Java (Spring Boot) y Node.js.',
             'Usé AWS S3 para procesar archivos, AWS Rekognition para verificar identidades, y CloudWatch y DataDog para monitorear el sistema.',
-            'Conecté pagos y mensajes de texto mediante Stripe y Twilio, incluidos códigos de un solo uso.',
+            'Conecté pagos y mensajes de texto mediante Stripe, NMI y Twilio, incluidos códigos de un solo uso.',
             'Protegí APIs RESTful con JWT, las probé en Postman y usé RabbitMQ para las colas, Redis para la caché y Liquibase para los cambios de base de datos.',
             'Usé Docker, Jenkins CI/CD y Jira para mantener lanzamientos rápidos y confiables.',
           ],
@@ -177,7 +177,7 @@ export function getExperiences(locale: Locale): Experience[] {
           responsibilities: [
             'Bumuo ng mga scalable na backend service at microservice gamit ang Java (Spring Boot) at Node.js.',
             'Ginamit ang AWS S3 sa pagproseso ng mga file, AWS Rekognition sa pagkumpirma ng pagkakakilanlan, at CloudWatch at DataDog sa pagbabantay ng sistema.',
-            'Ikinonekta ang bayad at text message gamit ang Stripe at Twilio, kasama ang mga one-time passcode.',
+            'Ikinonekta ang bayad at text message gamit ang Stripe, NMI, at Twilio, kasama ang mga one-time passcode.',
             'Siniguro ang mga RESTful API gamit ang JWT, sinubok sa Postman, at ginamit ang RabbitMQ para sa mga queue, Redis para sa caching, at Liquibase para sa mga pagbabago sa database.',
             'Ginamit ang Docker, Jenkins CI/CD, at Jira para manatiling mabilis at maaasahan ang mga release.',
           ],
@@ -246,7 +246,7 @@ export function getExperiences(locale: Locale): Experience[] {
           responsibilities: [
             'Skalierbare Backend-Dienste und Microservices mit Java (Spring Boot) und Node.js entwickelt.',
             'AWS S3 zur Dateiverarbeitung, AWS Rekognition zur Identitätsprüfung sowie CloudWatch und DataDog zur Überwachung eingesetzt.',
-            'Zahlungen und SMS über Stripe und Twilio angebunden, einschließlich Einmalcodes.',
+            'Zahlungen und SMS über Stripe, NMI und Twilio angebunden, einschließlich Einmalcodes.',
             'RESTful APIs mit JWT abgesichert, in Postman getestet und RabbitMQ für Warteschlangen, Redis für Caching sowie Liquibase für Datenbankänderungen genutzt.',
             'Mit Docker, Jenkins CI/CD und Jira für schnelle und zuverlässige Releases gesorgt.',
           ],
@@ -315,7 +315,7 @@ export function getExperiences(locale: Locale): Experience[] {
           responsibilities: [
             'Développement de services backend et de microservices évolutifs avec Java (Spring Boot) et Node.js.',
             'Utilisation d\'AWS S3 pour traiter les fichiers, d\'AWS Rekognition pour vérifier les identités, et de CloudWatch et DataDog pour surveiller le système.',
-            'Intégration des paiements et SMS avec Stripe et Twilio, y compris les codes à usage unique.',
+            'Intégration des paiements et SMS avec Stripe, NMI et Twilio, y compris les codes à usage unique.',
             'Sécurisation des RESTful APIs avec JWT, tests dans Postman, files d\'attente RabbitMQ, cache Redis et évolutions de la base de données avec Liquibase.',
             'Utilisation de Docker, Jenkins CI/CD et Jira pour des livraisons rapides et fiables.',
           ],
@@ -384,7 +384,7 @@ export function getExperiences(locale: Locale): Experience[] {
           responsibilities: [
             'Schaalbare backendservices en microservices gebouwd met Java (Spring Boot) en Node.js.',
             'AWS S3 gebruikt om bestanden te verwerken, AWS Rekognition om identiteiten te controleren, en CloudWatch en DataDog om het systeem te bewaken.',
-            'Betalingen en sms gekoppeld via Stripe en Twilio, inclusief eenmalige codes.',
+            'Betalingen en sms gekoppeld via Stripe, NMI en Twilio, inclusief eenmalige codes.',
             'RESTful API\'s beveiligd met JWT, getest in Postman, en RabbitMQ gebruikt voor wachtrijen, Redis voor caching en Liquibase voor databasewijzigingen.',
             'Docker, Jenkins CI/CD en Jira gebruikt om releases snel en betrouwbaar te houden.',
           ],
@@ -453,7 +453,7 @@ export function getExperiences(locale: Locale): Experience[] {
           responsibilities: [
             'Java (Spring Boot) とNode.jsで、拡張性の高いバックエンドサービスとマイクロサービスを開発。',
             'ファイル処理にAWS S3、本人確認にAWS Rekognition、システム監視にCloudWatchとDataDogを活用。',
-            'StripeとTwilioを使い、決済、SMS、ワンタイムパスコードを連携。',
+            'Stripe、NMI、Twilioを使い、決済、SMS、ワンタイムパスコードを連携。',
             'RESTful APIをJWTで保護してPostmanでテストし、キューにRabbitMQ、キャッシュにRedis、データベース変更にLiquibaseを使用。',
             'Docker、Jenkins CI/CD、Jiraを活用し、迅速で信頼性の高いリリースを維持。',
           ],
@@ -522,7 +522,7 @@ export function getExperiences(locale: Locale): Experience[] {
           responsibilities: [
             'Java (Spring Boot)와 Node.js로 확장 가능한 백엔드 서비스와 마이크로서비스를 개발했습니다.',
             '파일 처리에 AWS S3, 본인 확인에 AWS Rekognition, 시스템 모니터링에 CloudWatch와 DataDog를 활용했습니다.',
-            'Stripe와 Twilio로 결제, 문자 메시지와 일회용 인증 코드를 연동했습니다.',
+            'Stripe, NMI, Twilio로 결제, 문자 메시지와 일회용 인증 코드를 연동했습니다.',
             'JWT로 RESTful API를 보호하고 Postman으로 테스트했으며, 큐에는 RabbitMQ, 캐싱에는 Redis, 데이터베이스 변경에는 Liquibase를 사용했습니다.',
             'Docker, Jenkins CI/CD, Jira로 빠르고 안정적인 릴리스를 유지했습니다.',
           ],
@@ -591,7 +591,7 @@ export function getExperiences(locale: Locale): Experience[] {
           responsibilities: [
             '使用 Java (Spring Boot) 和 Node.js 开发可扩展的后端服务与微服务。',
             '使用 AWS S3 处理文件，用 AWS Rekognition 核验身份，并用 CloudWatch 和 DataDog 监控系统。',
-            '通过 Stripe 和 Twilio 接入支付、短信以及一次性验证码。',
+            '通过 Stripe、NMI 和 Twilio 接入支付、短信以及一次性验证码。',
             '用 JWT 保护 RESTful API，在 Postman 中测试，并用 RabbitMQ 处理队列、用 Redis 做缓存、用 Liquibase 管理数据库变更。',
             '使用 Docker、Jenkins CI/CD 和 Jira，保持发布快速可靠。',
           ],

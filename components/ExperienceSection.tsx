@@ -113,7 +113,7 @@ const COLUMNS = 'md:grid md:grid-cols-[minmax(0,1fr)_minmax(0,2.6fr)_1.25rem] lg
 export const ExperienceSection: React.FC = () => {
   const { t, locale } = useLanguage();
   const experiences = getExperiences(locale);
-  const [openId, setOpenId] = useState<string | null>('kryterion-lead');
+  const [openId, setOpenId] = useState<string | null>(null);
   const [showAllItems, setShowAllItems] = useState(false);
   const [showAllTools, setShowAllTools] = useState(false);
 

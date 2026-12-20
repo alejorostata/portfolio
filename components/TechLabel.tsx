@@ -70,7 +70,7 @@ const SYMBOLS: [RegExp, LucideIcon][] = [
   [/^lighthouse/i, Gauge],
   [/^(gradle|jfrog)/i, Package],
   [/^google maps/i, MapPin],
-  [/^paymongo/i, CreditCard],
+  [/^(paymongo|nmi)/i, CreditCard],
   [/^team leadership/i, Users],
   [/^(sprint|agile)/i, SquareKanban],
   [/^(performance|kpi)/i, ClipboardCheck],
@@ -170,7 +170,7 @@ export const TechList: React.FC<{ items: Tech[]; showDetail: boolean; label?: st
 
 // Technology names are written the same in every language, so one pattern serves all nine
 const KEYWORDS =
-  /(\bJava 11\/17\/21|\bJava \(Spring Boot\)|\bJava\b(?!Script)|\bSpring Boot\b|\bTypeScript\b|\bNext\.js|\bVue\.js|\bReact(?: Native)?\b|\bElectron\b|\bRedis\b|\bNode\.js|\bPHP\b|\bNoSQL\b|\bMySQL\b|\bSQL\b|\bCouchDB(?:\/PouchDB)?|\bRESTful[ -]APIs?|\bREST[ -]APIs?|\bWCAG\b|\bLighthouse\b|\bJira\b|\bGitHub Copilot\b|\bClaude Code AI\b|\bGemini\b|\bAWS(?: Rekognition| Cloud)?\b|\bS3\b|\bCloudWatch\b|\bDataDog\b|\bStripe\b|\bResend\.com|\bTwilio\b|\bJWT\b|\bPostman\b|\bRabbitMQ\b|\bLiquibase\b|\bDocker\b|\bJenkins(?: CI\/CD)?\b|\d+\+)/;
+  /(\bJava 11\/17\/21|\bJava \(Spring Boot\)|\bJava\b(?!Script)|\bSpring Boot\b|\bTypeScript\b|\bNext\.js|\bVue\.js|\bReact(?: Native)?\b|\bElectron\b|\bRedis\b|\bNode\.js|\bPHP\b|\bNoSQL\b|\bMySQL\b|\bSQL\b|\bCouchDB(?:\/PouchDB)?|\bRESTful[ -]APIs?|\bREST[ -]APIs?|\bWCAG\b|\bLighthouse\b|\bJira\b|\bGitHub Copilot\b|\bClaude Code AI\b|\bGemini\b|\bAWS(?: Rekognition| Cloud)?\b|\bS3\b|\bCloudWatch\b|\bDataDog\b|\bStripe\b|\bNMI\b|\bResend\.com|\bTwilio\b|\bJWT\b|\bPostman\b|\bRabbitMQ\b|\bLiquibase\b|\bDocker\b|\bJenkins(?: CI\/CD)?\b|\d+\+)/;
 
 /** Makes the technologies in a sentence stand out, so it can be scanned as well as read. */
 export const HighlightTech: React.FC<{ text: string }> = ({ text }) =>

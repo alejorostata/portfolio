@@ -41,7 +41,7 @@ export const EXPERIENCES: Experience[] = [
       // Cloud & DevOps
       'AWS (S3, EC2, CloudWatch, Rekognition)', 'DataDog', 'Docker', 'Ansible', 'Jenkins CI/CD', 'JFrog', 'Git',
       // Integrations, AI & Standards
-      'Stripe', 'Twilio API', 'GitHub Copilot', 'Claude Code AI', 'Gemini / Antigravity', 'a11y / WCAG', 'Lighthouse',
+      'Stripe', 'NMI', 'Twilio API', 'GitHub Copilot', 'Claude Code AI', 'Gemini / Antigravity', 'a11y / WCAG', 'Lighthouse',
       // Leadership & Agile
       'Jira', 'Agile Scrum', 'Sprint Governance', '1-on-1 Mentorship', 'KPI & PAF Evaluations',
     ],
@@ -57,7 +57,7 @@ export const EXPERIENCES: Experience[] = [
     responsibilities: [
       'Built scalable backend services and microservices with Java (Spring Boot) and Node.js.',
       'Used AWS S3 to process files, AWS Rekognition to verify identities, and CloudWatch and DataDog to monitor the system.',
-      'Connected payments and text messages through Stripe and Twilio, including one-time passcodes.',
+      'Connected payments and text messages through Stripe, NMI and Twilio, including one-time passcodes.',
       'Secured RESTful APIs with JWT, tested them in Postman, and used RabbitMQ for queues, Redis for caching and Liquibase for database changes.',
       'Used Docker, Jenkins CI/CD and Jira to keep releases quick and reliable.',
     ],
@@ -71,7 +71,7 @@ export const EXPERIENCES: Experience[] = [
       // Cloud & DevOps
       'AWS (S3, EC2, CloudWatch, Rekognition)', 'DataDog', 'Docker', 'Ansible', 'Jenkins CI/CD', 'JFrog', 'Git', 'Jira',
       // Integrations, AI & Standards
-      'Stripe', 'Twilio API', 'GitHub Copilot', 'Claude Code AI', 'Gemini / Antigravity', 'a11y / WCAG', 'Lighthouse',
+      'Stripe', 'NMI', 'Twilio API', 'GitHub Copilot', 'Claude Code AI', 'Gemini / Antigravity', 'a11y / WCAG', 'Lighthouse',
     ],
   },
   {
@@ -204,7 +204,7 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
   {
     id: 'integrations',
     name: 'Integrations & Tooling',
-    skills: ['Stripe (Payments)', 'Twilio API', 'Resend.com', 'Google Maps API', 'Claude Code AI', 'GitHub Copilot', 'Gemini AI', 'Postman', 'Jira (Agile/Scrum)'],
+    skills: ['Stripe (Payments)', 'NMI (Payments)', 'Twilio API', 'Resend.com', 'Google Maps API', 'Claude Code AI', 'GitHub Copilot', 'Gemini AI', 'Postman', 'Jira (Agile/Scrum)'],
   },
   {
     id: 'leadership',
