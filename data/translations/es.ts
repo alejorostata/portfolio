@@ -18,7 +18,7 @@ export const es: TranslationSchema = {
     role: 'Ingeniero de Software Senior y Líder de Equipo',
     role1: 'Ingeniero de Software Senior',
     role2: 'Líder de Equipo de Ingeniería de Software',
-    metric1Val: '~10 Años',
+    metric1Val: '10 Años',
     metric1Label: 'Desarrollo de Software',
     metric2Val: 'Full-Stack',
     metric2Label: 'Web, Escritorio y Móvil',

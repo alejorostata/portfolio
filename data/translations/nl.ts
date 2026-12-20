@@ -18,7 +18,7 @@ export const nl: TranslationSchema = {
     role: 'Senior Software Engineer & Team Lead',
     role1: 'Senior Software Engineer',
     role2: 'Software Engineering Team Lead',
-    metric1Val: '~10 Jaar',
+    metric1Val: '10 Jaar',
     metric1Label: 'Software\u00ADontwikkeling',
     metric2Val: 'Full-Stack',
     metric2Label: 'Web, desktop en mobiel',

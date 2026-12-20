@@ -18,7 +18,7 @@ export const zh: TranslationSchema = {
     role: '高级软件工程师与技术负责人',
     role1: '高级软件工程师',
     role2: '软件工程技术负责人',
-    metric1Val: '约10年',
+    metric1Val: '10年',
     metric1Label: '软件开发',
     metric2Val: '全栈架构',
     metric2Label: 'Web、桌面与移动端',

@@ -18,7 +18,7 @@ export const ja: TranslationSchema = {
     role: 'シニアソフトウェアエンジニア & チームリード',
     role1: 'シニアソフトウェアエンジニア',
     role2: 'ソフトウェアエンジニアリング チームリード',
-    metric1Val: '約10年',
+    metric1Val: '10年',
     metric1Label: 'ソフトウェア開発',
     metric2Val: 'フルスタック',
     metric2Label: 'Web・デスクトップ・モバイル',

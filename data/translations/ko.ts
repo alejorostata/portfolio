@@ -18,7 +18,7 @@ export const ko: TranslationSchema = {
     role: '시니어 소프트웨어 엔지니어 & 팀 리드',
     role1: '시니어 소프트웨어 엔지니어',
     role2: '소프트웨어 엔지니어링 팀 리드',
-    metric1Val: '약 10년',
+    metric1Val: '10년',
     metric1Label: '소프트웨어 개발',
     metric2Val: '풀스택',
     metric2Label: '웹, 데스크톱 & 모바일',
