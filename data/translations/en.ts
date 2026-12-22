@@ -46,7 +46,7 @@ export const en: TranslationSchema = {
     consoleStackHeader: '// Primary Engineering Stack',
     consoleLeadershipHeader: '// Engineering Management & Team KPIs',
     consoleEvalVal: 'Team KPIs & Performance Appraisal Frameworks (PAF)',
-    consoleMentorshipVal: 'Regular 1-on-1s & Career Development Planning',
+    consoleMentorshipVal: 'Regular 1-on-1s & Performance Reviews',
     consoleAgileVal: 'Sprint Planning, Daily Stand-ups & Retrospectives',
     consoleAiHeader: '// AI-Assisted Engineering Workflow',
     consoleImpactVal: 'Accelerated development velocity & clean refactoring',

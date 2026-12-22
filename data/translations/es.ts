@@ -46,7 +46,7 @@ export const es: TranslationSchema = {
     consoleStackHeader: '// Stack Principal de Ingeniería',
     consoleLeadershipHeader: '// Gestión de Ingeniería y KPIs de Equipo',
     consoleEvalVal: 'KPIs de Equipo y Marcos de Evaluación del Desempeño (PAF)',
-    consoleMentorshipVal: 'Sesiones 1 a 1 Regulares y Planificación de Carrera',
+    consoleMentorshipVal: 'Sesiones 1 a 1 Regulares y Evaluaciones de Desempeño',
     consoleAgileVal: 'Planificación de Sprints, Stand-ups Diarios y Retrospectivas',
     consoleAiHeader: '// Flujo de Trabajo Asistido por Inteligencia Artificial',
     consoleImpactVal: 'Velocidad de desarrollo acelerada y refactorización limpia',

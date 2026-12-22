@@ -46,7 +46,7 @@ export const fil: TranslationSchema = {
     consoleStackHeader: '// Pangunahing Stack sa Inhinyerya',
     consoleLeadershipHeader: '// Pamamahala sa Inhinyerya at Team KPIs',
     consoleEvalVal: 'Team KPIs & Performance Appraisal Frameworks (PAF)',
-    consoleMentorshipVal: 'Regular na 1-on-1s at Pagpaplano ng Karera',
+    consoleMentorshipVal: 'Regular na 1-on-1s at Pagsusuri ng Performance',
     consoleAgileVal: 'Sprint Planning, Araw-araw na Stand-ups at Retrospectives',
     consoleAiHeader: '// Alinsunod sa AI na Daloy ng Trabaho',
     consoleImpactVal: 'Mas mabilis na pag-unlad at malinis na refactoring',

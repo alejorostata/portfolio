@@ -46,7 +46,7 @@ export const de: TranslationSchema = {
     consoleStackHeader: '// Primärer Entwicklungs-Stack',
     consoleLeadershipHeader: '// Engineering-Management & Team-KPIs',
     consoleEvalVal: 'Team-KPIs & Leistungsbeurteilungssysteme (PAF)',
-    consoleMentorshipVal: 'Regelmäßige 1-zu-1-Gespräche & Karriereentwicklungsplanung',
+    consoleMentorshipVal: 'Regelmäßige 1-zu-1-Gespräche & Leistungsbeurteilungen',
     consoleAgileVal: 'Sprint-Planung, Tägliche Stand-ups & Retrospektiven',
     consoleAiHeader: '// KI-Unterstützter Entwicklungs-Workflow',
     consoleImpactVal: 'Beschleunigte Entwicklungsgeschwindigkeit & sauberes Refactoring',

@@ -46,7 +46,7 @@ export const zh: TranslationSchema = {
     consoleStackHeader: '// 核心工程技术栈',
     consoleLeadershipHeader: '// 工程管理与团队 KPI',
     consoleEvalVal: '团队 KPI 与绩效评估框架 (PAF)',
-    consoleMentorshipVal: '定期一对一指导与职业发展规划',
+    consoleMentorshipVal: '定期一对一指导与绩效评估',
     consoleAgileVal: '冲刺计划、每日站会与回顾会议',
     consoleAiHeader: '// AI 辅助工程工作流',
     consoleImpactVal: '加速开发速度与高质量代码重构',

@@ -46,7 +46,7 @@ export const fr: TranslationSchema = {
     consoleStackHeader: '// Stack Technique Principale',
     consoleLeadershipHeader: '// Gestion d\'Équipe & KPIs d\'Ingénierie',
     consoleEvalVal: 'KPIs d\'Équipe & Cadre d\'Évaluation des Performances (PAF)',
-    consoleMentorshipVal: 'Entretiens Individuels Réguliers & Plans de Carrière',
+    consoleMentorshipVal: 'Entretiens Individuels Réguliers & Évaluations de Performance',
     consoleAgileVal: 'Planification de Sprint, Stand-ups Quotidiens & Rétrospectives',
     consoleAiHeader: '// Flux d\'Ingénierie Assisté par l\'IA',
     consoleImpactVal: 'Accélération de la vélocité de développement & refactorisation propre',

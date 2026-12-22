@@ -46,7 +46,7 @@ export const ko: TranslationSchema = {
     consoleStackHeader: '// 주요 엔지니어링 스택',
     consoleLeadershipHeader: '// 엔지니어링 관리 & 팀 KPI',
     consoleEvalVal: '팀 KPI & 성과 평가 프레임워크 (PAF)',
-    consoleMentorshipVal: '정기적인 1대1 면담 & 커리어 개발 계획',
+    consoleMentorshipVal: '정기적인 1대1 면담 & 성과 평가',
     consoleAgileVal: '스프린트 계획, 일일 스탠드업 & 회고',
     consoleAiHeader: '// AI 기반 엔지니어링 워크플로우',
     consoleImpactVal: '가속화된 개발 속도 & 깨끗한 리팩토링',

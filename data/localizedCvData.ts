@@ -93,7 +93,7 @@ export function getExperiences(locale: Locale): Experience[] {
             'Aceleré el desarrollo y mejoré la revisión de código con herramientas de IA (GitHub Copilot, Claude Code AI, Gemini).',
             'Supervisé las mejoras de velocidad y las auditorías de accesibilidad (WCAG) con Chrome DevTools y Lighthouse.',
             'Coordiné los congelamientos de código y los lanzamientos con Release Managers y DevOps, desde QA y UAT hasta producción.',
-            'Fui mentor de ingenieros en reuniones individuales periódicas, evalué su desempeño y les ayudé a planificar su carrera.',
+            'Fui mentor de ingenieros en reuniones individuales periódicas y evalué su desempeño.',
           ],
         };
       }
@@ -162,7 +162,7 @@ export function getExperiences(locale: Locale): Experience[] {
             'Pinabilis ang development at pinahusay ang code review gamit ang mga AI tool (GitHub Copilot, Claude Code AI, Gemini).',
             'Pinangasiwaan ang pagpapabilis ng site at mga accessibility (WCAG) audit gamit ang Chrome DevTools at Lighthouse.',
             'Inayos ang mga code freeze at release kasama ang mga release manager at DevOps, mula QA at UAT hanggang production.',
-            'Nag-mentor ng mga inhinyero sa regular na 1-on-1, sinuri ang kanilang performance, at tinulungan silang planuhin ang kanilang karera.',
+            'Nag-mentor ng mga inhinyero sa regular na 1-on-1 at sinuri ang kanilang performance.',
           ],
         };
       }
@@ -231,7 +231,7 @@ export function getExperiences(locale: Locale): Experience[] {
             'Die Entwicklung beschleunigt und Code-Reviews verbessert, mit KI-Tools (GitHub Copilot, Claude Code AI, Gemini).',
             'Die Verbesserung der Ladezeiten und Audits zur Barrierefreiheit (WCAG) mit Chrome DevTools und Lighthouse betreut.',
             'Code Freezes und Releases mit Release Managern und DevOps abgestimmt, von QA und UAT bis zur Produktion.',
-            'Ingenieure in regelmäßigen Einzelgesprächen betreut, ihre Leistung beurteilt und sie bei der Karriereplanung unterstützt.',
+            'Ingenieure in regelmäßigen Einzelgesprächen betreut und ihre Leistung beurteilt.',
           ],
         };
       }
@@ -300,7 +300,7 @@ export function getExperiences(locale: Locale): Experience[] {
             'Développement accéléré et revues de code plus exigeantes grâce aux outils d\'IA (GitHub Copilot, Claude Code AI, Gemini).',
             'Supervision des gains de vitesse et des audits d\'accessibilité (WCAG) avec Chrome DevTools et Lighthouse.',
             'Coordination des gels de code et des mises en production avec les release managers et l\'équipe DevOps, de la QA et l\'UAT à la production.',
-            'Mentorat des ingénieurs lors de points individuels réguliers, évaluation de leurs performances et aide à leur plan de carrière.',
+            'Mentorat des ingénieurs lors de points individuels réguliers et évaluation de leurs performances.',
           ],
         };
       }
@@ -369,7 +369,7 @@ export function getExperiences(locale: Locale): Experience[] {
             'De ontwikkeling versneld en codereviews verbeterd met AI-tools (GitHub Copilot, Claude Code AI, Gemini).',
             'Toezicht gehouden op snelheidsverbeteringen en toegankelijkheidsaudits (WCAG) met Chrome DevTools en Lighthouse.',
             'Code freezes en releases afgestemd met releasemanagers en DevOps, van QA en UAT tot productie.',
-            'Engineers begeleid in regelmatige 1-op-1-gesprekken, hun prestaties beoordeeld en geholpen met hun loopbaanplanning.',
+            'Engineers begeleid in regelmatige 1-op-1-gesprekken en hun prestaties beoordeeld.',
           ],
         };
       }
@@ -438,7 +438,7 @@ export function getExperiences(locale: Locale): Experience[] {
             'AIツール（GitHub Copilot、Claude Code AI、Gemini）を活用し、開発を加速してコードレビューの水準を向上。',
             'Chrome DevToolsとLighthouseを使った表示速度の改善とアクセシビリティ（WCAG）監査を統括。',
             'リリースマネージャーやDevOpsと連携し、QA・UATから本番環境までのコードフリーズとリリースを調整。',
-            '定期的な1on1でエンジニアを指導し、業績を評価してキャリア計画を支援。',
+            '定期的な1on1でエンジニアを指導し、業績を評価。',
           ],
         };
       }
@@ -507,7 +507,7 @@ export function getExperiences(locale: Locale): Experience[] {
             'AI 도구(GitHub Copilot, Claude Code AI, Gemini)로 개발 속도와 코드 리뷰 수준을 높였습니다.',
             'Chrome DevTools와 Lighthouse를 활용한 속도 개선과 접근성(WCAG) 감사를 총괄했습니다.',
             '릴리스 매니저, DevOps 팀과 협력해 QA와 UAT부터 프로덕션까지 코드 프리즈와 릴리스를 조율했습니다.',
-            '정기적인 1대1 면담으로 엔지니어를 멘토링하고, 성과를 평가하며 커리어 계획을 도왔습니다.',
+            '정기적인 1대1 면담으로 엔지니어를 멘토링하고 성과를 평가했습니다.',
           ],
         };
       }
@@ -576,7 +576,7 @@ export function getExperiences(locale: Locale): Experience[] {
             '借助 AI 工具（GitHub Copilot、Claude Code AI、Gemini）加快开发速度，提升代码评审水准。',
             '使用 Chrome DevTools 和 Lighthouse，统筹网站提速与无障碍（WCAG）审查。',
             '与发布经理和 DevOps 团队协调代码冻结与发布，覆盖从 QA、UAT 到生产环境的全过程。',
-            '定期与工程师一对一沟通，评估绩效，并帮助他们规划职业发展。',
+            '定期与工程师一对一沟通，并评估绩效。',
           ],
         };
       }

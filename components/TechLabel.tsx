@@ -1,7 +1,7 @@
 import React from 'react';
 import {
   Accessibility, Box, Boxes, Braces, ClipboardCheck, Code, CreditCard, Database, Gauge, KeyRound,
-  Layers, MapPin, MessagesSquare, Package, Rocket, Smartphone, SquareKanban, TrendingUp, Users,
+  Layers, MapPin, MessagesSquare, Package, Rocket, Smartphone, SquareKanban, Users,
   type LucideIcon,
 } from 'lucide-react';
 
@@ -42,6 +42,7 @@ const LOGOS: [RegExp, string | [string, string]][] = [
   [/^ansible/i, 'ansible'],
   [/^jenkins/i, 'jenkins'],
   [/^github/i, ['github-light', 'github-dark']],
+  [/^gitlab/i, 'gitlab'],
   [/^git\b/i, 'git'],
   [/^twilio/i, 'twilio'],
   [/^stripe/i, 'stripe'],
@@ -75,7 +76,6 @@ const SYMBOLS: [RegExp, LucideIcon][] = [
   [/^(sprint|agile)/i, SquareKanban],
   [/^(performance|kpi)/i, ClipboardCheck],
   [/^1-on-1/i, MessagesSquare],
-  [/^career/i, TrendingUp],
   [/^release/i, Rocket],
 ];
 

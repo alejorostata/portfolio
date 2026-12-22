@@ -46,7 +46,7 @@ export const ja: TranslationSchema = {
     consoleStackHeader: '// 主要開発技術スタック',
     consoleLeadershipHeader: '// エンジニアリング管理 & チームKPI',
     consoleEvalVal: 'チームKPI & 人事評価フレームワーク (PAF)',
-    consoleMentorshipVal: '定期的な1対1の面談 & キャリア開発計画',
+    consoleMentorshipVal: '定期的な1対1の面談 & 業績評価',
     consoleAgileVal: 'スプリント計画、デイリースタンドアップ & レトロスペクティブ',
     consoleAiHeader: '// AI活用エンジニアリングワークフロー',
     consoleImpactVal: '開発速度の加速 & 高品質なリファクタリング',

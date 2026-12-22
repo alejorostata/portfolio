@@ -29,7 +29,7 @@ export const EXPERIENCES: Experience[] = [
       'Sped up development and raised code review standards with AI tools (GitHub Copilot, Claude Code AI, Gemini).',
       'Oversaw speed improvements and accessibility (WCAG) audits with Chrome DevTools and Lighthouse.',
       'Coordinated code freezes and releases with release managers and DevOps, from QA and UAT to production.',
-      'Mentored engineers in regular 1-on-1s, reviewed their performance and helped them plan their careers.',
+      'Mentored engineers in regular 1-on-1s and reviewed their performance.',
     ],
     technologies: [
       // Java, then the other languages and APIs
@@ -39,7 +39,7 @@ export const EXPERIENCES: Experience[] = [
       // Frontend & Mobile
       'Vue.js', 'React', 'React Native', 'Flutter', 'TypeScript', 'Tailwind CSS', 'Bootstrap',
       // Cloud & DevOps
-      'AWS (S3, EC2, CloudWatch, Rekognition)', 'DataDog', 'Docker', 'Ansible', 'Jenkins CI/CD', 'JFrog', 'Git',
+      'AWS (S3, EC2, CloudWatch, Rekognition)', 'DataDog', 'Docker', 'Ansible', 'Jenkins CI/CD', 'JFrog', 'Git', 'GitLab',
       // Integrations, AI & Standards
       'Stripe', 'NMI', 'Twilio API', 'GitHub Copilot', 'Claude Code AI', 'Gemini / Antigravity', 'a11y / WCAG', 'Lighthouse',
       // Leadership & Agile
@@ -69,7 +69,7 @@ export const EXPERIENCES: Experience[] = [
       // Frontend & Mobile
       'Vue.js', 'React', 'React Native', 'Flutter', 'TypeScript', 'Tailwind CSS', 'Bootstrap',
       // Cloud & DevOps
-      'AWS (S3, EC2, CloudWatch, Rekognition)', 'DataDog', 'Docker', 'Ansible', 'Jenkins CI/CD', 'JFrog', 'Git', 'Jira',
+      'AWS (S3, EC2, CloudWatch, Rekognition)', 'DataDog', 'Docker', 'Ansible', 'Jenkins CI/CD', 'JFrog', 'Git', 'GitLab', 'Jira',
       // Integrations, AI & Standards
       'Stripe', 'NMI', 'Twilio API', 'GitHub Copilot', 'Claude Code AI', 'Gemini / Antigravity', 'a11y / WCAG', 'Lighthouse',
     ],
@@ -199,7 +199,7 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
   {
     id: 'devops',
     name: 'Databases, Cloud & CI/CD',
-    skills: ['PostgreSQL / Supabase', 'MariaDB / MySQL', 'CouchDB / PouchDB', 'Redis', 'Liquibase', 'RabbitMQ', 'AWS (S3, Rekognition, CloudWatch, EC2)', 'Vercel (Hosting)', 'Nginx', 'Docker', 'Jenkins CI/CD', 'Git', 'Gradle', 'JFrog', 'DataDog'],
+    skills: ['PostgreSQL / Supabase', 'MariaDB / MySQL', 'CouchDB / PouchDB', 'Redis', 'Liquibase', 'RabbitMQ', 'AWS (S3, Rekognition, CloudWatch, EC2)', 'Vercel (Hosting)', 'Nginx', 'Docker', 'Jenkins CI/CD', 'Git', 'GitLab', 'Gradle', 'JFrog', 'DataDog'],
   },
   {
     id: 'integrations',
@@ -209,7 +209,7 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
   {
     id: 'leadership',
     name: 'Leadership & Governance',
-    skills: ['Team Leadership (20 Engineers)', '1-on-1 Mentorship', 'Career Growth Roadmaps', 'Performance Evaluations (PAFs)', 'Sprint Governance', 'Release Management'],
+    skills: ['Team Leadership (20 Engineers)', '1-on-1 Mentorship', 'Performance Evaluations (PAFs)', 'Sprint Governance', 'Release Management'],
   },
 ];
 
