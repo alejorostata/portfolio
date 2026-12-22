@@ -5,7 +5,7 @@ export const PERSONAL_INFO = {
   title: 'Senior Software Engineer & Team Lead',
   location: 'Naga City, Camarines Sur, Philippines',
   email: 'alejorostata@gmail.com',
-  viberPhone: '+63 919 082 2089',
+  whatsappPhone: '+63 919 082 2089',
   linkedin: 'https://www.linkedin.com/in/alejorostata/',
   github: 'https://github.com/alejorostata',
   availability: 'Full Stack Software Engineer & Team Lead',

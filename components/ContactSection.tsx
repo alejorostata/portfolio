@@ -32,24 +32,29 @@ interface ContactRowProps {
   value: React.ReactNode;
   copyLabel?: string;
   copiedMessage?: string;
+  copied?: boolean;
   onCopy?: () => void;
 }
 
-/** One way to get in touch. After copying, the message takes the label's place, so nothing moves. */
-const ContactRow: React.FC<ContactRowProps> = ({ label, note, value, copyLabel, copiedMessage, onCopy }) => {
+/**
+ * One way to get in touch. After copying, the message takes the label's place. Both share one grid cell and the
+ * message is always there (hidden until copied), so the row keeps room for the longer one: nothing moves, and a long
+ * translation wraps instead of running into the Copy button.
+ */
+const ContactRow: React.FC<ContactRowProps> = ({ label, note, value, copyLabel, copiedMessage, copied = false, onCopy }) => {
   const { t } = useLanguage();
 
   return (
     <div className="relative flex items-center justify-between gap-4 py-4 border-t border-line">
-      {onCopy && <span role="status" className="sr-only">{copiedMessage}</span>}
+      {onCopy && <span role="status" className="sr-only">{copied ? copiedMessage : ''}</span>}
       <div className="min-w-0">
-        <div className="relative text-sm text-soft">
-          <p className={`flex flex-wrap gap-x-3 ${copiedMessage ? 'opacity-0' : ''}`}>
+        <div className="grid text-sm text-soft">
+          <p className={`[grid-area:1/1] flex flex-wrap gap-x-3 ${copied ? 'opacity-0' : ''}`}>
             <span>{label}</span>{''}
             {note && <span className="text-ink">{note}</span>}
           </p>
           {copiedMessage && (
-            <p aria-hidden="true" className="absolute left-0 top-0 w-max font-medium text-ink">{copiedMessage}</p>
+            <p aria-hidden="true" className={`[grid-area:1/1] font-medium text-ink ${copied ? '' : 'invisible'}`}>{copiedMessage}</p>
           )}
         </div>
         <p className="mt-0.5 font-display text-[1.375rem] tracking-[-0.01em] leading-snug wrap-anywhere">{value}</p>
@@ -92,7 +97,7 @@ interface AttachmentItem {
 export const ContactSection: React.FC = () => {
   const { t } = useLanguage();
   const [copiedEmail, setCopiedEmail] = useState(false);
-  const [copiedViber, setCopiedViber] = useState(false);
+  const [copiedWhatsApp, setCopiedWhatsApp] = useState(false);
 
   const [formData, setFormData] = useState({
     name: '',
@@ -147,10 +152,10 @@ export const ContactSection: React.FC = () => {
     setTimeout(() => setCopiedEmail(false), 2500);
   };
 
-  const handleCopyViber = () => {
-    navigator.clipboard.writeText(PERSONAL_INFO.viberPhone);
-    setCopiedViber(true);
-    setTimeout(() => setCopiedViber(false), 2500);
+  const handleCopyWhatsApp = () => {
+    navigator.clipboard.writeText(PERSONAL_INFO.whatsappPhone);
+    setCopiedWhatsApp(true);
+    setTimeout(() => setCopiedWhatsApp(false), 2500);
   };
 
   const handleFileChange = (e: React.ChangeEvent<HTMLInputElement>) => {
@@ -273,16 +278,18 @@ export const ContactSection: React.FC = () => {
               label={t('contact.emailLabel')}
               value={<>{PERSONAL_INFO.email.split('@')[0]}@<wbr />{PERSONAL_INFO.email.split('@')[1]}</>}
               copyLabel={t('contact.copyEmail')}
-              copiedMessage={copiedEmail ? t('contact.copiedClipboard') : ''}
+              copiedMessage={t('contact.copiedClipboard')}
+              copied={copiedEmail}
               onCopy={handleCopyEmail}
             />
             <ContactRow
               label={t('contact.mobileLabel')}
               note={t('contact.viberActive')}
-              value={PERSONAL_INFO.viberPhone}
+              value={PERSONAL_INFO.whatsappPhone}
               copyLabel={t('contact.copyViber')}
-              copiedMessage={copiedViber ? t('contact.copiedViber') : ''}
-              onCopy={handleCopyViber}
+              copiedMessage={t('contact.copiedViber')}
+              copied={copiedWhatsApp}
+              onCopy={handleCopyWhatsApp}
             />
             <ContactRow label={t('contact.locationLabel')} value={t('contact.locationValue')} />
 
